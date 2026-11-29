@@ -1,0 +1,2 @@
+{"level":"info","ts":1795599533.606327,"caller":"src/main.go:62","msg":"LiveAgg: consuming","stream":"live:events","group":"live-agg","consumer":"fault-1","batch":200,"claim_idle":30}
+{"level":"warn","ts":1795599536.5361578,"caller":"module/consumer.go:176","msg":"LiveAgg: FAULT_EXIT_BEFORE_ACK — exiting after commit, before XACK","fresh":1}

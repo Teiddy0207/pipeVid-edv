@@ -1,0 +1,28 @@
+# F2 worker chết trước ACK (docker) — 2026-11-23T10:52:23+07:00 — backend 0.0.15 / worker 0.0.2
+== F2 docker: worker dies after the webhook, before the ack (image ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.2, run 179540594323367) ==
+  PASS  backend is healthy
+   [10:52:24.573] docker stop pipevid-transcode-worker-1 (so the faulty worker gets the job)
+  PASS  confirm-upload accepted
+   [10:52:28.264] job 2363c54b-de96-469c-82d5-4ae4f715c47c
+   [10:52:43.080] faulty worker exited with code 3; its log:
+      2026-11-23T10:52:25.059+0700	WARN	worker/main.go:34	FAULT_EXIT_BEFORE_ACK is on: the worker exits after each COMPLETED webhook (test mode)
+      2026-11-23T10:52:42.971+0700	WARN	worker/consumer.go:254	FAULT_EXIT_BEFORE_ACK: exiting after the webhook, before the ack	{"jobID": "45dfe16a-78c8-4a0e-8cab-d9b797a92d0f", "videoID": "0eb69444-333e-45ea-930d-ca4e60416329", "attempt": 2}
+  PASS  faulty worker exited at the fault point (code 3)
+  FAIL  the webhook landed before the crash: video complete (expected 'complete', got 'processing')
+  FAIL  2 keys recorded before the crash (expected '2', got '0')
+   [10:52:43.566] docker start pipevid-transcode-worker-1; NATS should redeliver after AckWait
+   [10:54:17.502] normal worker log for the job:
+      2026-11-23T10:53:50.995+0700	INFO	worker/consumer.go:218	Received transcode job	{"jobID": "2363c54b-de96-469c-82d5-4ae4f715c47c", "videoID": "0682451f-88dc-439e-9cb9-98a1de59ea68", "attempt": 1}
+      2026-11-23T10:53:51.100+0700	INFO	transcoder/ffmpeg.go:211	Starting FFmpeg HLS transcoding	{"input": "/tmp/transcode/2363c54b-de96-469c-82d5-4ae4f715c47c/raw.mp4", "sourceHeight": 1080, "hasAudio": true, "renditions": 2}
+      2026-11-23T10:54:16.708+0700	INFO	worker/consumer.go:263	Transcode job completed	{"jobID": "2363c54b-de96-469c-82d5-4ae4f715c47c", "videoID": "0682451f-88dc-439e-9cb9-98a1de59ea68", "attempt": 1, "hlsMasterURL": "/hls-streams/videos/0682451f-88dc-439e-9cb9-98a
+  FAIL  job was redelivered (attempt 2) (expected '1', got '0')
+  FAIL  redelivered COMPLETED was a duplicate no-op (expected '1', got '0')
+  PASS  redelivered job was acked
+  PASS  still exactly 2 keys (no duplicate records)
+  PASS  both keys applied once
+  PASS  final status still complete
+  FAIL  hls_url unchanged (expected '', got '/hls-streams/videos/0682451f-88dc-439e-9cb9-98a1de59ea68/master.m3u8')
+  PASS  still one video row
+
+== Result: 8 passed, 5 failed ==
+exit=1

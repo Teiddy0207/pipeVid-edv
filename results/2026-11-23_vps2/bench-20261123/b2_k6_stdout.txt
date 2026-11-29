@@ -1,0 +1,28 @@
+target 100/s 30s: sent 3001 (100/s) recorded 3001 not_recorded 0 non200 0 dropped 0 p95 5.4 ms
+target 500/s 30s: sent 15001 (500/s) recorded 15001 not_recorded 0 non200 0 dropped 0 p95 14.6 ms
+time="2026-11-23T15:58:29+07:00" level=warning msg="Insufficient VUs, reached 2100 active VUs and cannot initialize more" executor=constant-arrival-rate scenario=views
+target 1000/s 30s: sent 24961 (808.6/s) recorded 24961 not_recorded 0 non200 0 dropped 5040 p95 2890.9 ms
+target 100/s 30s: sent 3001 (100/s) recorded 3001 not_recorded 0 non200 0 dropped 0 p95 5.9 ms
+target 500/s 30s: sent 15001 (500/s) recorded 15001 not_recorded 0 non200 0 dropped 0 p95 14.2 ms
+target 1000/s 30s: sent 26258 (850.4/s) recorded 26258 not_recorded 0 non200 0 dropped 3743 p95 2483.7 ms
+target 100/s 30s: sent 3001 (100/s) recorded 3001 not_recorded 0 non200 0 dropped 0 p95 5.6 ms
+target 500/s 30s: sent 15000 (499.9/s) recorded 15000 not_recorded 0 non200 0 dropped 0 p95 14.2 ms
+target 1000/s 30s: sent 26448 (855.1/s) recorded 26448 not_recorded 0 non200 0 dropped 3553 p95 2166.6 ms
+target 500/s 10s: sent 5000 (499.8/s) recorded 1000 not_recorded 4000 non200 0 dropped 0 p95 8.0 ms
+target 500/s 10s: sent 5000 (499.9/s) recorded 1000 not_recorded 4000 non200 0 dropped 0 p95 8.5 ms
+target 500/s 10s: sent 5000 (499.8/s) recorded 1000 not_recorded 4000 non200 0 dropped 0 p95 9.7 ms
+target 100/s 30s: sent 3001 (100/s) recorded 3001 not_recorded 0 non200 0 dropped 0 p95 6.7 ms
+target 500/s 30s: sent 14987 (499.5/s) recorded 14987 not_recorded 0 non200 0 dropped 14 p95 212.4 ms
+time="2026-11-23T16:31:45+07:00" level=warning msg="Insufficient VUs, reached 2100 active VUs and cannot initialize more" executor=constant-arrival-rate scenario=views
+target 1000/s 30s: sent 18794 (575.5/s) recorded 18794 not_recorded 0 non200 0 dropped 11207 p95 3799.5 ms
+target 100/s 30s: sent 3001 (100/s) recorded 3001 not_recorded 0 non200 0 dropped 0 p95 6.4 ms
+target 500/s 30s: sent 14985 (499.4/s) recorded 14985 not_recorded 0 non200 0 dropped 16 p95 168.3 ms
+time="2026-11-23T16:38:01+07:00" level=warning msg="Insufficient VUs, reached 2100 active VUs and cannot initialize more" executor=constant-arrival-rate scenario=views
+target 1000/s 30s: sent 18817 (581.8/s) recorded 18817 not_recorded 0 non200 0 dropped 11183 p95 3850.8 ms
+target 100/s 30s: sent 3001 (100/s) recorded 3001 not_recorded 0 non200 0 dropped 0 p95 6.4 ms
+target 500/s 30s: sent 14970 (498.9/s) recorded 14970 not_recorded 0 non200 0 dropped 31 p95 113.9 ms
+time="2026-11-23T16:44:16+07:00" level=warning msg="Insufficient VUs, reached 2100 active VUs and cannot initialize more" executor=constant-arrival-rate scenario=views
+target 1000/s 30s: sent 19179 (590.9/s) recorded 19179 not_recorded 0 non200 0 dropped 10822 p95 3641.8 ms
+target 500/s 10s: sent 5000 (499.6/s) recorded 1000 not_recorded 4000 non200 0 dropped 0 p95 11.0 ms
+target 500/s 10s: sent 5000 (499.9/s) recorded 1000 not_recorded 4000 non200 0 dropped 0 p95 11.7 ms
+target 500/s 10s: sent 5000 (499.6/s) recorded 2 not_recorded 4998 non200 0 dropped 0 p95 7.6 ms

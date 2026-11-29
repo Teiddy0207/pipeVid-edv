@@ -1,0 +1,4 @@
+# fault run — 2026-11-25T16:38:50+07:00 on azvps-toxmkxw28
+app image: ghcr.io/teiddy0207/pipevid-backend:0.0.16 ghcr.io/teiddy0207/pipevid-backend@sha256:a39160de95cfef068cfbbe1ed96261e6e51178dae8f033475faccb692cd784d2
+live-agg image: ghcr.io/teiddy0207/pipevid-live-agg:0.0.1 ghcr.io/teiddy0207/pipevid-live-agg@sha256:9f95db1f998cfcfe2e8399aa82b70ea12e67ab5552ace3d46c46e07274d1b2ec
+worker image: ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.2

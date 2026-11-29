@@ -1,0 +1,12 @@
+# B1 sync variant: the exact backend 0.0.16 binary + the same static FFmpeg
+# 7.0.2 as the transcode worker, so the only difference from the queue
+# variant is where FFmpeg runs (inside the confirm-upload request).
+FROM ghcr.io/teiddy0207/pipevid-backend:0.0.16 AS be
+FROM alpine:3.20
+RUN apk add --no-cache ca-certificates tzdata
+COPY --from=be /app /app
+COPY --from=be /config /config
+COPY --from=be /migrations /migrations
+COPY ffmpeg ffprobe /usr/local/bin/
+ENV TZ=Asia/Ho_Chi_Minh FFMPEG_PATH=/usr/local/bin/ffmpeg FFPROBE_PATH=/usr/local/bin/ffprobe
+CMD ["/app"]

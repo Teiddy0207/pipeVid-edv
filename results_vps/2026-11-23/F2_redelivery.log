@@ -1,0 +1,32 @@
+# F2 worker chết trước ACK (docker) — 2026-11-23T11:02:56+07:00 — backend 0.0.15 / worker 0.0.2
+== F2 docker: worker dies after the webhook, before the ack (image ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.2, run 17954065762937) ==
+  PASS  backend is healthy
+  PASS  no earlier job is still queued or running
+   [11:04:02.559] docker stop pipevid-transcode-worker-1 (so the faulty worker gets the job)
+  PASS  confirm-upload accepted
+   [11:04:06.126] job b4a62c02-33b9-481b-a801-cb52588ff12a
+   [11:04:23.177] faulty worker exited with code 3; its log:
+      2026-11-23T11:04:02.965+0700	WARN	worker/main.go:34	FAULT_EXIT_BEFORE_ACK is on: the worker exits after each COMPLETED webhook (test mode)
+      2026-11-23T11:04:05.980+0700	INFO	worker/consumer.go:218	Received transcode job	{"jobID": "b4a62c02-33b9-481b-a801-cb52588ff12a", "videoID": "c10f3f7f-d6df-4923-b14e-2730c1e2d3db", "attempt": 1}
+      2026-11-23T11:04:06.087+0700	INFO	transcoder/ffmpeg.go:211	Starting FFmpeg HLS transcoding	{"input": "/tmp/transcode/b4a62c02-33b9-481b-a801-cb52588ff12a/raw.mp4", "sourceHeight": 1080, "hasAudio": true, "renditions": 2}
+      2026-11-23T11:04:23.076+0700	WARN	worker/consumer.go:254	FAULT_EXIT_BEFORE_ACK: exiting after the webhook, before the ack	{"jobID": "b4a62c02-33b9-481b-a801-cb52588ff12a", "videoID": "c10f3f7f-d6df-4923-b14e-2730c1e2d3db", "attempt": 1}
+  PASS  faulty worker exited at the fault point (code 3)
+  PASS  the webhook landed before the crash: video complete
+  PASS  2 keys recorded before the crash
+   [11:04:23.650] docker start pipevid-transcode-worker-1; NATS should redeliver after AckWait
+   [11:05:32.067] normal worker log for the job:
+      2026-11-23T11:05:05.982+0700	INFO	worker/consumer.go:218	Received transcode job	{"jobID": "b4a62c02-33b9-481b-a801-cb52588ff12a", "videoID": "c10f3f7f-d6df-4923-b14e-2730c1e2d3db", "attempt": 2}
+      2026-11-23T11:05:06.081+0700	INFO	transcoder/ffmpeg.go:211	Starting FFmpeg HLS transcoding	{"input": "/tmp/transcode/b4a62c02-33b9-481b-a801-cb52588ff12a/raw.mp4", "sourceHeight": 1080, "hasAudio": true, "renditions": 2}
+      2026-11-23T11:05:31.720+0700	INFO	worker/consumer.go:250	COMPLETED webhook was a no-op	{"jobID": "b4a62c02-33b9-481b-a801-cb52588ff12a", "videoID": "c10f3f7f-d6df-4923-b14e-2730c1e2d3db", "attempt": 2, "reason": "duplicate"}
+      2026-11-23T11:05:31.721+0700	INFO	worker/consumer.go:263	Transcode job completed	{"jobID": "b4a62c02-33b9-481b-a801-cb52588ff12a", "videoID": "c10f3f7f-d6df-4923-b14e-2730c1e2d3db", "attempt": 2, "hlsMasterURL": "/hls-streams/videos/c10f3f7f-d6df-4923-b14e-273
+  PASS  job was redelivered (attempt 2)
+  PASS  redelivered COMPLETED was a duplicate no-op
+  PASS  redelivered job was acked
+  PASS  still exactly 2 keys (no duplicate records)
+  PASS  both keys applied once
+  PASS  final status still complete
+  PASS  hls_url unchanged
+  PASS  still one video row
+
+== Result: 14 passed, 0 failed ==
+exit=0

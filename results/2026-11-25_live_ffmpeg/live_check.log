@@ -1,0 +1,37 @@
+[08:58:59.928] == Live check against https://pipevid.quanh.top — 2026-11-25T08:58:59.927Z ==
+[08:59:00.455] streamer livecheck_1795597139929@bench.test; livestream_id=cf6c8180-1592-4ad7-8d72-23fa43acb3ca; RTMP rtmp://live.pipevid.com/live/<khóa đã ẩn>
+[08:59:00.455] -- 1. Bắt đầu phát (ffmpeg → rtmp://…:1935/live/<khóa>)
+[08:59:00.906]    started
+[08:59:01.950]   PASS  SRS gọi on_publish, backend đánh dấu kênh đang phát (is_live=true)
+[08:59:01.991]   PASS  kênh xuất hiện trong danh sách đang phát
+[08:59:01.992] -- 2. Người xem mở phòng ở một trình duyệt khác (Chrome không giao diện, khách)
+[08:59:22.037]   PASS  người xem nhận HLS live và video chạy (currentTime tăng trong 10 s) (3.2 → 13.1 s)
+[08:59:22.037]   PASS  trình duyệt tải playlist và segment live (9 yêu cầu HLS)
+[08:59:22.037] -- 3. Ngắt nguồn phát 15 s rồi phát lại
+[08:59:22.287]    stopped
+[08:59:37.403]    sau 15 s ngắt: is_live=true
+[08:59:38.381]    started
+[08:59:39.420]   PASS  kết nối lại: backend nhận phiên phát mới (is_live=true)
+[09:00:01.430]   PASS  người xem tự xem tiếp sau khi nguồn phát lại, không cần tải lại (5.8 → 15.6 s)
+[09:00:01.907] -- 4. Kết thúc buổi phát
+[09:00:02.032]    POST /studio/live/end → 200
+[09:00:02.331]    stopped
+[09:00:07.451]   PASS  kênh hết trạng thái đang phát
+[09:00:07.548]    lịch sử buổi phát: [{"id":"9e7969c0-3eca-47c4-abb1-df2509749cd8","livestream_id":"cf6c8180-1592-4ad7-8d72-23fa43acb3ca","title":"My Livestream","thumbnail_url":"","category":"General","started_at":"2026-11-25T08:58:59.904047Z","ended_at":"2026-11-25T09:00:00.746269Z","replay_video_id":"0682dad4-f7eb-4a6c-a8ed-b16cce263f39","duration_secs":60,"hearts":0,"chat_messages":0,"unique_chatters":0}]
+[09:00:07.548]   PASS  lịch sử buổi phát ghi nhận phiên đã kết thúc
+[09:00:08.060]    log SRS/app (trích):
+[09:00:08.309]      app| {"level":"info","time":"2026-11-25T08:57:28Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.11 - POST /v1/live/auth?secret=<ẩn> - 200 10"}
+[09:00:08.309]      app| {"level":"info","time":"2026-11-25T08:58:59Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.11 - POST /v1/live/auth?secret=<ẩn> - 200 10"}
+[09:00:08.310]      app| {"level":"info","time":"2026-11-25T08:59:20Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.11 - POST /v1/live/unpublish?secret=<ẩn> - 200 10"}
+[09:00:08.310]      app| {"level":"info","time":"2026-11-25T08:59:21Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.11 - POST /v1/live/dvr?secret=<ẩn> - 200 10"}
+[09:00:08.310]      app| {"level":"info","time":"2026-11-25T08:59:37Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.11 - POST /v1/live/auth?secret=<ẩn> - 200 10"}
+[09:00:08.310]      app| {"level":"info","time":"2026-11-25T09:00:00Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.11 - POST /v1/live/unpublish?secret=<ẩn> - 200 10"}
+[09:00:08.310]      app| {"level":"info","time":"2026-11-25T09:00:01Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.11 - POST /v1/live/dvr?secret=<ẩn> - 200 10"}
+[09:00:09.051]      srs| [2026-11-25 08:59:37.350][INFO][1][02476422] dvr stream <khóa đã ẩn> to file ./objs/dvr/live/<khóa>
+[09:00:09.052]      srs| [2026-11-25 08:59:37.350][INFO][1][02476422] start publish mr=0/350, p1stpt=20000, pnt=5000, tcp_nodelay=0
+[09:00:09.052]      srs| [2026-11-25 09:00:00.750][INFO][1][02476422] cleanup when unpublish
+[09:00:09.052]      srs| [2026-11-25 09:00:00.755][INFO][1][02476422] http: on_unpublish ok, client_id=02476422, url=http://app:8080/v1/live/<khóa>?secret=<ẩn> request={"server_id":"vid-62u917b","s
+[09:00:09.052]      srs| thread [1][02476422]: do_publishing() [./src/app/srs_app_rtmp_conn.cpp:1011][errno=4]
+[09:00:09.052]      srs| [2026-11-25 09:00:01.020][INFO][1][10678076] http hook on_dvr success. client_id=02476422, url=http://app:8080/v1/live/<khóa>?secret=<ẩn> request={"server_id":"vid-62u917b","serv
+[09:00:09.240] 
+== Result: 8 passed, 0 failed ==

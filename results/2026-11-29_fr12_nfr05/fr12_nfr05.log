@@ -1,0 +1,23 @@
+== FR-12 / NFR-05 check against https://pipevid.quanh.top — video 3ad96647-f6a9-4710-9796-5c0fc274014a — run mx158xjm — 2026-11-29T01:11:48.178Z ==
+  PASS  đăng ký A, B → 201 — mong đợi 201,201, thực tế 201,201
+-- NFR-05 Kiểm soát truy cập API quản trị (/v1/admin/* chỉ nhận X-Internal-Token)
+  PASS  N1 khách GET /admin/dashboard → 401 — mong đợi 401, thực tế 401
+  PASS  N2 user thường GET /admin/users → 401 — mong đợi 401, thực tế 401
+  PASS  N3 user thường GET /admin/workers → 401 — mong đợi 401, thực tế 401
+  PASS  N4 user thường POST /admin/videos/:id/ban → 401 — mong đợi 401, thực tế 401
+  PASS  N5 user thường POST /admin/users/:id/ban (khóa B) → 401 — mong đợi 401, thực tế 401
+  PASS  N6 user thường + X-Internal-Token giả → 401 — mong đợi 401, thực tế 401
+  PASS  N7 video vẫn công khai sau N4 (không bị khóa) — mong đợi 200 complete, thực tế 200 complete
+  PASS  N8 B vẫn dùng được tài khoản — mong đợi 200, thực tế 200
+-- FR-12 Lưu và khôi phục vị trí xem
+  PASS  R1 khách PUT /videos/:id/progress → 401 — mong đợi 401, thực tế 401
+  PASS  R2 A lưu vị trí -5 s → 400 — mong đợi 400, thực tế 400
+  PASS  R3 A lưu vị trí 47.5 s → 202 — mong đợi 202, thực tế 202
+  PASS  R4 A đọc lại vị trí — mong đợi 47.5, thực tế 47.5
+   đọc lại được sau 67 ms
+  PASS  R5 B không thấy vị trí của A — mong đợi 0, thực tế 0
+  PASS  R6 giao diện: A mở lại video, trình phát bắt đầu từ ≈47.5 s — mong đợi true, thực tế true
+   currentTime khi kiểm = 47.50 s
+  PASS  R7 giao diện: B mở cùng video, bắt đầu từ đầu (< 10 s) — mong đợi true, thực tế true
+   currentTime của B = 0.00 s
+== Kết quả: 16 PASS / 0 FAIL — 2026-11-29T01:12:03.726Z ==

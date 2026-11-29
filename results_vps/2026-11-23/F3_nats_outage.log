@@ -1,0 +1,34 @@
+# F3 nats_outage.sh — 2026-11-23T10:14:26+07:00 — prod stack (docker), NATS container pipevid-nats-1, worker container 0.0.1, AckWait 60 s
+== NATS outage analysis against http://127.0.0.1:8080 (run 179540366620803) ==
+  PASS  backend is healthy
+  PASS  a worker is running
+
+-- S1: NATS down when the upload is confirmed
+[10:14:26.795] video 9743f0a9-be29-4d4c-9c08-e9904354f8b6 uploaded; status=pending
+[10:14:26.798] docker stop pipevid-nats-1
+[10:16:43.723] confirm-upload with NATS down → HTTP 503; status=pending; job=458abdd7-e07b-478f-83b4-6f56805b51e2
+  PASS  API answers 503 instead of accepting a job it cannot queue
+  PASS  video is not left stuck in a queued state
+[10:16:43.851] docker start pipevid-nats-1
+[10:16:44.160] NATS healthy again after 0 s
+[10:17:45.199] confirm-upload accepted again -1 s after NATS restarted (attempt 60)
+  FAIL  the same video can be confirmed once NATS is back (expected 'true', got 'false')
+  FAIL  …and is transcoded (expected 'complete', got 'timeout')
+  FAIL  exactly one job, two webhook keys (expected 'COMPLETED:applied,PROCESSING:applied', got '-')
+
+-- S2: NATS down while the worker is transcoding (120 s clip)
+  FAIL  confirm accepted (expected '200', got '503')
+[10:22:24.626] job f3a3da89-7b15-4d43-927e-d0934dbb0ea8 is pending; docker stop pipevid-nats-1
+  FAIL  video still completes while NATS is down (result goes over HTTP) (expected 'complete', got 'timeout')
+[10:25:25.092] completed 180 s after NATS went down; keys=-
+[10:25:25.107] docker start pipevid-nats-1
+[10:25:25.404] waiting for NATS to redeliver the un-acked job (AckWait 60 s)…
+[10:27:05.408] worker log lines for job f3a3da89-7b15-4d43-927e-d0934dbb0ea8:
+  FAIL  still exactly one job, two webhook keys (duplicate webhook did not add a record) (expected 'COMPLETED:applied,PROCESSING:applied', got '-')
+  PASS  video unchanged and playable
+  PASS  one video row
+
+-- S3: NATS restarts with jobs waiting in the stream (4 × 30 s clip, 1 worker)
+[10:27:08.233] 4 jobs confirmed; statuses: pending pending pending pending 
+[10:27:20.238] docker restart pipevid-nats-1 (while job 1 runs and 2–4 wait)
+[10:30:05] DỪNG TAY ở S3: backend đã mất kết nối NATS vĩnh viễn từ S1 nên 4 job S3 không thể chạy; xem F3_app_nats.log

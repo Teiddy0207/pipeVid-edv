@@ -1,0 +1,85 @@
+# API acceptance (SAU khi sửa) — 2026-11-23T10:48:09+07:00 — backend 0.0.15 (HLS ký link + xóa media), nginx chặn /hls-streams/
+== API acceptance against https://pipevid.quanh.top (run 179540568931399) — 2026-11-23T10:48:09+07:00 ==
+-- G. Khách (không token) gọi API bảo vệ
+  PASS  G1 GET /user/profile → 401
+  PASS  G2 POST /studio/upload-url → 401
+  PASS  G3 POST /studio/confirm-upload → 401
+  PASS  G4 GET /studio/live/key → 401
+  PASS  G5 GET /studio/videos → 401
+  PASS  G6 PUT /studio/videos/:id → 401
+  PASS  G7 DELETE /studio/videos/:id → 401
+  PASS  G8 token giả → 401
+-- Tạo 2 tài khoản A (chủ video) và B (người khác)
+  PASS  đăng ký A → 201
+  PASS  đăng ký B → 201
+  PASS  A đăng nhập có access + refresh token
+   [10:48:13.387] A id=64131224-6e05-4253-b9e7-8fa07e534709
+-- TC-04 Cập nhật hồ sơ
+  PASS  TC-04 PUT /user/profile → 200
+  PASS  TC-04 GET /user/profile trả tên mới
+  PASS  TC-04 DB lưu tên mới
+-- TC-05 Cập nhật sở thích
+  PASS  TC-05 PUT /user/preferences (Music, Gaming) → 200
+   [10:48:14.171] GET /user/preferences: {"categories":["Gaming","Music"]}
+  PASS  TC-05 GET trả đúng 2 thể loại
+  PASS  TC-05 7 thể loại (quá 6) → 400
+  PASS  TC-05 feed cá nhân hóa → 200
+-- A tải lên video chuẩn 30 s và chờ chuyển mã
+  PASS  confirm-upload → 200
+   [10:48:15.140] video=160653b2-f0ee-4db3-b859-08b0882edabc raw=raw-uploads/160653b2-f0ee-4db3-b859-08b0882edabc/raw.mp4
+  PASS  video complete
+   [10:48:42.047] hls_url=/s/8GGeUrNVJCyjchzYr9W3SQ/1795428000/160653b2-f0ee-4db3-b859-08b0882edabc/master.m3u8
+   [10:48:42.460] segment=https://media.quanh.top/s/8GGeUrNVJCyjchzYr9W3SQ/1795428000/160653b2-f0ee-4db3-b859-08b0882edabc/v480p_file000.ts
+-- V. Chống trùng lượt xem (vé ≥10 s, 1 lượt / người / video / 60 s)
+   [10:48:42.742] vé 1 cấp lúc 10:48:42.740
+  PASS  V1 ghi nhận ngay (<10 s) → 425
+   [10:48:54.103] sau 11 s: {"video_id":"160653b2-f0ee-4db3-b859-08b0882edabc","recorded":true,"total_views":1}
+  PASS  V2 sau 11 s → recorded=true
+   [10:48:54.289] dùng lại vé 1: {"success":false,"code":400,"error":"view ticket required (POST /videos/{id}/view-session first): view ticket is invalid, expired or already used"} 400
+  PASS  V3 dùng lại vé đã đổi → không được tính
+   [10:49:05.625] vé 2 trong 60 s: {"video_id":"160653b2-f0ee-4db3-b859-08b0882edabc","recorded":false,"total_views":1}
+  PASS  V4 vé mới, cùng người, trong 60 s → recorded=false
+   [10:49:05.633] views trong DB trước=0; Redis chưa đồng bộ (view-sync 2 phút) — đọc lại ở cuối
+-- TC-24 Sửa video (chủ và người khác)
+  PASS  TC-24 A sửa tiêu đề → 200
+  PASS  TC-24 DB có tiêu đề mới
+   [10:49:06.226] B sửa video của A → HTTP 403
+  PASS  TC-24 B sửa video của A bị từ chối (403/404)
+  PASS  TC-24 DB không đổi sau lệnh của B
+-- U. Không công khai (unlisted)
+  PASS  A đặt unlisted → 200
+  PASS  U1 không có trong danh sách công khai
+  PASS  U2 khách mở bằng link → 200
+-- P. Riêng tư (private): metadata và media
+  PASS  A đặt private → 200
+  PASS  P1 khách GET /videos/:id → 404
+  PASS  P2 B GET /videos/:id → 404
+  PASS  P3 A (chủ) GET /videos/:id → 200
+   [10:49:07.982] khách mở đường dẫn lưu trữ gốc /hls-streams/...: master → 403 ; segment → 403
+  PASS  P4 khách mở thẳng master.m3u8 (đường dẫn gốc) bị chặn
+  PASS  P5 khách tải thẳng segment (đường dẫn gốc) bị chặn
+  PASS  P6 link giả (token sai) bị chặn
+  PASS  P7 B không lấy được hls_url mới (API 404)
+   [10:49:08.487] link có chữ ký đã cấp lúc video còn công khai, sau khi chuyển riêng tư → 200 (hết hạn lúc 17:00:00)
+  PASS  P8 link cấp TRƯỚC khi chuyển riêng tư còn hiệu lực đến hạn (giới hạn đã biết, ghi nhận)
+-- TC-25 Xóa video
+   [10:49:08.661] B xóa video của A → HTTP 403
+  PASS  TC-25 B xóa video của A bị từ chối (403/404)
+  PASS  TC-25 video vẫn còn sau lệnh của B
+   [10:49:08.978] A xóa → HTTP 200
+  PASS  TC-25 A xóa video của mình → 2xx
+  PASS  TC-25 GET /videos/:id sau xóa → 404
+  PASS  TC-25 không còn trong Studio của A
+   [10:49:09.379] DB sau xóa: 0 dòng videos
+   [10:49:10.187] sau xóa: link có chữ ký cũ master → 404 ; segment → 404 ; MinIO hls-streams/videos/160653b2-f0ee-4db3-b859-08b0882edabc/master.m3u8 → 404 ; raw-videos → 404
+  PASS  TC-25 link có chữ ký cũ không còn phát được sau khi xóa
+  PASS  TC-25 tệp HLS bị gỡ khỏi MinIO
+  PASS  TC-25 tệp gốc bị gỡ khỏi MinIO
+-- TC-03 Đăng xuất: phiên trình duyệt và refresh token phía server
+  PASS  TC-03 logout → 204
+  PASS  TC-03 refresh bằng token đã đăng xuất → 401
+   [10:49:10.736] access token cũ sau logout gọi /user/profile → 200 (JWT không trạng thái, hết hạn sau JWT_TOKEN_EXPIRY=1h)
+  PASS  TC-03 access token cũ còn hiệu lực đến khi hết hạn (ghi nhận, không phải lỗi chặn)
+
+== Result: 51 passed, 0 failed ==
+exit=0

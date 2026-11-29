@@ -1,0 +1,73 @@
+# docker logs pipevid-app-1 — dòng liên quan NATS/confirm, 10:14–10:36
+{"level":"error","time":"2026-11-23T03:16:43Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:43Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:44Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:44Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:45Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:45Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:46Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:46Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:47Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:47Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:48Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:48Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:49Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:49Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:50Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:50Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:51Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:51Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:52Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:52Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:53Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:53Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:54Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:54Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:55Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:55Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:56Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:56Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:57Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:57Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:58Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:58Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:16:59Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:16:59Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:17:00Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:17:00Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:17:01Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:17:01Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+{"level":"error","time":"2026-11-23T03:17:02Z","caller":"/app/internal/controller/restapi/v1/video.go:244","message":"VideoUseCase - ConfirmUpload - Enqueue: transcode queue unavailable, please retry (publish: nats: connection closed)%!(EXTRA string=restapi - v1 - confirmVideoUpload)"}
+{"level":"info","time":"2026-11-23T03:17:02Z","caller":"/go/pkg/mod/github.com/gofiber/fiber/v2@v2.52.14/ctx.go:1040","message":"172.19.0.1 - POST /v1/studio/confirm-upload - 503 80"}
+
+# docker logs pipevid-transcode-worker-1 — 10:14–10:36
+runtime.main
+	/usr/local/go/src/runtime/proc.go:285
+2026-11-23T10:30:01.534+0700	WARN	worker/consumer.go:137	Fetch failed	{"error": "nats: invalid subscription\nnats: subscription closed"}
+sonla/transcode/internal/worker.(*TranscodeWorker).Start
+	/src/internal/worker/consumer.go:137
+main.main
+	/src/cmd/worker/main.go:52
+runtime.main
+	/usr/local/go/src/runtime/proc.go:285
+2026-11-23T10:30:02.534+0700	WARN	worker/consumer.go:137	Fetch failed	{"error": "nats: invalid subscription\nnats: subscription closed"}
+sonla/transcode/internal/worker.(*TranscodeWorker).Start
+	/src/internal/worker/consumer.go:137
+main.main
+	/src/cmd/worker/main.go:52
+runtime.main
+	/usr/local/go/src/runtime/proc.go:285
+2026-11-23T10:30:03.534+0700	WARN	worker/consumer.go:137	Fetch failed	{"error": "nats: invalid subscription\nnats: subscription closed"}
+sonla/transcode/internal/worker.(*TranscodeWorker).Start
+	/src/internal/worker/consumer.go:137
+main.main
+	/src/cmd/worker/main.go:52
+runtime.main
+	/usr/local/go/src/runtime/proc.go:285
+2026-11-23T10:30:04.535+0700	WARN	worker/consumer.go:137	Fetch failed	{"error": "nats: invalid subscription\nnats: subscription closed"}
+sonla/transcode/internal/worker.(*TranscodeWorker).Start
+	/src/internal/worker/consumer.go:137
+main.main
+	/src/cmd/worker/main.go:52
+runtime.main
+	/usr/local/go/src/runtime/proc.go:285

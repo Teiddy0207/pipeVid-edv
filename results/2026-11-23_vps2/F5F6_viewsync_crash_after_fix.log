@@ -1,0 +1,38 @@
+# F5/F6 view-sync crash windows (SAU khi sửa) — 2026-11-23T11:07:13+07:00 — view-sync 0.0.3, backend 0.0.16
+== F5/F6 view-sync crash windows on video b5e827bd-9e3e-45b7-b6d3-73b8f6570d83 (ghcr.io/teiddy0207/pipevid-view-sync:0.0.3, run 179540683325388) — 2026-11-23T11:07:13+07:00 ==
+   [11:07:13.342] docker stop pipevid-view-sync-1 (only one-shot runs from now on)
+   [11:07:13.882] baseline after a clean flush: DB=160 counter=0 inflight=0 batch= API=160
+  PASS  baseline: nothing pending
+-- F5: crash BEFORE commit
+   [11:07:15.022] seeded 100 views (reference +100): DB=160 counter=100 inflight=0 batch= API=260
+      vs| VIEW_SYNC_FAULT=before_commit: exiting
+  PASS  F5 one-shot exited at the fault (code 3)
+   [11:07:16.177] after crash before commit: DB=160 counter=0 inflight=100 batch=0f24e419 API=260
+  PASS  F5 DB unchanged (transaction rolled back)
+  PASS  F5 the 100 views wait in the in-flight batch
+  PASS  F5 API total neither lost nor doubled
+   [11:07:17.328] 7 more views arrive while the batch is stuck (reference +107): DB=160 counter=7 inflight=100 batch=0f24e419 API=267
+  PASS  F5 API total includes them
+  PASS  F5 next clean run exits 0
+   [11:07:19.010] after recovery run: DB=267 counter=0 inflight=0 batch= API=267
+  PASS  F5 DB = baseline + 107 (leftover batch + new views, each once)
+  PASS  F5 Redis clean
+-- F6: crash AFTER commit, before the in-flight batch is released
+   [11:07:20.243] seeded 50 views (reference +50): DB=267 counter=50 inflight=0 batch= API=317
+      vs| VIEW_SYNC_FAULT=after_commit: exiting
+  PASS  F6 one-shot exited at the fault (code 3)
+   [11:07:21.288] after crash after commit: DB=317 counter=0 inflight=50 batch=3e85803f API=317
+  PASS  F6 DB already has the 50 (committed)
+  PASS  F6 batch still in Redis
+   [11:07:22.351] API total while the committed batch is still in flight: 317 (reference 317; difference 0)
+  PASS  F6 API total during the window equals the reference
+   [11:07:22.462] 3 more views arrive (reference +53): DB=317 counter=3 inflight=50 batch=3e85803f API=320
+  PASS  F6 next clean run exits 0
+   [11:07:23.525] after recovery run: DB=320 counter=0 inflight=0 batch= API=320
+  PASS  F6 DB = B1 + 53 (the committed batch was NOT applied twice)
+  PASS  F6 Redis clean
+  PASS  F6 API total equals the reference
+   [11:07:24.681] docker start pipevid-view-sync-1
+
+== Result: 17 passed, 0 failed ==
+exit=0

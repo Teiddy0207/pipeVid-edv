@@ -1,0 +1,24 @@
+{"Time":"2026-10-31T15:12:23.581831829+07:00","Action":"start","Package":"pipevid/live-agg"}
+{"Time":"2026-10-31T15:12:23.588252518+07:00","Action":"output","Package":"pipevid/live-agg","Output":"?   \tpipevid/live-agg\t[no test files]\n"}
+{"Time":"2026-10-31T15:12:23.598788869+07:00","Action":"skip","Package":"pipevid/live-agg","Elapsed":0.017}
+{"Time":"2026-10-31T15:12:27.453026941+07:00","Action":"start","Package":"pipevid/live-agg/module"}
+{"Time":"2026-10-31T15:12:27.460168764+07:00","Action":"run","Package":"pipevid/live-agg/module","Test":"TestParseEntry"}
+{"Time":"2026-10-31T15:12:27.460228848+07:00","Action":"output","Package":"pipevid/live-agg/module","Test":"TestParseEntry","Output":"=== RUN   TestParseEntry\n"}
+{"Time":"2026-10-31T15:12:27.460695497+07:00","Action":"output","Package":"pipevid/live-agg/module","Test":"TestParseEntry","Output":"--- PASS: TestParseEntry (0.00s)\n"}
+{"Time":"2026-10-31T15:12:27.4608627+07:00","Action":"pass","Package":"pipevid/live-agg/module","Test":"TestParseEntry","Elapsed":0}
+{"Time":"2026-10-31T15:12:27.461034307+07:00","Action":"run","Package":"pipevid/live-agg/module","Test":"TestMatchSession_UsesEventTime"}
+{"Time":"2026-10-31T15:12:27.461129762+07:00","Action":"output","Package":"pipevid/live-agg/module","Test":"TestMatchSession_UsesEventTime","Output":"=== RUN   TestMatchSession_UsesEventTime\n"}
+{"Time":"2026-10-31T15:12:27.461371604+07:00","Action":"output","Package":"pipevid/live-agg/module","Test":"TestMatchSession_UsesEventTime","Output":"--- PASS: TestMatchSession_UsesEventTime (0.00s)\n"}
+{"Time":"2026-10-31T15:12:27.461542059+07:00","Action":"pass","Package":"pipevid/live-agg/module","Test":"TestMatchSession_UsesEventTime","Elapsed":0}
+{"Time":"2026-10-31T15:12:27.461710935+07:00","Action":"run","Package":"pipevid/live-agg/module","Test":"TestBuildPlan_SumsHeartsAndKeepsChats"}
+{"Time":"2026-10-31T15:12:27.469878024+07:00","Action":"output","Package":"pipevid/live-agg/module","Test":"TestBuildPlan_SumsHeartsAndKeepsChats","Output":"=== RUN   TestBuildPlan_SumsHeartsAndKeepsChats\n"}
+{"Time":"2026-10-31T15:12:27.469970544+07:00","Action":"output","Package":"pipevid/live-agg/module","Test":"TestBuildPlan_SumsHeartsAndKeepsChats","Output":"--- PASS: TestBuildPlan_SumsHeartsAndKeepsChats (0.00s)\n"}
+{"Time":"2026-10-31T15:12:27.469991655+07:00","Action":"pass","Package":"pipevid/live-agg/module","Test":"TestBuildPlan_SumsHeartsAndKeepsChats","Elapsed":0}
+{"Time":"2026-10-31T15:12:27.4700046+07:00","Action":"run","Package":"pipevid/live-agg/module","Test":"TestApply_RedeliveredBatchCountsOnce"}
+{"Time":"2026-10-31T15:12:27.470013334+07:00","Action":"output","Package":"pipevid/live-agg/module","Test":"TestApply_RedeliveredBatchCountsOnce","Output":"=== RUN   TestApply_RedeliveredBatchCountsOnce\n"}
+{"Time":"2026-10-31T15:12:27.470022283+07:00","Action":"output","Package":"pipevid/live-agg/module","Test":"TestApply_RedeliveredBatchCountsOnce","Output":"    store_test.go:38: LIVE_AGG_TEST_PG_URL not set\n"}
+{"Time":"2026-10-31T15:12:27.47003304+07:00","Action":"output","Package":"pipevid/live-agg/module","Test":"TestApply_RedeliveredBatchCountsOnce","Output":"--- SKIP: TestApply_RedeliveredBatchCountsOnce (0.00s)\n"}
+{"Time":"2026-10-31T15:12:27.470042417+07:00","Action":"skip","Package":"pipevid/live-agg/module","Test":"TestApply_RedeliveredBatchCountsOnce","Elapsed":0}
+{"Time":"2026-10-31T15:12:27.470051849+07:00","Action":"output","Package":"pipevid/live-agg/module","Output":"PASS\n"}
+{"Time":"2026-10-31T15:12:27.471581064+07:00","Action":"output","Package":"pipevid/live-agg/module","Output":"ok  \tpipevid/live-agg/module\t0.018s\n"}
+{"Time":"2026-10-31T15:12:27.471630969+07:00","Action":"pass","Package":"pipevid/live-agg/module","Elapsed":0.019}

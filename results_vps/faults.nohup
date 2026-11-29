@@ -1,0 +1,43 @@
+[2026-11-25 16:38:52] L rep 1: stop prod live-agg, start fault live-agg
+[2026-11-25 16:38:56]   fault live-agg exited with code 3 after 3 s
+[2026-11-25 16:38:59]   start prod live-agg again
+[2026-11-25 16:39:00]   load script exit 0, 4 s after the fault;  sent in 2.9 s: chats 200 ok / 0 rejected, hearts 2000 ok / 0 rejected; hearts 2000 2000 0; chat_messages 200 200 0; unique_chatters ≥ 4 4 0; converge after last request: 1235 ms;{"chats":200,"hearts":2000,"users":4,"concurrency":20,"accepted":{"chats":200,"hearts":2000},"stored":{"id":"ee252cd4-42d1-4e24-ba01-490146efc8ea","livestream_id":"2a4eedc0-bade-4b13-9ee9-4b37ee99d83d","title":"My Livestream","thumbnail_url":"","category":"General","started_at":"2026-11-25T09:38:55.016699Z","hearts":2000,"chat_messages":200,"unique_chatters":4},"stored_chat_rows":200,"converge_ms":1235,"chat_p50":94,"chat_p95":180.5,"heart_p50":20.6,"heart_p95":92.2};
+[2026-11-25 16:39:45] L rep 2: stop prod live-agg, start fault live-agg
+[2026-11-25 16:39:50]   fault live-agg exited with code 3 after 3 s
+[2026-11-25 16:39:53]   start prod live-agg again
+[2026-11-25 16:39:54]   load script exit 0, 4 s after the fault;  sent in 2.7 s: chats 200 ok / 0 rejected, hearts 2000 ok / 0 rejected; hearts 2000 2000 0; chat_messages 200 200 0; unique_chatters ≥ 4 4 0; converge after last request: 1231 ms;{"chats":200,"hearts":2000,"users":4,"concurrency":20,"accepted":{"chats":200,"hearts":2000},"stored":{"id":"14240a7c-c16a-4358-8aa9-6e5da7f121da","livestream_id":"2a4eedc0-bade-4b13-9ee9-4b37ee99d83d","title":"My Livestream","thumbnail_url":"","category":"General","started_at":"2026-11-25T09:39:48.803228Z","hearts":2000,"chat_messages":200,"unique_chatters":4},"stored_chat_rows":200,"converge_ms":1231,"chat_p50":66.3,"chat_p95":127,"heart_p50":21.9,"heart_p95":67.1};
+[2026-11-25 16:40:39] L rep 3: stop prod live-agg, start fault live-agg
+[2026-11-25 16:40:43]   fault live-agg exited with code 3 after 3 s
+[2026-11-25 16:40:46]   start prod live-agg again
+[2026-11-25 16:40:47]   load script exit 0, 4 s after the fault;  sent in 3.1 s: chats 200 ok / 0 rejected, hearts 2000 ok / 0 rejected; hearts 2000 2000 0; chat_messages 200 200 0; unique_chatters ≥ 4 4 0; converge after last request: 832 ms;{"chats":200,"hearts":2000,"users":4,"concurrency":20,"accepted":{"chats":200,"hearts":2000},"stored":{"id":"be8219e2-5c2f-4935-882f-8ae1b992129d","livestream_id":"2a4eedc0-bade-4b13-9ee9-4b37ee99d83d","title":"My Livestream","thumbnail_url":"","category":"General","started_at":"2026-11-25T09:40:42.344785Z","hearts":2000,"chat_messages":200,"unique_chatters":4},"stored_chat_rows":200,"converge_ms":832,"chat_p50":74.4,"chat_p95":128.6,"heart_p50":25.3,"heart_p95":84.3};
+== Webhook signature on the deployed backend image (ghcr.io/teiddy0207/pipevid-backend:0.0.16) — 2026-11-25T16:41:32+07:00 ==
+valid signature (control; body points to no video, so anything but 401 means the signature passed): 404
+wrong secret: 401
+tampered body (signed PROCESSING, sent COMPLETED): 401
+missing signature headers: 401
+timestamp 10 min old (replay): 401
+timestamp 10 min ahead: 401
+garbage timestamp: 401
+[2026-11-25 16:41:33] D: DLQ end to end
+== DLQ end to end — 2026-11-25T16:41:33+07:00; account dlq_17955995301608@bench.test; video 390d4de2-79a1-4f59-aa49-808197d83b17 ==
+input: 2 MB of random bytes uploaded as clip.mp4 (not a video)
+confirm-upload: HTTP 200
+final status: failed after 41 s
+job: 7cfc20e0-29cf-41fa-826f-d10af691997b
+-- worker log for the job:
+2026-11-25T16:41:33.762+0700	INFO	worker/consumer.go:218	Received transcode job	{"jobID": "7cfc20e0-29cf-41fa-826f-d10af691997b", "videoID": "390d4de2-79a1-4f59-aa49-808197d83b17", "attempt": 1}
+2026-11-25T16:41:33.884+0700	ERROR	worker/consumer.go:276	Transcode attempt failed, will retry	{"jobID": "7cfc20e0-29cf-41fa-826f-d10af691997b", "videoID": "390d4de2-79a1-4f59-aa49-808197d83b17", "attempt": 1, "error": "transcode: ffprobe /tmp/transcode/7cfc20
+2026-11-25T16:41:43.885+0700	INFO	worker/consumer.go:218	Received transcode job	{"jobID": "7cfc20e0-29cf-41fa-826f-d10af691997b", "videoID": "390d4de2-79a1-4f59-aa49-808197d83b17", "attempt": 2}
+2026-11-25T16:41:43.993+0700	ERROR	worker/consumer.go:276	Transcode attempt failed, will retry	{"jobID": "7cfc20e0-29cf-41fa-826f-d10af691997b", "videoID": "390d4de2-79a1-4f59-aa49-808197d83b17", "attempt": 2, "error": "transcode: ffprobe /tmp/transcode/7cfc20
+2026-11-25T16:42:13.998+0700	INFO	worker/consumer.go:218	Received transcode job	{"jobID": "7cfc20e0-29cf-41fa-826f-d10af691997b", "videoID": "390d4de2-79a1-4f59-aa49-808197d83b17", "attempt": 3}
+2026-11-25T16:42:14.103+0700	ERROR	worker/consumer.go:281	Transcode job failed on its last attempt, dead-lettering	{"jobID": "7cfc20e0-29cf-41fa-826f-d10af691997b", "videoID": "390d4de2-79a1-4f59-aa49-808197d83b17", "attempt": 3, "error": "transcode: ffprobe /
+-- backend log (DLQ):
+-- DB: video row
+failed|t
+-- DB: processed_webhooks for the job
+7cfc20e0-29cf-41fa-826f-d10af691997b:FAILED
+7cfc20e0-29cf-41fa-826f-d10af691997b:PROCESSING
+-- owner notifications:
+jq: error (at <stdin>:0): Cannot index boolean with string "type"
+[2026-11-25 16:42:15] D done
+[2026-11-25 16:42:15] done

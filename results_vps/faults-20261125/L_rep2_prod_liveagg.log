@@ -1,0 +1,1 @@
+{"level":"info","ts":1795599593.7199802,"caller":"src/main.go:62","msg":"LiveAgg: consuming","stream":"live:events","group":"live-agg","consumer":"67cfeb660d5c","batch":200,"claim_idle":30}

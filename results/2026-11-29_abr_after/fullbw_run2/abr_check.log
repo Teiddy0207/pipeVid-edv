@@ -1,0 +1,20 @@
+[t=   0.0 s] == ABR check, video cd0943d7-59f2-4d40-8742-7b701cb2d325, https://pipevid.quanh.top — 2026-11-29T01:21:16.193Z ==
+[t=   0.0 s]    bitrate HLS: 720p ≈ 2.800 kbit/s, 480p ≈ 1.000 kbit/s (+ âm thanh)
+[t=   0.4 s]    điều kiện mạng lúc mở trang: không giới hạn
+[t=   3.8 s]    mở trang → DOM sẵn sàng 1598 ms; mở trang → khung hình đầu tiên chạy (currentTime > 0) 3373 ms
+[t=   7.8 s]    chế độ chất lượng mặc định: có mục "Tự động" trên trình phát
+[t=   7.8 s] -- pha A băng thông đầy đủ trong 25 s
+[t=  32.8 s]    segment tải trong pha: 720p#16@8s 720p#17@8s 720p#18@9s 720p#19@9s 720p#20@9s 720p#21@9s 720p#22@10s 720p#23@10s 720p#24@10s 720p#25@10s 720p#26@10s 720p#27@11s 720p#28@11s 720p#29@11s; vị trí phát 29.0 s
+[t=  33.3 s] -- pha B bóp còn 1.200 kbit/s trong 50 s
+[t=  83.3 s]    segment tải trong pha: (không có); vị trí phát 79.5 s
+[t=  83.7 s] -- pha C trả lại đầy đủ trong 40 s
+[t= 123.7 s]    segment tải trong pha: (không có); vị trí phát 119.8 s
+[t= 124.1 s] -- tổng hợp: 30 segment; số lần đổi mức 1: 480p→720p lúc 4.1 s (segment 1)
+[t= 124.1 s]    khựng: 1 lần, tổng 1.52 s — 1.52 s lúc 1.8 s kể từ mở trang
+[t= 124.1 s]   PASS  pha A băng thông đầy đủ: tải 720p (29/30 segment 720p)
+[t= 124.1 s]   FAIL  pha B bóp còn 1.200 kbit/s: tải 480p (0/0 segment 480p)
+[t= 124.1 s]   FAIL  pha C trả lại đầy đủ: tải 720p (0/0 segment 720p)
+[t= 124.1 s]    playlist 720p: 30 segment [4, 4, 4, 4…]; 480p: 30 segment [4, 4, 4, 4…]
+[t= 124.1 s]   PASS  hai rendition cắt segment tại cùng thời điểm (căn keyframe) (30/30 segment)
+[t= 124.2 s] 
+== Result: 2 passed, 2 failed ==

@@ -1,0 +1,5 @@
+[2026-11-25 18:25:00] bench-q up (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 18:25:00] prod worker stopped
+[2026-11-25 18:25:09] B4 rep=3 workers=2 n=20
+[2026-11-25 18:32:38] done
+[2026-11-25 18:32:39] cleanup: prod worker started again

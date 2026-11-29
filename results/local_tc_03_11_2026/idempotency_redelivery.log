@@ -1,0 +1,18 @@
+== Scenario 1: worker dies after the webhook, before the ack (AckWait 20s, run 17937079326566) ==
+[32m  PASS  backend is healthy[0m
+[32m  PASS  confirm-upload accepted[0m
+[32m  PASS  faulty worker exited at the fault point (code 3)[0m
+[32m  PASS  the webhook landed before the crash: video complete[0m
+[32m  PASS  2 keys recorded before the crash[0m
+   restarting a normal worker; NATS should redeliver after 20s...
+[32m  PASS  job was redelivered (attempt 2)[0m
+[32m  PASS  redelivered COMPLETED was a duplicate no-op[0m
+[32m  PASS  redelivered job was acked[0m
+[32m  PASS  still exactly 2 keys (no duplicate records)[0m
+[32m  PASS  both keys applied once[0m
+[32m  PASS  final status still complete[0m
+[32m  PASS  hls_url unchanged[0m
+[32m  PASS  still one video row[0m
+   worker logs: /tmp/pipevid-bench/worker-fault.17937079326566.log /tmp/pipevid-bench/worker-restart.17937079326566.log
+
+== Result: 13 passed, 0 failed ==

@@ -1,0 +1,45 @@
+# F3 nats_outage.sh (sau khi sửa) — 2026-11-23T10:54:18+07:00 — backend 0.0.15 / worker 0.0.2
+== NATS outage analysis against http://127.0.0.1:8080 (run 17954060583647) ==
+  PASS  backend is healthy
+  PASS  a worker is running
+
+-- S1: NATS down when the upload is confirmed
+[10:54:19.087] video bff1c56f-d201-473d-b4c4-f68a91134ff0 uploaded; status=pending
+[10:54:19.089] docker stop pipevid-nats-1
+[10:54:24.606] confirm-upload with NATS down → HTTP 503; status=pending; job=2008647f-d64e-4977-9fc1-189aabac7fc7
+  PASS  API answers 503 instead of accepting a job it cannot queue
+  PASS  video is not left stuck in a queued state
+[10:54:24.739] docker start pipevid-nats-1
+[10:54:25.075] NATS healthy again after 1 s
+[10:54:25.385] confirm-upload accepted again 1 s after NATS restarted (attempt 1)
+  PASS  the same video can be confirmed once NATS is back
+  PASS  …and is transcoded
+  PASS  exactly one job, two webhook keys
+
+-- S2: NATS down while the worker is transcoding (120 s clip)
+  PASS  confirm accepted
+[10:55:20.375] job aa1ced4e-a2f0-45eb-bb48-7babd07174e4 is processing; docker stop pipevid-nats-1
+  PASS  video still completes while NATS is down (result goes over HTTP)
+[10:57:00.624] completed 100 s after NATS went down; keys=COMPLETED:applied,PROCESSING:applied
+[10:57:00.648] docker start pipevid-nats-1
+[10:57:01.083] waiting for NATS to redeliver the un-acked job (AckWait 60 s)…
+[10:58:41.087] worker log lines for job aa1ced4e-a2f0-45eb-bb48-7babd07174e4:
+    2026-11-23T10:55:19.866+0700	INFO	worker/consumer.go:218	Received transcode job	{"jobID": "aa1ced4e-a2f0-45eb-bb48-7babd07174e4", "videoID": "a0efdece-5203-4919-aa20-27651ea7fd53", "attempt": 1}
+    2026-11-23T10:55:20.088+0700	INFO	transcoder/ffmpeg.go:211	Starting FFmpeg HLS transcoding	{"input": "/tmp/transcode/aa1ced4e-a2f0-45eb-bb48-7babd07174e4/raw.mp4", "sourceHeight": 1080, "hasAudio": true, "renditions": 2}
+    2026-11-23T10:57:01.666+0700	INFO	worker/consumer.go:263	Transcode job completed	{"jobID": "aa1ced4e-a2f0-45eb-bb48-7babd07174e4", "videoID": "a0efdece-5203-4919-aa20-27651ea7fd53", "attempt": 1, "hlsMasterURL": "/hls-streams/vide
+  PASS  still exactly one job, two webhook keys (duplicate webhook did not add a record)
+  PASS  video unchanged and playable
+  PASS  one video row
+
+-- S3: NATS restarts with jobs waiting in the stream (4 × 30 s clip, 1 worker)
+[10:58:43.762] 4 jobs confirmed; statuses: processing processing processing processing 
+[10:58:55.768] docker restart pipevid-nats-1 (while job 1 runs and 2–4 wait)
+[10:59:09.173] video d9452884-7ed8-4767-bc6f-11f1bba12a46 → complete, keys=COMPLETED:applied,PROCESSING:applied
+[10:59:34.183] video 4033f30d-b5c4-4f6c-a185-7b4f886b225c → complete, keys=COMPLETED:applied,PROCESSING:applied
+[10:59:59.307] video b3ed0083-deb4-4aa1-8d25-a09da51b6b04 → complete, keys=COMPLETED:applied,PROCESSING:applied
+[11:00:24.258] video 74ef88a9-359d-4c7c-ae10-f56702f0358c → complete, keys=COMPLETED:applied,PROCESSING:applied
+  PASS  all 4 jobs survive the NATS restart
+  PASS  no job produced a duplicate record
+
+== Result: 14 passed, 0 failed ==
+exit=0

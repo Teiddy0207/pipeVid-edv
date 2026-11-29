@@ -1,0 +1,27 @@
+# F4 khe hở API↔NATS (docker) — 2026-11-23T11:00:24+07:00 — backend 0.0.15 / worker 0.0.2
+== F4 API↔NATS gap (ghcr.io/teiddy0207/pipevid-backend:0.0.15, run 179540642521302) — 2026-11-23T11:00:25+07:00 ==
+-- A: API dies after MarkQueued, before the publish
+   [11:00:26.672] confirm on the faulty API → HTTP 000 (000 = connection dropped); exit code 3
+   [11:00:26.714] TRANSCODE_ENQUEUE_FAULT=after_mark_queued: exiting
+   [11:00:26.973] DB: processing job=12dc4274-fda7-4f42-90b5-57ede614b166 published_at=NULL started=-
+  PASS  A video left processing with a job that was never published
+  PASS  A client retry on the normal API → 200
+  PASS  A the retry does not create a second job
+   [11:00:27.235] waiting for the backend reconcile loop (scan 15 s, age 30 s)…
+   [11:01:23.610] video A → complete after 57 s; DB: complete job=12dc4274-fda7-4f42-90b5-57ede614b166 published_at=04:00:56.945 started=04:00:56
+      app| {"level":"warn","time":"2026-11-23T04:00:56Z","caller":"/usr/local/go/src/runtime/asm_amd64.s:1771","message":"transcode reconcile: republished 1 job(s) that were queued but never published"}
+  PASS  A the job was republished and the video completes
+  PASS  A one job id, its two webhooks applied once
+  PASS  A the worker received the job exactly once
+-- B: API dies after the publish, before answering
+   [11:01:25.236] confirm on the faulty API → HTTP 000; exit code 3
+   [11:01:25.606] DB: processing job=59e60bc6-e8db-4117-aad4-4db35ce19107 published_at=NULL started=04:01:25
+  PASS  B client retry on the normal API → 200
+  PASS  B the retry does not create a second job
+   [11:02:40.605] video B → complete; DB: complete job=59e60bc6-e8db-4117-aad4-4db35ce19107 published_at=NULL started=04:01:25
+  PASS  B video completes
+  PASS  B one job id, its two webhooks applied once
+  PASS  B the worker received the job exactly once (no duplicate publish)
+
+== Result: 11 passed, 0 failed ==
+exit=0

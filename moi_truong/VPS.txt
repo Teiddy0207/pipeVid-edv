@@ -1,0 +1,22 @@
+# 2026-11-29T08:52:39+07:00 azvps-toxmkxw28
+Linux azvps-toxmkxw28 6.8.0-31-generic #31-Ubuntu SMP PREEMPT_DYNAMIC Sat Apr 20 00:40:06 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                               3
+Model name:                           Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz
+BIOS Model name:                      RHEL 7.6.0 PC (i440FX + PIIX, 1996)  CPU @ 2.0GHz
+Hypervisor vendor:                    KVM
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.2Gi       135Mi        23Mi       4.8Gi       4.6Gi
+Swap:          2.0Gi       297Mi       1.7Gi
+/dev/vda1        40G   24G   15G  63% /
+docker 29.10.0
+pipevid-app-1  ghcr.io/teiddy0207/pipevid-backend:0.0.16  ghcr.io/teiddy0207/pipevid-backend@sha256:a39160de95cfef068cfbbe1ed96261e6e51178dae8f033475faccb692cd784d2
+pipevid-db-1  postgres:18.4-alpine  postgres@sha256:9a8afca54e7861fd90fab5fdf4c42477a6b1cb7d293595148e674e0a3181de15
+pipevid-frontend-1  ghcr.io/teiddy0207/pipevid-frontend:0.0.19  ghcr.io/teiddy0207/pipevid-frontend@sha256:de057fdd59a813feeff466b60b29e312cac20004034730a4cf6dac33ee26ded6
+pipevid-live-agg-1  ghcr.io/teiddy0207/pipevid-live-agg:0.0.1  ghcr.io/teiddy0207/pipevid-live-agg@sha256:9f95db1f998cfcfe2e8399aa82b70ea12e67ab5552ace3d46c46e07274d1b2ec
+pipevid-minio-1  ghcr.io/teiddy0207/minio:RELEASE.2025-01-20T14-49-07Z  ghcr.io/teiddy0207/minio@sha256:03a0bdbcefdac884210e9a5881085fb9b1c555e292a83987e5e110368f78ab96
+pipevid-nats-1  nats:2.14-alpine  nats@sha256:311da47e2f31c26e99c623cd78d486a1e8ab039c49b32652770bb91a4f70512e
+pipevid-redis-1  redis:7-alpine  redis@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+pipevid-srs-1  ossrs/srs:5  ossrs/srs@sha256:5ed957dbebc48da42e928cebbc9446bced1c5afc58f816e122ce36d370af0113
+pipevid-transcode-worker-1  ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.2  ghcr.io/teiddy0207/pipevid-transcode-worker@sha256:90ea935aa4d0e19e25834a51ed241cb1eb9a81b2405e937bb96c53f86b79ce00
+pipevid-view-sync-1  ghcr.io/teiddy0207/pipevid-view-sync:0.0.3  ghcr.io/teiddy0207/pipevid-view-sync@sha256:9026d45b70747d3cdf298238465518ce8943de1d66cb2f6c6637f9a760170d64
+ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers

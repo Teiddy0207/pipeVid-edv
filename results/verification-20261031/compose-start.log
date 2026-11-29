@@ -1,0 +1,1 @@
+unable to get image 'ghcr.io/teiddy0207/pipevid-frontend:verification-local-only': permission denied while trying to connect to the docker API at unix:///var/run/docker.sock

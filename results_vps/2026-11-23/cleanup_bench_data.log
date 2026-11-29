@@ -1,0 +1,43 @@
+backup: /opt/pipevid/backup/db-before-bench-cleanup-20261123-134440.sql.gz (12K)
+before: users=13 bench=12 videos=20
+  DELETE video 19dd1fc8-1739-4701-a295-49af1e542799 (enqgap_179540642521302@bench.test) → 200
+  DELETE video 9ad054ec-22f9-4ef3-936b-f3056e80e038 (enqgap_179540642521302@bench.test) → 200
+  DELETE video 9743f0a9-be29-4d4c-9c08-e9904354f8b6 (natsout_179540366620803@bench.test) → 200
+  DELETE video f670694d-b5f9-4ec1-af24-b79eefd491dc (natsout_179540366620803@bench.test) → 200
+  DELETE video 2e4fe307-f35d-404c-a4ca-b2df28a2fd53 (natsout_179540366620803@bench.test) → 200
+  DELETE video 7b20dd4e-ee83-465f-9adb-507f26875940 (natsout_179540366620803@bench.test) → 200
+  DELETE video 8b292055-25da-46c0-8663-b8c379e2c53d (natsout_179540366620803@bench.test) → 200
+  DELETE video b74b604e-d656-430b-937c-ce0d1f5246d5 (natsout_179540366620803@bench.test) → 200
+  DELETE video b3ed0083-deb4-4aa1-8d25-a09da51b6b04 (natsout_17954060583647@bench.test) → 200
+  DELETE video bff1c56f-d201-473d-b4c4-f68a91134ff0 (natsout_17954060583647@bench.test) → 200
+  DELETE video a0efdece-5203-4919-aa20-27651ea7fd53 (natsout_17954060583647@bench.test) → 200
+  DELETE video 74ef88a9-359d-4c7c-ae10-f56702f0358c (natsout_17954060583647@bench.test) → 200
+  DELETE video d9452884-7ed8-4767-bc6f-11f1bba12a46 (natsout_17954060583647@bench.test) → 200
+  DELETE video 4033f30d-b5c4-4f6c-a185-7b4f886b225c (natsout_17954060583647@bench.test) → 200
+  DELETE video 0682451f-88dc-439e-9cb9-98a1de59ea68 (redelivery_179540594323367@bench.test) → 200
+  DELETE video c10f3f7f-d6df-4923-b14e-2730c1e2d3db (redelivery_17954065762937@bench.test) → 200
+  DELETE video b5e827bd-9e3e-45b7-b6d3-73b8f6570d83 (streamer_179540335426752@bench.test) → 200
+  DELETE video 1a39975b-efb5-4b38-a69e-724e8e5b3168 (streamer_179540335426752@bench.test) → 200
+  DELETE video d78492ac-eb41-48ac-8bb7-31a21f69e743 (streamer_179540589319203@bench.test) → 200
+  DELETE video 0eb69444-333e-45ea-930d-ca4e60416329 (streamer_179540589319203@bench.test) → 200
+BEGIN
+SELECT 12
+DELETE 38
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 4
+DELETE 19
+DELETE 12
+COMMIT
+after:  users=1 bench=0 videos=0 processed_webhooks=0

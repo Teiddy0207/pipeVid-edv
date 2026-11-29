@@ -1,0 +1,23 @@
+# B1/B2 run — 2026-11-23T14:17:58+07:00 on azvps-toxmkxw28
+CPU(s):                               3
+Model name:                           Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz
+BIOS Model name:                      RHEL 7.6.0 PC (i440FX + PIIX, 1996)  CPU @ 2.0GHz
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.1Gi       522Mi        28Mi       4.5Gi       4.7Gi
+6.8.0-31-generic
+app image: ghcr.io/teiddy0207/pipevid-backend:0.0.16 ghcr.io/teiddy0207/pipevid-backend@sha256:a39160de95cfef068cfbbe1ed96261e6e51178dae8f033475faccb692cd784d2
+sync image: ghcr.io/teiddy0207/pipevid-backend-sync:0.0.16 ghcr.io/teiddy0207/pipevid-backend-sync@sha256:eaf915ea1c85023132127ddb3e9193a64b106e40aac9bdddc8ffdda8b3ef93e9
+worker image: ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.2 ghcr.io/teiddy0207/pipevid-transcode-worker@sha256:90ea935aa4d0e19e25834a51ed241cb1eb9a81b2405e937bb96c53f86b79ce00
+worker limits: NanoCpus=2000000000 CpuShares=512
+view-sync interval: VIEW_SYNC_INTERVAL=2m
+k6: k6bin v0.56.0 (commit/50afb99947, go1.23.4, linux/amd64)
+clip: 2018c755d3df41d4d4db140f69f83def1e05e758712c50ff13dd8239a31869c4  /opt/pipevid/bench/media/test_1080p_30s.mp4
+load generator: same VPS (no separate machine)
+idle vmstat:
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 0  0    268 524452 109320 4577740    0    0    47   815 1866   10  5  2 93  0  0  0
+ 0  0    268 522536 109320 4577752    0    0     0     0 1750 3036  3  1 95  0  0  0
+ 5  0    268 521040 109328 4577880    0    0     0   112 5503 10260 10  4 87  0  0  0
+ 0  0    268 515048 109328 4577880    0    0     0     4 7898 15229 20  6 74  0  0  0
+ 0  0    268 515048 109328 4577880    0    0     0     8 1749 3253  2  1 97  0  0  0

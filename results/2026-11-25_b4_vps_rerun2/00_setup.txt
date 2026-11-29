@@ -1,0 +1,21 @@
+# B4 run — 2026-11-25T18:24:54+07:00 on azvps-toxmkxw28
+CPU(s):                               3
+Model name:                           Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz
+BIOS Model name:                      RHEL 7.6.0 PC (i440FX + PIIX, 1996)  CPU @ 2.0GHz
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.2Gi       593Mi        22Mi       4.4Gi       4.6Gi
+6.8.0-31-generic
+app image: ghcr.io/teiddy0207/pipevid-backend:0.0.16 ghcr.io/teiddy0207/pipevid-backend@sha256:a39160de95cfef068cfbbe1ed96261e6e51178dae8f033475faccb692cd784d2
+worker image: ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.2 ghcr.io/teiddy0207/pipevid-transcode-worker@sha256:90ea935aa4d0e19e25834a51ed241cb1eb9a81b2405e937bb96c53f86b79ce00
+worker limit: --cpus 2.0 each (same as prod worker NanoCpus=2000000000)
+renditions: RENDITIONS=720p,480p
+clip: 2018c755d3df41d4d4db140f69f83def1e05e758712c50ff13dd8239a31869c4  /opt/pipevid/bench/media/test_1080p_30s.mp4
+plan: workers=[2] levels=[20] reps=3; load generator on the same VPS
+idle vmstat:
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 0  0 351896 593784 135376 4444792   68   68   131   394 2234   13  7  2 91  0  0  0
+ 2  0 351896 594232 135376 4444808    0    0     0   120 1069 1909  1  1 98  0  0  0
+ 0  0 351896 607808 135376 4444804    0    0     0     0 1626 2824  3  1 96  0  0  0
+ 0  0 351896 607808 135376 4444804    0    0     0     0  783 1421  1  0 99  0  0  0
+ 0  0 351896 609496 135376 4444804    0    0     0     0  847 1571  1  1 99  0  0  0

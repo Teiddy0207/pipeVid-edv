@@ -1,0 +1,12 @@
+[2026-11-25 11:06:02] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:06:02] B2 setup: 1 transcoded video cloned to 50 rows, 700 logged-in viewers
+[2026-11-25 11:06:08]   seed video ab7444ee-f52c-4b98-909d-f2f4ac1ba224 → complete
+[2026-11-25 11:06:38]   viewers=700 videos=50
+[2026-11-25 11:06:38] bench-q removed
+[2026-11-25 11:06:40] bench-d up on :18083 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:06:40] B2 direct_db rep=3 rate=500 dup=5
+[2026-11-25 11:07:12]   B2 direct_db_r3_500_d5_rerun: sent 5000 ref=1000 recorded=1000 shown_after=1000 db=1000 lag=0s p95=19.159263650000014
+[2026-11-25 11:08:17] bench-d removed
+[2026-11-25 11:08:18] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:08:18] cleanup bench accounts and videos
+[2026-11-25 11:08:27] DONE

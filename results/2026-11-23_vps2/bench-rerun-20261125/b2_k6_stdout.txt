@@ -1,0 +1,1 @@
+target 500/s 10s: sent 5000 (499.9/s) recorded 1000 not_recorded 4000 non200 0 dropped 0 p95 19.2 ms

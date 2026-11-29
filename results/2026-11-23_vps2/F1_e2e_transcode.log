@@ -1,0 +1,40 @@
+# F1 e2e_transcode.sh — 2026-11-23T10:09:14+07:00 — host azvps-toxmkxw28 — backend 0.0.13 / transcode-worker 0.0.1 (prod stack, không dừng)
+== PipeVid transcode E2E against http://127.0.0.1:8080 (run 179540335426752) ==
+  PASS  backend is healthy
+   sample: /opt/pipevid/bench/media/test_1080p_30s.mp4
+-- 1. Upload → transcode → playable
+  PASS  confirm-upload accepted
+  PASS  a second confirm is harmless
+  PASS  exactly one job queued for the video
+  PASS  video has a job_id
+  PASS  video reaches complete
+  PASS  public can now see it
+  PASS  master.m3u8 is served
+  PASS  exactly 2 renditions
+  PASS  720p variant present
+  PASS  480p variant present
+  PASS  no 1080p variant
+  PASS  first 480p segment downloadable
+  PASS  webhooks recorded once each (PROCESSING, COMPLETED)
+  PASS  timestamps ordered queued ≤ started ≤ completed
+   upload→playable (T2): 26.1s, of which queue wait: 0.0s
+-- 2. Duplicate webhooks (scenario 2)
+  PASS  redelivered COMPLETED → 200
+  PASS  redelivered COMPLETED is a duplicate no-op
+  PASS  hls_url unchanged by the duplicate
+  PASS  10 concurrent identical webhooks → exactly 1 applied
+  PASS  ...and 9 duplicates
+  PASS  one processed_webhooks row for that key
+  PASS  video 2 is complete
+-- 3. Backwards / stale transitions (scenario 3)
+  PASS  FAILED after COMPLETED is rejected as invalid_transition
+  PASS  status stays complete
+  PASS  event from another job is ignored as stale_job
+  PASS  key that doesn't match the body → 400
+   waiting for the worker to finish job 2...
+  PASS  worker's PROCESSING for job 2 is recorded once (applied or rejected)
+  PASS  job 2 still has exactly 2 keys after the worker's own COMPLETED
+  PASS  job 2 is still complete with the test's hls_url
+
+== Result: 29 passed, 0 failed ==
+exit=0

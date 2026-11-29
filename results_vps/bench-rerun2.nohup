@@ -1,0 +1,19 @@
+[2026-11-25 10:52:02] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 10:52:03] bench-s up on :18082 (ghcr.io/teiddy0207/pipevid-backend-sync:0.0.16)
+[2026-11-25 10:52:03] B1 sync rep=2 n=20
+[2026-11-25 11:02:21] bench-s removed
+[2026-11-25 11:02:21] export per-job timeline (B1)
+[2026-11-25 11:02:22] B2 setup: 1 transcoded video cloned to 50 rows, 700 logged-in viewers
+curl: option --data-binary: error encountered when reading a file
+curl: try 'curl --help' or 'curl --manual' for more information
+[31m  upload to https://media.quanh.top/raw-videos/raw-uploads/1ce8c683-c6b1-4d19-85e0-1f2f8ee9b276/raw.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=[REDACTED]&X-Amz-Date=20261125T040222Z&X-Amz-Expires=7200&X-Amz-SignedHeaders=host&X-Amz-Signature=[REDACTED] failed with HTTP [0m
+[2026-11-25 11:03:17]   seed video 1ce8c683-c6b1-4d19-85e0-1f2f8ee9b276 → failed
+[2026-11-25 11:03:46]   viewers=700 videos=50
+[2026-11-25 11:03:47] bench-q removed
+[2026-11-25 11:03:48] bench-d up on :18083 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:03:48] B2 direct_db rep=3 rate=500 dup=5
+[2026-11-25 11:03:52]   tickets failed
+[2026-11-25 11:04:57] bench-d removed
+[2026-11-25 11:04:58] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:04:58] cleanup bench accounts and videos
+[2026-11-25 11:05:13] DONE

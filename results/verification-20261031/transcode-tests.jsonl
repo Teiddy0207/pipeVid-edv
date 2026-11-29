@@ -1,0 +1,56 @@
+{"Time":"2026-10-31T15:11:00.401880097+07:00","Action":"start","Package":"sonla/transcode/internal/config"}
+{"Time":"2026-10-31T15:11:00.402221003+07:00","Action":"output","Package":"sonla/transcode/internal/config","Output":"?   \tsonla/transcode/internal/config\t[no test files]\n"}
+{"Time":"2026-10-31T15:11:00.402308421+07:00","Action":"skip","Package":"sonla/transcode/internal/config","Elapsed":0}
+{"Time":"2026-10-31T15:11:58.558139283+07:00","Action":"start","Package":"sonla/transcode/internal/storage"}
+{"Time":"2026-10-31T15:11:58.55823916+07:00","Action":"output","Package":"sonla/transcode/internal/storage","Output":"?   \tsonla/transcode/internal/storage\t[no test files]\n"}
+{"Time":"2026-10-31T15:11:58.558261635+07:00","Action":"skip","Package":"sonla/transcode/internal/storage","Elapsed":0}
+{"Time":"2026-10-31T15:11:58.558289543+07:00","Action":"start","Package":"sonla/transcode/internal/transcoder"}
+{"Time":"2026-10-31T15:11:58.566848586+07:00","Action":"run","Package":"sonla/transcode/internal/transcoder","Test":"TestResolveRenditions"}
+{"Time":"2026-10-31T15:11:58.566972371+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Test":"TestResolveRenditions","Output":"=== RUN   TestResolveRenditions\n"}
+{"Time":"2026-10-31T15:11:58.573785264+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Test":"TestResolveRenditions","Output":"--- PASS: TestResolveRenditions (0.00s)\n"}
+{"Time":"2026-10-31T15:11:58.573871831+07:00","Action":"pass","Package":"sonla/transcode/internal/transcoder","Test":"TestResolveRenditions","Elapsed":0}
+{"Time":"2026-10-31T15:11:58.573892376+07:00","Action":"run","Package":"sonla/transcode/internal/transcoder","Test":"TestSelectForSource"}
+{"Time":"2026-10-31T15:11:58.573902317+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Test":"TestSelectForSource","Output":"=== RUN   TestSelectForSource\n"}
+{"Time":"2026-10-31T15:11:58.573914258+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Test":"TestSelectForSource","Output":"--- PASS: TestSelectForSource (0.00s)\n"}
+{"Time":"2026-10-31T15:11:58.573933838+07:00","Action":"pass","Package":"sonla/transcode/internal/transcoder","Test":"TestSelectForSource","Elapsed":0}
+{"Time":"2026-10-31T15:11:58.573943475+07:00","Action":"run","Package":"sonla/transcode/internal/transcoder","Test":"TestBuildHLSArgs"}
+{"Time":"2026-10-31T15:11:58.573951125+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Test":"TestBuildHLSArgs","Output":"=== RUN   TestBuildHLSArgs\n"}
+{"Time":"2026-10-31T15:11:58.573961487+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Test":"TestBuildHLSArgs","Output":"--- PASS: TestBuildHLSArgs (0.00s)\n"}
+{"Time":"2026-10-31T15:11:58.573971502+07:00","Action":"pass","Package":"sonla/transcode/internal/transcoder","Test":"TestBuildHLSArgs","Elapsed":0}
+{"Time":"2026-10-31T15:11:58.573980752+07:00","Action":"run","Package":"sonla/transcode/internal/transcoder","Test":"TestTranscodeHLS_RealFFmpeg"}
+{"Time":"2026-10-31T15:11:58.573989064+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Test":"TestTranscodeHLS_RealFFmpeg","Output":"=== RUN   TestTranscodeHLS_RealFFmpeg\n"}
+{"Time":"2026-10-31T15:12:06.088461556+07:00","Action":"start","Package":"sonla/transcode/internal/worker"}
+{"Time":"2026-10-31T15:12:06.132820784+07:00","Action":"run","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract"}
+{"Time":"2026-10-31T15:12:06.132912212+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"=== RUN   TestWorker_ConsumerMatchesContract\n"}
+{"Time":"2026-10-31T15:12:06.133029356+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"--- FAIL: TestWorker_ConsumerMatchesContract (0.00s)\n"}
+{"Time":"2026-10-31T15:12:06.13304278+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"panic: httptest: failed to listen on a port: listen tcp6 [::1]:0: socket: operation not permitted [recovered, repanicked]\n"}
+{"Time":"2026-10-31T15:12:06.133074292+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\n"}
+{"Time":"2026-10-31T15:12:06.133083393+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"goroutine 18 [running]:\n"}
+{"Time":"2026-10-31T15:12:06.133092451+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"testing.tRunner.func1.2({0x801e80, 0x1a4c3d6ce890})\n"}
+{"Time":"2026-10-31T15:12:06.13310396+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/usr/lib/go-1.26/src/testing/testing.go:1974 +0x232\n"}
+{"Time":"2026-10-31T15:12:06.133112196+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"testing.tRunner.func1()\n"}
+{"Time":"2026-10-31T15:12:06.133120047+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/usr/lib/go-1.26/src/testing/testing.go:1977 +0x349\n"}
+{"Time":"2026-10-31T15:12:06.133128338+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"panic({0x801e80?, 0x1a4c3d6ce890?})\n"}
+{"Time":"2026-10-31T15:12:06.133136917+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/usr/lib/go-1.26/src/runtime/panic.go:860 +0x13a\n"}
+{"Time":"2026-10-31T15:12:06.133145033+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"net/http/httptest.newLocalListener()\n"}
+{"Time":"2026-10-31T15:12:06.133153268+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/usr/lib/go-1.26/src/net/http/httptest/server.go:72 +0xda\n"}
+{"Time":"2026-10-31T15:12:06.133163058+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"net/http/httptest.NewUnstartedServer(...)\n"}
+{"Time":"2026-10-31T15:12:06.133171298+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/usr/lib/go-1.26/src/net/http/httptest/server.go:120\n"}
+{"Time":"2026-10-31T15:12:06.133179554+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"net/http/httptest.NewServer({0x8d5800, 0x1a4c3d6d0580})\n"}
+{"Time":"2026-10-31T15:12:06.133187895+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/usr/lib/go-1.26/src/net/http/httptest/server.go:107 +0x25\n"}
+{"Time":"2026-10-31T15:12:06.133197446+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"sonla/transcode/internal/worker.newFakeBackend(0x1a4c3d782248, {0x8a981e, 0x6})\n"}
+{"Time":"2026-10-31T15:12:06.133207341+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/home/anhnq/Downloads/PipeVid/transcode/internal/worker/consumer_test.go:47 +0xc5\n"}
+{"Time":"2026-10-31T15:12:06.13321554+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"sonla/transcode/internal/worker.TestWorker_ConsumerMatchesContract(0x1a4c3d782248)\n"}
+{"Time":"2026-10-31T15:12:06.13322269+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/home/anhnq/Downloads/PipeVid/transcode/internal/worker/consumer_test.go:183 +0x28\n"}
+{"Time":"2026-10-31T15:12:06.133229941+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"testing.tRunner(0x1a4c3d782248, 0x8cf1f0)\n"}
+{"Time":"2026-10-31T15:12:06.133245112+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/usr/lib/go-1.26/src/testing/testing.go:2036 +0xea\n"}
+{"Time":"2026-10-31T15:12:06.133253943+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"created by testing.(*T).Run in goroutine 1\n"}
+{"Time":"2026-10-31T15:12:06.133263343+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Output":"\t/usr/lib/go-1.26/src/testing/testing.go:2101 +0x4c5\n"}
+{"Time":"2026-10-31T15:12:06.141524824+07:00","Action":"fail","Package":"sonla/transcode/internal/worker","Test":"TestWorker_ConsumerMatchesContract","Elapsed":0}
+{"Time":"2026-10-31T15:12:06.141613271+07:00","Action":"output","Package":"sonla/transcode/internal/worker","Output":"FAIL\tsonla/transcode/internal/worker\t0.053s\n"}
+{"Time":"2026-10-31T15:12:06.141636645+07:00","Action":"fail","Package":"sonla/transcode/internal/worker","Elapsed":0.053}
+{"Time":"2026-10-31T15:12:20.136412201+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Test":"TestTranscodeHLS_RealFFmpeg","Output":"--- PASS: TestTranscodeHLS_RealFFmpeg (21.57s)\n"}
+{"Time":"2026-10-31T15:12:20.136480134+07:00","Action":"pass","Package":"sonla/transcode/internal/transcoder","Test":"TestTranscodeHLS_RealFFmpeg","Elapsed":21.57}
+{"Time":"2026-10-31T15:12:20.136496585+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Output":"PASS\n"}
+{"Time":"2026-10-31T15:12:20.141410869+07:00","Action":"output","Package":"sonla/transcode/internal/transcoder","Output":"ok  \tsonla/transcode/internal/transcoder\t21.583s\n"}
+{"Time":"2026-10-31T15:12:20.141592916+07:00","Action":"pass","Package":"sonla/transcode/internal/transcoder","Elapsed":21.583}

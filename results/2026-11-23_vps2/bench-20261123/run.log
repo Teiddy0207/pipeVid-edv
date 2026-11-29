@@ -1,0 +1,509 @@
+[2026-11-23 14:29:38] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-23 14:29:38] B1 queue rep=1 n=1
+[2026-11-23 14:30:31] B1 queue rep=1 n=5
+[2026-11-23 14:30:36]   run failed
+[2026-11-23 14:30:56] B1 queue rep=1 n=20
+[2026-11-23 14:40:18] B1 queue rep=2 n=1
+[2026-11-23 14:41:10] B1 queue rep=2 n=5
+[2026-11-23 14:43:48] B1 queue rep=2 n=20
+[2026-11-23 14:53:08] B1 queue rep=3 n=1
+[2026-11-23 14:54:01] B1 queue rep=3 n=5
+[2026-11-23 14:56:39] B1 queue rep=3 n=20
+[2026-11-23 15:06:11] B1 confirm series (40 × 5, 2 s clip)
+[2026-11-23 15:13:40] bench-s up on :18082 (ghcr.io/teiddy0207/pipevid-backend-sync:0.0.16)
+[2026-11-23 15:13:40] B1 sync rep=1 n=1
+[2026-11-23 15:14:32] B1 sync rep=1 n=5
+[2026-11-23 15:17:14] B1 sync rep=1 n=20
+[2026-11-23 15:26:49] B1 sync rep=2 n=1
+[2026-11-23 15:27:41] B1 sync rep=2 n=5
+[2026-11-23 15:30:19] B1 sync rep=2 n=20
+[2026-11-23 15:40:52] B1 sync rep=3 n=1
+[2026-11-23 15:41:45] B1 sync rep=3 n=5
+[2026-11-23 15:44:25] B1 sync rep=3 n=20
+[2026-11-23 15:54:07] bench-s removed
+[2026-11-23 15:54:07] export per-job timeline (B1)
+[2026-11-23 15:54:07] B2 setup: 1 transcoded video cloned to 50 rows, 700 logged-in viewers
+[2026-11-23 15:54:10]   seed video 5e9d837a-aea5-4b44-afc1-5c87ebb1568b → complete
+[2026-11-23 15:54:38]   viewers=700 videos=50
+[2026-11-23 15:54:38] B2 redis rep=1 rate=100
+[2026-11-23 15:55:30]   B2 redis_r1_100_d1: sent 3001 ref=3001 recorded=6002 shown_after=3001 db=3001 lag=3s p95=5.366738
+[2026-11-23 15:55:30] B2 redis rep=1 rate=500
+[2026-11-23 15:57:31]   B2 redis_r1_500_d1: sent 15001 ref=15001 recorded=15001 shown_after=15001 db=15001 lag=64s p95=14.613119
+[2026-11-23 15:57:31] B2 redis rep=1 rate=1000
+[2026-11-23 15:59:29]   B2 redis_r1_1000_d1: sent 24961 ref=24961 recorded=24961 shown_after=24961 db=24961 lag=50s p95=2890.910042
+[2026-11-23 15:59:29] B2 redis rep=2 rate=100
+[2026-11-23 16:01:30]   B2 redis_r2_100_d1: sent 3001 ref=3001 recorded=3001 shown_after=3001 db=3001 lag=71s p95=5.946989
+[2026-11-23 16:01:30] B2 redis rep=2 rate=500
+[2026-11-23 16:03:30]   B2 redis_r2_500_d1: sent 15001 ref=15001 recorded=15001 shown_after=15001 db=15001 lag=63s p95=14.221917
+[2026-11-23 16:03:30] B2 redis rep=2 rate=1000
+[2026-11-23 16:05:30]   B2 redis_r2_1000_d1: sent 26258 ref=26258 recorded=26258 shown_after=26258 db=26258 lag=51s p95=2483.7090304
+[2026-11-23 16:05:30] B2 redis rep=3 rate=100
+[2026-11-23 16:07:31]   B2 redis_r3_100_d1: sent 3001 ref=3001 recorded=3001 shown_after=3001 db=3001 lag=72s p95=5.587831
+[2026-11-23 16:07:31] B2 redis rep=3 rate=500
+[2026-11-23 16:09:29]   B2 redis_r3_500_d1: sent 15000 ref=15000 recorded=15000 shown_after=15000 db=15000 lag=61s p95=14.17702505
+[2026-11-23 16:09:29] B2 redis rep=3 rate=1000
+[2026-11-23 16:11:31]   B2 redis_r3_1000_d1: sent 26448 ref=26448 recorded=26448 shown_after=26448 db=26448 lag=52s p95=2166.6412622499997
+[2026-11-23 16:11:31] B2 redis duplicate set rep=1
+[2026-11-23 16:17:34]   B2 redis_r1_500_d5: sent 5000 ref=2000 recorded=2000 shown_after=1000 db=1000 lag=-1s p95=7.95206455
+[2026-11-23 16:17:34] B2 redis duplicate set rep=2
+[2026-11-23 16:19:29]   B2 redis_r2_500_d5: sent 5000 ref=1000 recorded=1000 shown_after=1000 db=1000 lag=85s p95=8.51910825
+[2026-11-23 16:19:29] B2 redis duplicate set rep=3
+[2026-11-23 16:21:31]   B2 redis_r3_500_d5: sent 5000 ref=1000 recorded=1000 shown_after=1000 db=1000 lag=91s p95=9.7107962
+[2026-11-23 16:21:31] bench-q removed
+[2026-11-23 16:21:33] bench-d up on :18083 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-23 16:21:33] B2 direct_db rep=1 rate=100
+[2026-11-23 16:27:53]   B2 direct_db_r1_100_d1: sent 3001 ref=6002 recorded=6002 shown_after=3001 db=3001 lag=-1s p95=6.687471
+[2026-11-23 16:28:58] B2 direct_db rep=1 rate=500
+[2026-11-23 16:29:57]   B2 direct_db_r1_500_d1: sent 14987 ref=14987 recorded=14987 shown_after=14987 db=14987 lag=1s p95=212.37932859999998
+[2026-11-23 16:31:02] B2 direct_db rep=1 rate=1000
+[2026-11-23 16:32:14]   B2 direct_db_r1_1000_d1: sent 18794 ref=18794 recorded=18794 shown_after=18794 db=18794 lag=1s p95=3799.5305442
+[2026-11-23 16:33:19] B2 direct_db rep=2 rate=100
+[2026-11-23 16:34:09]   B2 direct_db_r2_100_d1: sent 3001 ref=3001 recorded=3001 shown_after=3001 db=3001 lag=1s p95=6.441911
+[2026-11-23 16:35:14] B2 direct_db rep=2 rate=500
+[2026-11-23 16:36:13]   B2 direct_db_r2_500_d1: sent 14985 ref=14985 recorded=14985 shown_after=14985 db=14985 lag=1s p95=168.30775419999998
+[2026-11-23 16:37:18] B2 direct_db rep=2 rate=1000
+[2026-11-23 16:38:30]   B2 direct_db_r2_1000_d1: sent 18817 ref=18817 recorded=18817 shown_after=18817 db=18817 lag=1s p95=3850.7611516
+[2026-11-23 16:39:35] B2 direct_db rep=3 rate=100
+[2026-11-23 16:40:25]   B2 direct_db_r3_100_d1: sent 3001 ref=3001 recorded=3001 shown_after=3001 db=3001 lag=0s p95=6.413966
+[2026-11-23 16:41:30] B2 direct_db rep=3 rate=500
+[2026-11-23 16:42:28]   B2 direct_db_r3_500_d1: sent 14970 ref=14970 recorded=14970 shown_after=14970 db=14970 lag=1s p95=113.88955954999979
+[2026-11-23 16:43:33] B2 direct_db rep=3 rate=1000
+[2026-11-23 16:44:44]   B2 direct_db_r3_1000_d1: sent 19179 ref=19179 recorded=19179 shown_after=19179 db=19179 lag=1s p95=3641.8323603
+[2026-11-23 16:45:49] B2 direct_db duplicate set rep=1
+[2026-11-23 16:51:53]   B2 direct_db_r1_500_d5: sent 5000 ref=2000 recorded=2000 shown_after=1000 db=1000 lag=-1s p95=10.967757650000006
+[2026-11-23 16:52:58] B2 direct_db duplicate set rep=2
+[2026-11-23 16:53:30]   B2 direct_db_r2_500_d5: sent 5000 ref=1000 recorded=1000 shown_after=1000 db=1000 lag=1s p95=11.705016050000008
+[2026-11-23 16:54:35] B2 direct_db duplicate set rep=3
+[2026-11-23 17:00:39]   B2 direct_db_r3_500_d5: sent 5000 ref=1000 recorded=2 shown_after=2 db=2 lag=-1s p95=7.576585550000003
+[2026-11-23 17:01:44] bench-d removed
+[2026-11-23 17:01:46] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-23 17:01:46] cleanup bench accounts and videos
+backup: /opt/pipevid/backup/db-before-bench-cleanup-20261123-170146.sql.gz (168K)
+before: users=760 bench=759 videos=406
+  DELETE video c4125a61-fa00-4c4a-a7c2-137ad3c354e4 (bench_1795421352738348543@bench.test) → 200
+  DELETE video a877bebf-edb1-443d-93bd-96c2ef648647 (bench_1795421352738348543@bench.test) → 200
+  DELETE video e7a13133-16ab-4088-be68-d73d1120be50 (bench_1795421352738348543@bench.test) → 200
+  DELETE video e4d9dfa4-56dd-4482-a0ec-b1232e601841 (bench_1795421352738348543@bench.test) → 200
+  DELETE video d5de0671-329b-406a-8dbb-660f68b576f2 (bench_1795421352738348543@bench.test) → 200
+  DELETE video 757310f8-a081-4b8c-a8ce-796711f8d184 (bench_1795423465019276161@bench.test) → 200
+  DELETE video 12ea8365-bf00-4d18-8b60-9580a3d07074 (bench_1795423465019276161@bench.test) → 200
+  DELETE video 5eb01daf-59c5-4671-9c6f-22acad1553bf (bench_1795423465019276161@bench.test) → 200
+  DELETE video 2c94cf7b-82af-43bb-929d-b20fa0c5b0cf (bench_1795423465019276161@bench.test) → 200
+  DELETE video ee904017-89c7-45a5-bb1f-849d5eb0da4a (bench_1795423465019276161@bench.test) → 200
+  DELETE video 06a6562e-e5fa-4bca-8db7-348c94fae526 (bench_1795423465019276161@bench.test) → 200
+  DELETE video c929d6be-fada-47ea-9f2d-d4c46fd38fe1 (bench_1795423465019276161@bench.test) → 200
+  DELETE video 40ec8ee5-c2b8-452b-9e26-78b04f81a9c3 (bench_1795423465019276161@bench.test) → 200
+  DELETE video 4de64e9e-78d9-4362-96f9-5f200a1c9ee1 (bench_1795423465019276161@bench.test) → 200
+  DELETE video 8496233e-2d0c-4743-bbab-f0bab8215513 (bench_1795423465019276161@bench.test) → 200
+  DELETE video c74efadf-546b-4fba-8d37-ce8670fb8f83 (bench_1795423465019276161@bench.test) → 200
+  DELETE video 4df41ef6-d477-4de6-8010-3ff040013978 (bench_1795423465019276161@bench.test) → 200
+  DELETE video a8cf6d20-82ab-4588-8aea-d791d9767468 (bench_1795423465019276161@bench.test) → 200
+  DELETE video 1aa427e7-055a-4c74-9430-45d8df6c6e7d (bench_1795423465019276161@bench.test) → 200
+  DELETE video 00fc02f1-fcbf-4c7b-9dc9-0829f774059a (bench_1795423465019276161@bench.test) → 200
+  DELETE video ec3391ae-a603-43dd-9815-f57d59b41c52 (bench_1795423465019276161@bench.test) → 200
+  DELETE video ff450a98-91d9-48eb-9776-f34be9796bff (bench_1795423465019276161@bench.test) → 200
+  DELETE video 25bf75e8-9326-4aa5-9d02-0f33faefd2fa (bench_1795423465019276161@bench.test) → 200
+  DELETE video c403f5fb-0911-4787-95bd-221d1a7587af (bench_1795423465019276161@bench.test) → 200
+  DELETE video 16e50f2e-32cf-4545-8321-c70efde3a9b8 (bench_1795423465019276161@bench.test) → 200
+  DELETE video 45b57b10-49e6-4807-8f67-a3b5ec6b4173 (bench_1795421464170441568@bench.test) → 200
+  DELETE video 8bf7432f-c37e-4967-8f12-563bc6b80b97 (bench_1795421464170441568@bench.test) → 200
+  DELETE video ddd574b8-a1b6-4aa5-b80f-4b2e7bb18b0b (bench_1795421464170441568@bench.test) → 200
+  DELETE video bbeec187-dc50-4d0a-8a3b-bc30c546b67a (bench_1795421464170441568@bench.test) → 200
+  DELETE video 8c7ad90b-8646-4d1c-bc90-7557a016defa (bench_1795421464170441568@bench.test) → 200
+  DELETE video c19be34d-2830-4419-b6e7-028c1ce18e13 (bench_1795419670489751199@bench.test) → 200
+  DELETE video 091c55c6-1c01-4dd1-81ee-85282d596070 (bench_1795419670489751199@bench.test) → 200
+  DELETE video 361b4835-01ce-484c-9793-ba8ac1c20938 (bench_1795419670489751199@bench.test) → 200
+  DELETE video dcae5105-c44b-41f6-ae4b-86be5c21f685 (bench_1795419670489751199@bench.test) → 200
+  DELETE video 793dfb5c-0e04-469a-a852-530b8081269b (bench_1795419670489751199@bench.test) → 200
+  DELETE video c38e2a48-f01b-4b37-a4bb-684dec12c825 (bench_1795421195500294120@bench.test) → 200
+  DELETE video 408d4e0a-427b-4207-beb0-a42e6aa8af3a (bench_1795421195500294120@bench.test) → 200
+  DELETE video b70b15ef-9a66-43be-a757-7430576a90d9 (bench_1795421195500294120@bench.test) → 200
+  DELETE video 163c0993-8cec-49b9-96b5-a933945bbad2 (bench_1795421195500294120@bench.test) → 200
+  DELETE video 4ba076ce-757b-4c89-9333-145c07324976 (bench_1795421195500294120@bench.test) → 200
+  DELETE video 903ae57b-6972-471b-b575-17a15949111c (bench_1795423252555470192@bench.test) → 200
+  DELETE video b47482dc-af2d-40aa-824d-cab7e8b18704 (bench_1795421419155126831@bench.test) → 200
+  DELETE video e15188e7-d5f8-4935-994e-5e59339388f5 (bench_1795421419155126831@bench.test) → 200
+  DELETE video 568cb22f-7877-4c28-a7a3-fd2b95e853fc (bench_1795421419155126831@bench.test) → 200
+  DELETE video 41c0248b-09a1-4f72-81c0-16abfbd6f6ee (bench_1795421419155126831@bench.test) → 200
+  DELETE video ff3439a0-936c-4309-ba1a-a36e131a0f1f (bench_1795421419155126831@bench.test) → 200
+  DELETE video fdbc81bf-a17d-4121-a77d-08f96d9c66bd (bench_1795419828616630630@bench.test) → 200
+  DELETE video d5eb1719-9899-4c33-b3de-30bc6458c321 (bench_1795419828616630630@bench.test) → 200
+  DELETE video c81eff22-0cda-4141-8233-1f0d39a8a5a9 (bench_1795419828616630630@bench.test) → 200
+  DELETE video 54a5487c-bd00-4eee-b8e6-8c5d6103fc19 (bench_1795419828616630630@bench.test) → 200
+  DELETE video f2133ff9-e7f9-4472-8509-507eddf658de (bench_1795419828616630630@bench.test) → 200
+  DELETE video a75abb55-ede7-432d-8fbe-bfc8d5eccb05 (bench_1795419828616630630@bench.test) → 200
+  DELETE video 24b51e5a-face-4049-b416-f7f91e6fb345 (bench_1795419828616630630@bench.test) → 200
+  DELETE video 06f16964-6798-4ff4-83b7-3d16d2acde63 (bench_1795419828616630630@bench.test) → 200
+  DELETE video 602122ab-35c3-445c-aa8f-3f883fd42761 (bench_1795419828616630630@bench.test) → 200
+  DELETE video 82477d3b-c0d2-43aa-8975-2cce0ec35b0b (bench_1795419828616630630@bench.test) → 200
+  DELETE video 35d92238-d53b-40cd-9a88-42ac8e38fd01 (bench_1795419828616630630@bench.test) → 200
+  DELETE video 974f04a3-2a96-4418-a98f-288d4d47c705 (bench_1795419828616630630@bench.test) → 200
+  DELETE video de70869c-243e-44ab-8f72-feb111aa723f (bench_1795419828616630630@bench.test) → 200
+  DELETE video b89804f7-10f7-47c6-9f9e-1c8237d47bba (bench_1795419828616630630@bench.test) → 200
+  DELETE video 2982b2df-fbb8-48a8-bc15-d11c3ad2d2f1 (bench_1795419828616630630@bench.test) → 200
+  DELETE video 5c1c5910-b438-4d17-a3c9-b8909025c48e (bench_1795419828616630630@bench.test) → 200
+  DELETE video b11a11ed-2b29-4ea9-81f3-abdc9659dc40 (bench_1795419828616630630@bench.test) → 200
+  DELETE video c8611430-eed5-4fde-be98-1e2d96594b7d (bench_1795419828616630630@bench.test) → 200
+  DELETE video 1a9c773d-5a63-4890-bf8e-ea4b59f522ce (bench_1795419828616630630@bench.test) → 200
+  DELETE video 877799f4-897b-4195-98e6-0c969eef64e5 (bench_1795419828616630630@bench.test) → 200
+  DELETE video a3f3f4f3-7922-4d05-9808-a1a8f4b3279c (bench_1795421586299382812@bench.test) → 200
+  DELETE video f40f280e-84e8-4e17-b7c4-4e03d6c33383 (bench_1795421586299382812@bench.test) → 200
+  DELETE video e120fec8-acf2-4964-8a39-cdf879a92fd7 (bench_1795421586299382812@bench.test) → 200
+  DELETE video 0d23b1de-9ce4-4d13-af6c-78f2d00c5947 (bench_1795421586299382812@bench.test) → 200
+  DELETE video f95fb7a4-36e3-4fc5-92bc-1c2cbf100f20 (bench_1795421586299382812@bench.test) → 200
+  DELETE video 99fc80e7-c22f-400a-be47-ca2275c0fb05 (bench_1795421620107629192@bench.test) → 200
+  DELETE video b07db709-b8f8-45b6-b083-1efd7cb50ac7 (bench_1795421575550650237@bench.test) → 200
+  DELETE video cadc371c-cbbb-4a91-aae7-d735fe36e075 (bench_1795421575550650237@bench.test) → 200
+  DELETE video b66127c4-b950-437a-81a8-36df2b738d2f (bench_1795421575550650237@bench.test) → 200
+  DELETE video 94457ace-ada9-4bb5-91ce-61ce19c69723 (bench_1795421575550650237@bench.test) → 200
+  DELETE video 7933758f-179c-4d4c-8ddc-ec239047f8a1 (bench_1795421575550650237@bench.test) → 200
+  DELETE video 311f7a47-656f-4c46-9e8e-4b7bf5bc785e (bench_1795421386328823909@bench.test) → 200
+  DELETE video 0e28f5b3-974c-4583-8644-3d9a460799f5 (bench_1795421386328823909@bench.test) → 200
+  DELETE video 5702c1a3-8930-4523-af4d-fc01c1eafadd (bench_1795421386328823909@bench.test) → 200
+  DELETE video 92228d9e-5dec-43b2-9993-289fb03cfdfb (bench_1795421386328823909@bench.test) → 200
+  DELETE video ac1abe27-42ba-4f89-b49c-5d521af629eb (bench_1795421386328823909@bench.test) → 200
+  DELETE video f603d400-10c0-49ec-8c62-91e8b9bf41eb (bench_1795421297518726472@bench.test) → 200
+  DELETE video f94cc9f7-e633-4306-9b2b-3f9f5354f90b (bench_1795421297518726472@bench.test) → 200
+  DELETE video c5cd4be2-4dca-469e-a7ac-a54e3a46c9ec (bench_1795421297518726472@bench.test) → 200
+  DELETE video 57523324-bd24-4240-bd51-1857d9610674 (bench_1795421297518726472@bench.test) → 200
+  DELETE video b3236442-8a0c-4d1e-8b60-2ef246f8a20b (bench_1795421297518726472@bench.test) → 200
+  DELETE video 1df666e1-7b2d-4682-a7d9-2c957e583947 (bench_1795421375210413050@bench.test) → 200
+  DELETE video e19d6dce-c44c-48fd-b651-7fcc0f1b2cec (bench_1795421375210413050@bench.test) → 200
+  DELETE video d3011e79-0c24-430c-87b8-f622071bfe6c (bench_1795421375210413050@bench.test) → 200
+  DELETE video 2d5272a6-25dc-47bf-b592-116ca69b45b6 (bench_1795421375210413050@bench.test) → 200
+  DELETE video b08d91b3-b0cf-43ad-a825-8afa4fdd0cef (bench_1795421375210413050@bench.test) → 200
+  DELETE video 77c5db32-fada-49e6-bb6e-c93019f17a3c (bench_1795421520673787606@bench.test) → 200
+  DELETE video 15bdfe0e-8332-414a-80c3-d64fb8885f3b (bench_1795421520673787606@bench.test) → 200
+  DELETE video 655ed11c-a58d-4e66-9a73-5c32a788caae (bench_1795421520673787606@bench.test) → 200
+  DELETE video 79ea7b36-a5c8-4422-8683-81c66739bb07 (bench_1795421520673787606@bench.test) → 200
+  DELETE video e838e272-d46e-449a-a188-c39536604859 (bench_1795421520673787606@bench.test) → 200
+  DELETE video 938cce79-8e6c-45e2-bb10-3735447e2978 (bench_1795421363863358675@bench.test) → 200
+  DELETE video c6243f4d-4adb-4c72-a77a-ec55d562b92f (bench_1795421363863358675@bench.test) → 200
+  DELETE video 4e8f6516-9fae-4943-a55b-f8baacaa5271 (bench_1795421363863358675@bench.test) → 200
+  DELETE video 8983362f-4b68-4ac9-ba6a-653f1ee2eedd (bench_1795421363863358675@bench.test) → 200
+  DELETE video 111e3fbf-32f9-45a6-b58c-404daf268b25 (bench_1795421363863358675@bench.test) → 200
+  DELETE video 2aa2ad1e-d67f-4fb5-a87a-ba2b20d44920 (bench_1795421308091920045@bench.test) → 200
+  DELETE video c5860e42-f15b-444b-9889-f49ac3319480 (bench_1795421308091920045@bench.test) → 200
+  DELETE video 3ede22cc-fc89-45ba-b602-f95f1fa4cae5 (bench_1795421308091920045@bench.test) → 200
+  DELETE video 4082bf3b-e228-4216-b660-043a65336336 (bench_1795421308091920045@bench.test) → 200
+  DELETE video 4998ea63-b3a9-4427-8677-246ceb46ad9f (bench_1795421308091920045@bench.test) → 200
+  DELETE video fc73c510-976d-4dd4-ab27-7c37d68256f5 (bench_1795421553488239244@bench.test) → 200
+  DELETE video 3d03ddf9-da03-4932-bcfd-5779e0679c7a (bench_1795421553488239244@bench.test) → 200
+  DELETE video 89daa7d2-8b34-4ab7-b9b0-7ee1134d5896 (bench_1795421553488239244@bench.test) → 200
+  DELETE video 9ca96c73-7cda-4a0a-8275-3afc03f5dc0c (bench_1795421553488239244@bench.test) → 200
+  DELETE video 32eeb4ec-603a-4867-ad49-dbbe0ebf9963 (bench_1795421553488239244@bench.test) → 200
+  DELETE video b76c6ed2-af00-4558-8cf9-0920babc32ed (bench_1795421330510437881@bench.test) → 200
+  DELETE video 5298849f-91d7-4b45-b96c-f26a7f696106 (bench_1795421330510437881@bench.test) → 200
+  DELETE video 55165971-63a6-47b7-adda-2b5be83c1194 (bench_1795421330510437881@bench.test) → 200
+  DELETE video cb362a41-ed83-4ca5-8811-3875c51a20a8 (bench_1795421330510437881@bench.test) → 200
+  DELETE video 752357f4-4041-4011-99d5-129d2f0f80da (bench_1795421330510437881@bench.test) → 200
+  DELETE video 739b3516-b342-46ce-a084-49777533537f (bench_1795420441838414982@bench.test) → 200
+  DELETE video fb1f57f5-7e9f-42c0-8c1d-ae6019f16073 (bench_1795420441838414982@bench.test) → 200
+  DELETE video 39feece8-7646-406f-aa56-e009ec7157fb (bench_1795420441838414982@bench.test) → 200
+  DELETE video f43a7fb0-5ea9-4703-8054-8ff33795f04d (bench_1795420441838414982@bench.test) → 200
+  DELETE video bebdd0db-d8d3-4979-bac6-b8b4d7ec3347 (bench_1795420441838414982@bench.test) → 200
+  DELETE video 23e0df41-71ec-4bd8-ab1a-cc55165b74fa (bench_1795421834864365345@bench.test) → 200
+  DELETE video 8616b623-b82a-4c1b-b621-80bb8b1487cf (bench_1795421834864365345@bench.test) → 200
+  DELETE video 45c4afd5-258f-41ec-8a8e-25e92b344062 (bench_1795421834864365345@bench.test) → 200
+  DELETE video 8858a718-7cab-4c15-9fc0-7f6be31a1baa (bench_1795421834864365345@bench.test) → 200
+  DELETE video be59091d-c563-4bb3-8914-d7fd5aac5b1f (bench_1795421834864365345@bench.test) → 200
+  DELETE video fa708cf7-7859-48c3-995c-1124f2f34000 (bench_1795421834864365345@bench.test) → 200
+  DELETE video 2af06ef3-3894-4a9e-b423-c9ab8cac3351 (bench_1795421834864365345@bench.test) → 200
+  DELETE video 4260fc5f-9a8e-4faa-80ee-8cb9651bb5d7 (bench_1795421834864365345@bench.test) → 200
+  DELETE video b8afb2be-c618-40e0-a584-f5192514a6f9 (bench_1795421834864365345@bench.test) → 200
+  DELETE video 0cfefa67-cd76-42a5-b239-5353cd34dfac (bench_1795421834864365345@bench.test) → 200
+  DELETE video d36f223f-c0ca-4264-800f-fa9c02122f53 (bench_1795421834864365345@bench.test) → 200
+  DELETE video 0b067366-eac6-451e-a8f1-819fb99b3410 (bench_1795421834864365345@bench.test) → 200
+  DELETE video 4bee3ddb-1f7c-4588-89c7-22ad0b65880d (bench_1795421834864365345@bench.test) → 200
+  DELETE video a3b88ef7-7cb9-4e70-96e6-1f2186be027f (bench_1795421834864365345@bench.test) → 200
+  DELETE video 52e298c5-fce7-4399-8f15-dc8ca8d4425d (bench_1795421834864365345@bench.test) → 200
+  DELETE video fa002e1e-88d7-432a-832e-5654f350a45e (bench_1795421834864365345@bench.test) → 200
+  DELETE video 7363ac7e-e84e-4bc4-b343-39f1d8fae53d (bench_1795421834864365345@bench.test) → 200
+  DELETE video ea206591-2471-49ed-9352-fb62cf8731fa (bench_1795421834864365345@bench.test) → 200
+  DELETE video b83b23cb-ac33-4837-a905-d460f44ab1d2 (bench_1795421834864365345@bench.test) → 200
+  DELETE video 49209d75-685a-4114-97f2-96862710668c (bench_1795421834864365345@bench.test) → 200
+  DELETE video 63d2dcad-a0fb-4ef6-b846-123778f12e08 (bench_1795421319257847837@bench.test) → 200
+  DELETE video a8fafea3-eb7b-4f7c-b007-2355480d40d7 (bench_1795421319257847837@bench.test) → 200
+  DELETE video 86b3c1fa-b273-4040-854d-b68039eee3a2 (bench_1795421319257847837@bench.test) → 200
+  DELETE video ac557792-d172-4cc8-b676-b4dd873a3a24 (bench_1795421319257847837@bench.test) → 200
+  DELETE video 231d6cc9-0ab6-40d4-9989-f7a60a98fc46 (bench_1795421319257847837@bench.test) → 200
+  DELETE video c3fa9f78-098d-43d0-afc8-a5bd3e48c9bd (bench_1795421608058652570@bench.test) → 200
+  DELETE video 15f85e38-4a1d-4c81-a9a6-dd578c8cb441 (bench_1795421608058652570@bench.test) → 200
+  DELETE video a740dd16-305f-4d1d-b93c-36deef57e6da (bench_1795421608058652570@bench.test) → 200
+  DELETE video 47f205c4-ef6f-48ae-91ca-b4ea1b33367f (bench_1795421608058652570@bench.test) → 200
+  DELETE video a26e7135-3495-4b34-bb71-c42770115dae (bench_1795421608058652570@bench.test) → 200
+  DELETE video 4ee76d41-4008-4a14-99ad-cb7bdcdbac9b (bench_1795421542367782322@bench.test) → 200
+  DELETE video ff1a12e4-1f5e-495f-a77e-5e4a0aed48c3 (bench_1795421542367782322@bench.test) → 200
+  DELETE video f7942ae7-dca6-4e3c-9108-f4ac6c51b14f (bench_1795421542367782322@bench.test) → 200
+  DELETE video 2fc0687e-a9ab-4422-b4cb-03bbd3df0133 (bench_1795421542367782322@bench.test) → 200
+  DELETE video 62f8770d-b1c2-427e-a6a1-105ad646473d (bench_1795421542367782322@bench.test) → 200
+  DELETE video eccfb49d-1fc0-4f3c-9c74-1f8658f0b212 (bench_1795421498403619777@bench.test) → 200
+  DELETE video 0a175577-e30c-4ca2-9f43-9801c2b0b45f (bench_1795421498403619777@bench.test) → 200
+  DELETE video c8a6262e-d776-498e-9511-6e531470f30b (bench_1795421498403619777@bench.test) → 200
+  DELETE video 94c5ea29-679b-4d37-a0cd-c14a645cd48c (bench_1795421498403619777@bench.test) → 200
+  DELETE video 624c5482-e1e6-4cc7-9e27-a50b4fe28ac7 (bench_1795421498403619777@bench.test) → 200
+  DELETE video 2d7e2ab5-a798-4dda-8132-133c660c6940 (bench_1795422619107372276@bench.test) → 200
+  DELETE video de5479d0-e037-4992-80ea-fcd4f7421879 (bench_1795422619107372276@bench.test) → 200
+  DELETE video beba3923-51b3-4146-806a-05b40dd4a5e3 (bench_1795422619107372276@bench.test) → 200
+  DELETE video 7db28bd8-efdc-4497-bb6d-94dfd5e40490 (bench_1795422619107372276@bench.test) → 200
+  DELETE video 2492def2-ec5f-4072-83be-c98f03a9d269 (bench_1795422619107372276@bench.test) → 200
+  DELETE video 1c840510-718a-4d18-82d1-b15643c9c89e (bench_1795422619107372276@bench.test) → 200
+  DELETE video 2dca4975-9f1b-4ab6-bfb5-3bcd776233ec (bench_1795422619107372276@bench.test) → 200
+  DELETE video a9ae496d-f07f-43a5-af72-cd251850c485 (bench_1795422619107372276@bench.test) → 200
+  DELETE video 1b97f7a4-6c0f-4a74-98c5-4af557b1a78f (bench_1795422619107372276@bench.test) → 200
+  DELETE video a5fa763d-63d7-4b47-93dd-ec7c1d227cfd (bench_1795422619107372276@bench.test) → 200
+  DELETE video 8e25da24-5ab4-4594-8739-14aac868b1ce (bench_1795422619107372276@bench.test) → 200
+  DELETE video 7b4fe31f-e42e-4f22-a099-69c007a31e5d (bench_1795422619107372276@bench.test) → 200
+  DELETE video 6f6b81e2-eb6a-4c36-9ef8-5746497bb982 (bench_1795422619107372276@bench.test) → 200
+  DELETE video 33373f0e-dc2d-4579-8898-1109f622b1d1 (bench_1795422619107372276@bench.test) → 200
+  DELETE video 9e1986a3-8a16-465e-86da-1fcc7fb4b50b (bench_1795422619107372276@bench.test) → 200
+  DELETE video 8e484724-329c-47cf-9fb6-86d90d59e0a3 (bench_1795422619107372276@bench.test) → 200
+  DELETE video 4ded3c1e-c79d-439c-86c7-7bcf1254b5a9 (bench_1795422619107372276@bench.test) → 200
+  DELETE video c74083d1-ff11-4d80-a7d6-c1fa33b17562 (bench_1795422619107372276@bench.test) → 200
+  DELETE video be1bb132-ccca-4265-880e-dc1fcdfc178a (bench_1795422619107372276@bench.test) → 200
+  DELETE video f5f8ba51-7034-491f-8bab-f851874211e0 (bench_1795422619107372276@bench.test) → 200
+  DELETE video 0f00134a-8a13-40de-b31f-55881ac79724 (bench_1795418978302828255@bench.test) → 200
+  DELETE video 3545e357-f6e4-4a69-a0c1-b66d13b3d4af (bench_1795420388976346974@bench.test) → 200
+  DELETE video e4e20787-f333-4691-a93f-a6e23cbeec71 (bench_1795423305486613224@bench.test) → 200
+  DELETE video 2ac2e7ce-fcd9-482d-9d1a-3f7037cdf591 (bench_1795423305486613224@bench.test) → 200
+  DELETE video 2fdb96fe-faf5-4411-a68d-0537a6c92956 (bench_1795423305486613224@bench.test) → 200
+  DELETE video c043f8f4-26f5-47f0-82af-7523df47cbce (bench_1795423305486613224@bench.test) → 200
+  DELETE video 3d2ff45b-f323-458e-8f0b-b3e351ed07af (bench_1795423305486613224@bench.test) → 200
+  DELETE video bfaebba2-ece3-4c1b-80bf-a4c0478b8a19 (bench_1795421430249243226@bench.test) → 200
+  DELETE video 3c6deb3c-edd8-4c4a-b853-70c942eaa680 (bench_1795421430249243226@bench.test) → 200
+  DELETE video ae3bc97d-3cc3-4382-bd1e-a96fb0c1dbc0 (bench_1795421430249243226@bench.test) → 200
+  DELETE video 246004fb-950f-4020-8208-071bee26324f (bench_1795421430249243226@bench.test) → 200
+  DELETE video 627f35de-220d-4c55-a97c-701601dc348d (bench_1795421430249243226@bench.test) → 200
+  DELETE video 47772984-d70f-4174-9fef-33ff26c66d6a (bench_1795422409773610718@bench.test) → 200
+  DELETE video 3311875e-1ba7-4e25-a8ff-b81bed30e3da (bench_1795421475781641694@bench.test) → 200
+  DELETE video f52d2b95-2728-49c2-a94e-281ca989f5f3 (bench_1795421475781641694@bench.test) → 200
+  DELETE video 116180aa-a835-4e5e-a72a-833bac3ed6b3 (bench_1795421475781641694@bench.test) → 200
+  DELETE video 6b2d5935-7796-4fa6-80d0-74da69cc988c (bench_1795421475781641694@bench.test) → 200
+  DELETE video f92e3a8c-48b4-407c-b422-f6c2c3a0f94b (bench_1795421475781641694@bench.test) → 200
+  DELETE video 9a3fedbe-4db4-401d-8b68-ff3b3fbd57e3 (bench_1795421184049478925@bench.test) → 200
+  DELETE video ab1620db-0f55-4169-ad51-f629b8fe1dce (bench_1795421184049478925@bench.test) → 200
+  DELETE video 0aa908b3-dfec-470c-91f0-2e2bec6abb73 (bench_1795421184049478925@bench.test) → 200
+  DELETE video a9e97335-18df-4c92-b15e-45c9871ec5c2 (bench_1795421184049478925@bench.test) → 200
+  DELETE video 37b338d7-f695-4ca2-8569-c715d697fb62 (bench_1795421184049478925@bench.test) → 200
+  DELETE video db5957d2-ac27-420f-af42-087b2110e47d (bench_1795422461978753135@bench.test) → 200
+  DELETE video 98d2777b-f0a3-46b0-951b-6594c37ffcaf (bench_1795422461978753135@bench.test) → 200
+  DELETE video f7ff733a-50b0-404b-a63f-112ac4be0116 (bench_1795422461978753135@bench.test) → 200
+  DELETE video 7191d9cc-3b7f-4b76-9ef2-06e0166c6548 (bench_1795422461978753135@bench.test) → 200
+  DELETE video 67354104-f851-4539-bf4a-eeb3734cf8d6 (bench_1795422461978753135@bench.test) → 200
+  DELETE video f358491d-44b8-45bc-a553-d7a8436a5e8c (bench_1795419618443528263@bench.test) → 200
+  DELETE video fb4be844-e1ac-49ba-b4af-73ec35a86220 (bench_1795419056982638510@bench.test) → 200
+  DELETE video bc3bea93-8ab6-4b3b-8229-66dcffaa091f (bench_1795419056982638510@bench.test) → 200
+  DELETE video 118296be-b51b-48f4-ac0f-9ba73f85a658 (bench_1795419056982638510@bench.test) → 200
+  DELETE video 186aff42-7da9-4d21-a022-cef54f98aed2 (bench_1795419056982638510@bench.test) → 200
+  DELETE video b7216886-78b7-4602-9a46-f874c7cf90cc (bench_1795419056982638510@bench.test) → 200
+  DELETE video 994938c1-4465-483c-9b7f-a266033bb301 (bench_1795419056982638510@bench.test) → 200
+  DELETE video 2f1f20ac-d4a3-45b7-9365-a14a4e00716e (bench_1795419056982638510@bench.test) → 200
+  DELETE video d3f3dd65-1f60-4c14-a3df-4302d159dff0 (bench_1795419056982638510@bench.test) → 200
+  DELETE video 25082529-d9f9-428b-ab55-75fd5aa5a209 (bench_1795419056982638510@bench.test) → 200
+  DELETE video 3a461e9c-6382-4dba-a41c-47336497fe7f (bench_1795419056982638510@bench.test) → 200
+  DELETE video c48cf366-5b65-4f5e-bb08-6431269ff931 (bench_1795419056982638510@bench.test) → 200
+  DELETE video de2f95e9-b750-4d90-b421-ba7c5fc925de (bench_1795419056982638510@bench.test) → 200
+  DELETE video 6211a175-8466-42df-8997-6485dff60ce1 (bench_1795419056982638510@bench.test) → 200
+  DELETE video 58778e46-7afb-474f-b52a-634a18f978f0 (bench_1795419056982638510@bench.test) → 200
+  DELETE video 47a81d0a-fe3c-425b-8fe8-f1402df0218b (bench_1795419056982638510@bench.test) → 200
+  DELETE video 74f0cb0c-be8e-4b49-971f-2b60431c7a5f (bench_1795419056982638510@bench.test) → 200
+  DELETE video ba249bef-ee1f-4a5e-ad5c-7ccf225b6583 (bench_1795419056982638510@bench.test) → 200
+  DELETE video cb235bf1-b6d9-485b-9d48-84b893065846 (bench_1795419056982638510@bench.test) → 200
+  DELETE video b4b4fa82-89b2-4063-b6bb-75841c44e93b (bench_1795419056982638510@bench.test) → 200
+  DELETE video 061fd942-0a14-4af9-b35a-f770768113bb (bench_1795419056982638510@bench.test) → 200
+  DELETE video 49956bea-8042-49f5-8cab-49b8ad490193 (bench_1795421487282293533@bench.test) → 200
+  DELETE video aedd47d7-09da-4650-b928-9a8fe7e2a687 (bench_1795421487282293533@bench.test) → 200
+  DELETE video 21869e97-9e6c-47f3-8f57-42ba1fe5f93c (bench_1795421487282293533@bench.test) → 200
+  DELETE video 63847348-1586-4e0f-9dd2-8a2b4abb0cc6 (bench_1795421487282293533@bench.test) → 200
+  DELETE video 16e37be7-939c-4d4f-9ac8-65fe628d40d6 (bench_1795421487282293533@bench.test) → 200
+  DELETE video 3098c345-09c2-4c4f-8afa-85f27c6b2ca6 (bench_1795421509518733155@bench.test) → 200
+  DELETE video 2ccc1136-79b9-4a56-acfa-3362b9bf51e2 (bench_1795421509518733155@bench.test) → 200
+  DELETE video e4edae69-9cb6-4aaa-8570-800474ca1246 (bench_1795421509518733155@bench.test) → 200
+  DELETE video 0446f78f-bd07-4e55-a3c5-9ec09184d75f (bench_1795421509518733155@bench.test) → 200
+  DELETE video 7f8c45a5-0e16-4b03-a95e-1482ac47bb4b (bench_1795421509518733155@bench.test) → 200
+  DELETE video 892ded02-390e-422f-8e02-c81a3a390b46 (bench_1795421172884608225@bench.test) → 200
+  DELETE video 78b91845-35a9-47d3-9b99-ec0e502fc8ba (bench_1795421172884608225@bench.test) → 200
+  DELETE video 2e281482-ea61-4849-9bc7-8e1de4b772dd (bench_1795421172884608225@bench.test) → 200
+  DELETE video b37d2902-9900-4eeb-9a47-03faf968be31 (bench_1795421172884608225@bench.test) → 200
+  DELETE video 6d2d554a-d7d6-44b1-93bf-7e7a0cb94a49 (bench_1795421172884608225@bench.test) → 200
+  DELETE video e3decd3e-8a09-4733-a520-7bf2574e47dc (bench_1795421229337404149@bench.test) → 200
+  DELETE video 2dcda2cb-ea1d-4e99-990b-33b1a6599b7b (bench_1795421229337404149@bench.test) → 200
+  DELETE video 240b4188-6b5f-4e8e-b759-235994f593fc (bench_1795421229337404149@bench.test) → 200
+  DELETE video de9a1314-9571-47aa-930f-9124aee023e7 (bench_1795421229337404149@bench.test) → 200
+  DELETE video 718cf40f-cbab-4852-b6c9-ab5bcfcf5b56 (bench_1795421229337404149@bench.test) → 200
+  DELETE video 3be81a92-d2cc-4f41-95e9-750aaab7fa32 (bench_1795421341624942203@bench.test) → 200
+  DELETE video 18fe6b1d-4b64-4ea5-99d4-55e041c85106 (bench_1795421341624942203@bench.test) → 200
+  DELETE video 20d9c81c-37fc-48d6-8b45-de59f5ab5a97 (bench_1795421341624942203@bench.test) → 200
+  DELETE video 87773675-d9d9-443c-baf8-74ec9aac3ed7 (bench_1795421341624942203@bench.test) → 200
+  DELETE video b1501d2b-b096-4c72-a5ed-6cbe155a914f (bench_1795421341624942203@bench.test) → 200
+  DELETE video f437a61a-d3fd-46cb-ad20-cad0d987c5f6 (bench_1795421408030780397@bench.test) → 200
+  DELETE video 2384fb5d-3de3-4ba9-80c6-b54c56541ade (bench_1795421408030780397@bench.test) → 200
+  DELETE video 803259e8-ec6c-4d1d-88f8-8dcc4d0aafb9 (bench_1795421408030780397@bench.test) → 200
+  DELETE video 4f07216c-b776-462b-98ed-ae1807d227a7 (bench_1795421408030780397@bench.test) → 200
+  DELETE video 6cfc7ab3-0423-46fa-9e76-ffe355bd3b7e (bench_1795421408030780397@bench.test) → 200
+  DELETE video dc0a9d4d-d105-4a6f-a54e-214568960163 (bench_1795421453042831350@bench.test) → 200
+  DELETE video 5dbf23d5-cd67-46d9-99ce-5373cfd5cc91 (bench_1795421453042831350@bench.test) → 200
+  DELETE video 56691ff4-fff7-469d-826c-a61f7b7dc808 (bench_1795421453042831350@bench.test) → 200
+  DELETE video 73f2d6d0-dbaa-4270-8411-a72ea6bb0bfa (bench_1795421453042831350@bench.test) → 200
+  DELETE video 5ba7840e-933d-414f-ae5d-0416d825709c (bench_1795421453042831350@bench.test) → 200
+  DELETE video 1eab1c57-ffdd-4810-83b6-4abcbb4f48f9 (bench_1795421531279952690@bench.test) → 200
+  DELETE video 0137117a-c1c6-4e1a-82ce-bc2081120a1d (bench_1795421531279952690@bench.test) → 200
+  DELETE video 5b93b54f-98c3-468e-9407-d899497ec0ec (bench_1795421531279952690@bench.test) → 200
+  DELETE video 48276720-0fdc-4866-9573-457035953d0a (bench_1795421531279952690@bench.test) → 200
+  DELETE video a22a2521-13a6-46f8-8f05-251486e51dc0 (bench_1795421531279952690@bench.test) → 200
+  DELETE video b9d558d6-c516-4ca2-9109-f81afeb85c6e (b2owner@bench.test) → 200
+  DELETE video 2ba797d6-dd4f-47f2-928b-e83ef49589d0 (b2owner@bench.test) → 200
+  DELETE video d402b68d-b87d-4832-a7ac-5b2235a370d9 (b2owner@bench.test) → 200
+  DELETE video 5812581a-990e-4fa2-8614-26d452422af6 (b2owner@bench.test) → 200
+  DELETE video 5146af44-ed70-4b10-9c40-3abd173ccbcd (b2owner@bench.test) → 200
+  DELETE video 3a9a60a0-4437-49b9-84f7-a0ac40efa5ca (b2owner@bench.test) → 200
+  DELETE video bea7ae02-a39b-4624-8d6e-e5dae827a457 (b2owner@bench.test) → 200
+  DELETE video bf11be6a-a96f-4a69-b08f-648fcec23dce (b2owner@bench.test) → 200
+  DELETE video 0cb21050-5987-4063-b417-4cc59c86f6b1 (b2owner@bench.test) → 200
+  DELETE video 887cef5f-a7bf-46bf-8ca9-18d1e4b43e79 (b2owner@bench.test) → 200
+  DELETE video 2308b66f-392e-4156-9ad3-1a630cfc4cf7 (b2owner@bench.test) → 200
+  DELETE video 1310a87b-68f0-498f-804a-2382860238e8 (b2owner@bench.test) → 200
+  DELETE video 4243a9fe-f63b-4745-8996-e0c246b022f3 (b2owner@bench.test) → 200
+  DELETE video b104113b-9303-40b5-ac64-75e52ea1aaf8 (b2owner@bench.test) → 200
+  DELETE video af55d239-c82b-4e98-9fe5-f22ee00a43fb (b2owner@bench.test) → 200
+  DELETE video e23522e5-0391-410d-9e69-54874bfd5eca (b2owner@bench.test) → 200
+  DELETE video 71749335-3abe-4a3e-b845-ce668b83fac0 (b2owner@bench.test) → 200
+  DELETE video a0e69cba-58b8-4b61-8e5f-e9bfaaafd106 (b2owner@bench.test) → 200
+  DELETE video ae9ddfb4-5deb-4206-a00f-bfbc903c4bb9 (b2owner@bench.test) → 200
+  DELETE video 66496f8f-3dfd-41fb-802d-82f64572bd45 (b2owner@bench.test) → 200
+  DELETE video d0ceba27-a6ce-4a36-835f-689729de9dd6 (b2owner@bench.test) → 200
+  DELETE video a26c0378-bc74-4fbf-b903-930f4d98aa62 (b2owner@bench.test) → 200
+  DELETE video b72e3597-01d6-4db8-9196-77375c4e1d06 (b2owner@bench.test) → 200
+  DELETE video 420c3db8-2698-4e3b-bb3d-9e35bb165b8b (b2owner@bench.test) → 200
+  DELETE video c77625df-cf95-46ee-a442-b7d9249b1767 (b2owner@bench.test) → 200
+  DELETE video c119a5bb-3ffc-4e88-ad00-f9cd0787b855 (b2owner@bench.test) → 200
+  DELETE video 3b995239-f251-440d-8aec-7869e06b1d03 (b2owner@bench.test) → 200
+  DELETE video 5e9d837a-aea5-4b44-afc1-5c87ebb1568b (b2owner@bench.test) → 200
+  DELETE video 9ad2ea63-16dd-4a28-909c-89ca36ef3375 (b2owner@bench.test) → 200
+  DELETE video 2c329762-7c9f-4ae6-86a8-a6c362cb34f7 (b2owner@bench.test) → 200
+  DELETE video 96426e96-f734-4c50-b7ff-ad4edccf9097 (b2owner@bench.test) → 200
+  DELETE video 467612a0-67d5-4df4-9b44-96dcdce89f81 (b2owner@bench.test) → 200
+  DELETE video 81a2d794-444c-4c05-b13f-0745e2e8510c (b2owner@bench.test) → 200
+  DELETE video bd0ba0d9-f432-4094-bc63-9885a5905faa (b2owner@bench.test) → 200
+  DELETE video 1292a180-7903-403a-b4c2-128bfaf4c003 (b2owner@bench.test) → 200
+  DELETE video 8e3679ec-3b3c-4871-974a-a6ef949acba6 (b2owner@bench.test) → 200
+  DELETE video 47e4ec10-9518-451e-a12d-b363b95feb20 (b2owner@bench.test) → 200
+  DELETE video 417eb467-9a7a-43f3-bf0e-1ecb877729b5 (b2owner@bench.test) → 200
+  DELETE video 64f996a1-4c64-47b5-b47f-6488cd9c953c (b2owner@bench.test) → 200
+  DELETE video 7e51c034-f211-4bd4-8bc4-23f8844dbc50 (b2owner@bench.test) → 200
+  DELETE video 558a724f-6f4e-4268-9d24-2614c3074667 (b2owner@bench.test) → 200
+  DELETE video 8b3504e8-032a-47b5-8140-a9fc586426d5 (b2owner@bench.test) → 200
+  DELETE video 263a0576-d451-4252-81d0-aae907213e61 (b2owner@bench.test) → 200
+  DELETE video df2ad1e7-8839-42a0-99e0-03e5a76cdeff (b2owner@bench.test) → 200
+  DELETE video 970cf1dc-fd9a-4a4e-bb71-71d8e4a22d07 (b2owner@bench.test) → 200
+  DELETE video c99781aa-c9a3-4b92-a5b5-fde0f33d56d1 (b2owner@bench.test) → 200
+  DELETE video 0e9ae30b-753d-4dd0-9cb7-405906381907 (b2owner@bench.test) → 200
+  DELETE video 5eb2922c-2b6f-45fb-bbbb-54c70536c0cb (b2owner@bench.test) → 200
+  DELETE video f243fa24-ed2e-4b68-a266-234d80c8687a (b2owner@bench.test) → 200
+  DELETE video c7199a83-cca9-4095-b9cb-3489bfbe7c0c (b2owner@bench.test) → 200
+  DELETE video 4cc355bf-e0a4-4016-9c38-0a7a75005a27 (bench_1795421275122670362@bench.test) → 200
+  DELETE video 42d52224-34a5-40ae-a186-46fcc93e9a08 (bench_1795421275122670362@bench.test) → 200
+  DELETE video ac5d85ab-8b6a-409f-a122-033b026fc3ef (bench_1795421275122670362@bench.test) → 200
+  DELETE video 6af71405-5602-43d1-800b-7739f9c89517 (bench_1795421275122670362@bench.test) → 200
+  DELETE video 65e6efd6-395a-479d-8b09-90e4d7aca9a9 (bench_1795421275122670362@bench.test) → 200
+  DELETE video 5ee287ea-8667-4b28-8306-07fe48cbc674 (bench_1795420599366099985@bench.test) → 200
+  DELETE video d819375d-0244-4f99-b056-77800539b0d0 (bench_1795420599366099985@bench.test) → 200
+  DELETE video 8d01e5dd-ee89-4462-b047-a24f69b74412 (bench_1795420599366099985@bench.test) → 200
+  DELETE video ad246c2a-50d0-4596-863a-4e65f37a2d33 (bench_1795420599366099985@bench.test) → 200
+  DELETE video 3623c2ec-064d-4d48-9007-2bdf752ab0ac (bench_1795420599366099985@bench.test) → 200
+  DELETE video b1983612-d40f-4410-b9c1-3088946cf065 (bench_1795420599366099985@bench.test) → 200
+  DELETE video d02e0afa-c8da-427e-9e77-064a619f4de1 (bench_1795420599366099985@bench.test) → 200
+  DELETE video d9c420c0-bd44-48a9-8f50-ff84863b95be (bench_1795420599366099985@bench.test) → 200
+  DELETE video 479e5c6c-b86c-4dce-8c46-8ac61ed55736 (bench_1795420599366099985@bench.test) → 200
+  DELETE video c8da67dc-29c1-49fd-9245-b9f57cec08e7 (bench_1795420599366099985@bench.test) → 200
+  DELETE video 7f5a00c7-2d86-435b-953b-20fc0ab652ae (bench_1795420599366099985@bench.test) → 200
+  DELETE video 9dbc4f21-5b41-45de-a1b9-a42726663e8e (bench_1795420599366099985@bench.test) → 200
+  DELETE video e944d567-f72e-4569-ab5d-dc6f8711bc07 (bench_1795420599366099985@bench.test) → 200
+  DELETE video 97181a39-3970-40b1-a37d-44a57b1dcced (bench_1795420599366099985@bench.test) → 200
+  DELETE video 5a1ee819-c05d-47ff-9c22-c2145a12c356 (bench_1795420599366099985@bench.test) → 200
+  DELETE video 14a9e97f-d8f9-4ed8-95f7-d2cb0fff8738 (bench_1795420599366099985@bench.test) → 200
+  DELETE video 27724c72-2b58-40fe-9603-08bb35bdaa39 (bench_1795420599366099985@bench.test) → 200
+  DELETE video 7e87c475-1c1b-4d8c-9689-244a4cd800cb (bench_1795420599366099985@bench.test) → 200
+  DELETE video 103db433-d1c9-434b-8d01-ea6c87523eef (bench_1795420599366099985@bench.test) → 200
+  DELETE video e7d70041-de8a-4195-b0cb-2429db86ff05 (bench_1795420599366099985@bench.test) → 200
+  DELETE video 34d49324-7cb7-40ab-ae5e-0fdd2a18ecde (bench_1795421207074739609@bench.test) → 200
+  DELETE video 8b5b0f04-3fa3-4005-aec7-00e6e52fb9eb (bench_1795421207074739609@bench.test) → 200
+  DELETE video 78535cfd-cc82-4289-b93c-899626a484ca (bench_1795421207074739609@bench.test) → 200
+  DELETE video 569c73bf-337e-4ae1-8309-4ad048028423 (bench_1795421207074739609@bench.test) → 200
+  DELETE video f59f2963-92cd-425e-beb3-f478d6c39ec3 (bench_1795421207074739609@bench.test) → 200
+  DELETE video de26b3bb-0e90-49b3-a49f-11e01bb26bb1 (bench_1795421564919361030@bench.test) → 200
+  DELETE video de98e0ce-e233-481a-ba06-fc75e0d92d9a (bench_1795421564919361030@bench.test) → 200
+  DELETE video 97ae0c11-5345-4ae7-bb56-cdcc32e96783 (bench_1795421564919361030@bench.test) → 200
+  DELETE video e96b4085-fe2d-4de1-a9d0-46c9389bec27 (bench_1795421564919361030@bench.test) → 200
+  DELETE video 1e8221c8-d88f-4897-aaeb-2baee07c6fec (bench_1795421564919361030@bench.test) → 200
+  DELETE video 71ec5447-066e-44ff-b19b-035151780c5a (bench_1795421396919756813@bench.test) → 200
+  DELETE video 29fe8809-5390-4c5b-8f79-f197934eb604 (bench_1795421396919756813@bench.test) → 200
+  DELETE video 3a7d190b-2bec-4f36-af1c-dab1963b61f3 (bench_1795421396919756813@bench.test) → 200
+  DELETE video 5f83f9a6-dd50-4ed7-a5c9-990307544879 (bench_1795421396919756813@bench.test) → 200
+  DELETE video d9ada436-bbc0-4360-b4e5-004f99b311d1 (bench_1795421396919756813@bench.test) → 200
+  DELETE video 2f5481e9-4620-4007-81aa-86da1e29240d (bench_1795421241165806131@bench.test) → 200
+  DELETE video 134572fd-8ede-403a-9d49-f356a7dc2e4b (bench_1795421241165806131@bench.test) → 200
+  DELETE video 263869be-9aa8-40f8-93bb-602ac48b33a9 (bench_1795421241165806131@bench.test) → 200
+  DELETE video 0f29c311-92e7-4fc7-aba0-80d3de6647a8 (bench_1795421241165806131@bench.test) → 200
+  DELETE video 5cd0b5dc-150a-4d9e-a3dc-9fc5e4d02dcb (bench_1795421241165806131@bench.test) → 200
+  DELETE video 6808d986-82ef-4616-bb88-31c9c20b21fa (bench_1795419031238701806@bench.test) → 200
+  DELETE video 0c04791c-03ad-4ff7-8fa2-52054142bb1a (bench_1795419031238701806@bench.test) → 200
+  DELETE video a6ea8641-a5d8-4d5f-80bb-d8861d931cad (bench_1795419031238701806@bench.test) → 200
+  DELETE video 05bbf8ae-7b90-4c5c-9767-f22fe9c54833 (bench_1795419031238701806@bench.test) → 200
+  DELETE video 0cebc546-6094-4a36-b128-686b4e67cf48 (bench_1795421263983329879@bench.test) → 200
+  DELETE video f9168dd3-1a46-4292-baa9-edc20889495a (bench_1795421263983329879@bench.test) → 200
+  DELETE video 02291e27-f1d9-46a6-89f5-9904fd933f75 (bench_1795421263983329879@bench.test) → 200
+  DELETE video a575cd79-dc65-4be6-a7b7-b697d1583b33 (bench_1795421263983329879@bench.test) → 200
+  DELETE video e607cac5-7cc7-4267-887b-7a52ddd2bc53 (bench_1795421263983329879@bench.test) → 200
+  DELETE video cf5dbbf2-caa2-43cf-a01f-a9f7c65db5c2 (bench_1795421286372280150@bench.test) → 200
+  DELETE video 5942c86a-6ad2-4828-acab-448c6826bae1 (bench_1795421286372280150@bench.test) → 200
+  DELETE video d9cad302-663c-46d2-84d0-03987ed2c256 (bench_1795421286372280150@bench.test) → 200
+  DELETE video 8b16fedb-e1c1-4906-baa7-705765161506 (bench_1795421286372280150@bench.test) → 200
+  DELETE video dc72c729-fe17-49f6-ad55-6529b4f69502 (bench_1795421286372280150@bench.test) → 200
+  DELETE video 627e5125-4052-4c8d-ac48-0742d2b50ceb (bench_1795421218234157818@bench.test) → 200
+  DELETE video 1ca004f7-4e4f-47d8-9119-1905c8bb88bc (bench_1795421218234157818@bench.test) → 200
+  DELETE video 2e8f1516-4d45-4666-8602-a81283ddcf7b (bench_1795421218234157818@bench.test) → 200
+  DELETE video 50fe45ac-fb7e-4111-904f-d861474a9d25 (bench_1795421218234157818@bench.test) → 200
+  DELETE video aa7cb7a2-b5e7-4914-94f7-d6f65be3f91f (bench_1795421218234157818@bench.test) → 200
+  DELETE video 8e465f1f-d1a3-4727-8398-b654f51cc9b2 (bench_1795421441418845762@bench.test) → 200
+  DELETE video 68bd5afb-2491-4264-a746-6fe61d3894df (bench_1795421441418845762@bench.test) → 200
+  DELETE video fe46c34d-d94b-4331-affd-280dae53377a (bench_1795421441418845762@bench.test) → 200
+  DELETE video 143310f1-b54d-41fe-8cf1-a46c7fbb57a9 (bench_1795421441418845762@bench.test) → 200
+  DELETE video 7f978551-6288-4bdc-98ae-d72571a554e3 (bench_1795421441418845762@bench.test) → 200
+  DELETE video 9dc7a19e-98b0-4e5b-a882-9d38918177ef (bench_1795421672075476870@bench.test) → 200
+  DELETE video 94278cf5-8680-41cb-bb1d-2c52811b3d79 (bench_1795421672075476870@bench.test) → 200
+  DELETE video 4dfc6774-5d01-4c4c-82f4-9f1ce4471c0b (bench_1795421672075476870@bench.test) → 200
+  DELETE video 1f3b9c85-c700-41fe-8338-5891381ed4ec (bench_1795421672075476870@bench.test) → 200
+  DELETE video 96e00e7a-79e1-4bcd-94cc-8d0413122bbd (bench_1795421672075476870@bench.test) → 200
+  DELETE video 444e90a4-58c4-41a1-a547-236f1fe2856c (bench_1795421252810507604@bench.test) → 200
+  DELETE video d897142f-929d-4564-8b2b-3c2dcb937c6d (bench_1795421252810507604@bench.test) → 200
+  DELETE video 3119eb79-4cca-4bb3-95b8-a9dcc9a072d7 (bench_1795421252810507604@bench.test) → 200
+  DELETE video 0ae09d84-040f-4b52-bf75-5a69b9ad0fa4 (bench_1795421252810507604@bench.test) → 200
+  DELETE video 3b7978b0-1d5c-4621-896a-1020abaffba0 (bench_1795421252810507604@bench.test) → 200
+  DELETE video 572c9e4b-f778-441a-9237-d716083b079c (bench_1795421597451726604@bench.test) → 200
+  DELETE video b1a675b0-076e-43f8-a049-2f3b9f2113cb (bench_1795421597451726604@bench.test) → 200
+  DELETE video 7a247ad6-8ced-44cd-89a7-a23e5864fece (bench_1795421597451726604@bench.test) → 200
+  DELETE video f9cf8e11-cc52-400c-8344-37a59c731391 (bench_1795421597451726604@bench.test) → 200
+  DELETE video 1425c82d-2a15-4772-bc00-105b8f81c8aa (bench_1795421597451726604@bench.test) → 200
+BEGIN
+SELECT 759
+DELETE 704
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 818
+DELETE 759
+COMMIT
+after:  users=1 bench=0 videos=1 processed_webhooks=2
+[2026-11-23 17:03:03] DONE

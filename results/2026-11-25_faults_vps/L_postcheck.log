@@ -1,0 +1,11 @@
+== Post-check 2026-11-25T16:43:10+07:00: totals read again AFTER prod live-agg reclaimed the pending entry (claim_idle 30 s) ==
+{"id":"be8219e2-5c2f-4935-882f-8ae1b992129d","hearts":2000,"chat_messages":200,"unique_chatters":4}
+{"id":"14240a7c-c16a-4358-8aa9-6e5da7f121da","hearts":2000,"chat_messages":200,"unique_chatters":4}
+{"id":"ee252cd4-42d1-4e24-ba01-490146efc8ea","hearts":2000,"chat_messages":200,"unique_chatters":4}
+-- prod live-agg log 16:38:50–16:42:00:
+{"level":"info","ts":1795599570.6496453,"caller":"module/consumer.go:132","msg":"LiveAgg: reclaimed pending entries","count":1}
+{"level":"info","ts":1795599570.6534607,"caller":"module/consumer.go:201","msg":"LiveAgg: skipped already-applied entries","duplicates":1}
+{"level":"info","ts":1795599624.3072677,"caller":"module/consumer.go:132","msg":"LiveAgg: reclaimed pending entries","count":1}
+{"level":"info","ts":1795599624.3090692,"caller":"module/consumer.go:201","msg":"LiveAgg: skipped already-applied entries","duplicates":1}
+{"level":"info","ts":1795599677.869909,"caller":"module/consumer.go:132","msg":"LiveAgg: reclaimed pending entries","count":1}
+{"level":"info","ts":1795599677.8721955,"caller":"module/consumer.go:201","msg":"LiveAgg: skipped already-applied entries","duplicates":1}

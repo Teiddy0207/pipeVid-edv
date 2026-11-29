@@ -1,0 +1,10 @@
+# live events run — 2026-11-25T16:22:54+07:00 on azvps-toxmkxw28
+CPU(s):                               3
+Model name:                           Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz
+BIOS Model name:                      RHEL 7.6.0 PC (i440FX + PIIX, 1996)  CPU @ 2.0GHz
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.0Gi       2.5Gi        17Mi       2.5Gi       4.8Gi
+app image: ghcr.io/teiddy0207/pipevid-backend:0.0.16 ghcr.io/teiddy0207/pipevid-backend@sha256:a39160de95cfef068cfbbe1ed96261e6e51178dae8f033475faccb692cd784d2
+live-agg image: ghcr.io/teiddy0207/pipevid-live-agg:0.0.1 ghcr.io/teiddy0207/pipevid-live-agg@sha256:9f95db1f998cfcfe2e8399aa82b70ea12e67ab5552ace3d46c46e07274d1b2ec
+live-agg replicas: 1
+load: chats=1000 hearts=10000 users=10 concurrency=20 reps=3; load generator on the same VPS

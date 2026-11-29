@@ -1,0 +1,80 @@
+# API acceptance — 2026-11-23T10:11:25+07:00 — qua nginx công khai https://pipevid.quanh.top — backend 0.0.13 / frontend 0.0.17
+== API acceptance against https://pipevid.quanh.top (run 17954034856961) — 2026-11-23T10:11:25+07:00 ==
+-- G. Khách (không token) gọi API bảo vệ
+  PASS  G1 GET /user/profile → 401
+  PASS  G2 POST /studio/upload-url → 401
+  PASS  G3 POST /studio/confirm-upload → 401
+  PASS  G4 GET /studio/live/key → 401
+  PASS  G5 GET /studio/videos → 401
+  PASS  G6 PUT /studio/videos/:id → 401
+  PASS  G7 DELETE /studio/videos/:id → 401
+  PASS  G8 token giả → 401
+-- Tạo 2 tài khoản A (chủ video) và B (người khác)
+  PASS  đăng ký A → 201
+  PASS  đăng ký B → 201
+  PASS  A đăng nhập có access + refresh token
+   [10:11:28.873] A id=923940a0-e858-4be6-b37d-8f3a7bcb1274
+-- TC-04 Cập nhật hồ sơ
+  PASS  TC-04 PUT /user/profile → 200
+  PASS  TC-04 GET /user/profile trả tên mới
+  PASS  TC-04 DB lưu tên mới
+-- TC-05 Cập nhật sở thích
+  PASS  TC-05 PUT /user/preferences (Music, Gaming) → 200
+   [10:11:29.741] GET /user/preferences: {"categories":["Gaming","Music"]}
+  PASS  TC-05 GET trả đúng 2 thể loại
+  PASS  TC-05 7 thể loại (quá 6) → 400
+  PASS  TC-05 feed cá nhân hóa → 200
+-- A tải lên video chuẩn 30 s và chờ chuyển mã
+  PASS  confirm-upload → 200
+   [10:11:31.464] video=38c9efb4-5c96-4cf5-b1b2-e510e37c480f raw=raw-uploads/38c9efb4-5c96-4cf5-b1b2-e510e37c480f/raw.mp4
+  PASS  video complete
+   [10:11:58.633] hls_url=/hls-streams/videos/38c9efb4-5c96-4cf5-b1b2-e510e37c480f/master.m3u8
+   [10:11:58.942] segment=https://media.quanh.top/hls-streams/videos/38c9efb4-5c96-4cf5-b1b2-e510e37c480f/v480p_file000.ts
+-- V. Chống trùng lượt xem (vé ≥10 s, 1 lượt / người / video / 60 s)
+   [10:11:59.203] vé 1 cấp lúc 10:11:59.201
+  PASS  V1 ghi nhận ngay (<10 s) → 425
+   [10:12:10.679] sau 11 s: {"video_id":"38c9efb4-5c96-4cf5-b1b2-e510e37c480f","recorded":true,"total_views":1}
+  PASS  V2 sau 11 s → recorded=true
+   [10:12:10.837] dùng lại vé 1: {"success":false,"code":400,"error":"view ticket required (POST /videos/{id}/view-session first): view ticket is invalid, expired or already used"} 400
+  PASS  V3 dùng lại vé đã đổi → không được tính
+   [10:12:22.172] vé 2 trong 60 s: {"video_id":"38c9efb4-5c96-4cf5-b1b2-e510e37c480f","recorded":false,"total_views":1}
+  PASS  V4 vé mới, cùng người, trong 60 s → recorded=false
+   [10:12:22.179] views trong DB trước=0; Redis chưa đồng bộ (view-sync 2 phút) — đọc lại ở cuối
+-- TC-24 Sửa video (chủ và người khác)
+  PASS  TC-24 A sửa tiêu đề → 200
+  PASS  TC-24 DB có tiêu đề mới
+   [10:12:22.671] B sửa video của A → HTTP 403
+  PASS  TC-24 B sửa video của A bị từ chối (403/404)
+  PASS  TC-24 DB không đổi sau lệnh của B
+-- U. Không công khai (unlisted)
+  PASS  A đặt unlisted → 200
+  PASS  U1 không có trong danh sách công khai
+  PASS  U2 khách mở bằng link → 200
+-- P. Riêng tư (private): metadata và media
+  PASS  A đặt private → 200
+  PASS  P1 khách GET /videos/:id → 404
+  PASS  P2 B GET /videos/:id → 404
+  PASS  P3 A (chủ) GET /videos/:id → 200
+   [10:12:24.494] khách mở thẳng master.m3u8 → 200 ; segment → 200
+  FAIL  P4 khách mở thẳng master.m3u8 của video riêng tư bị chặn (expected '403', got '200')
+  FAIL  P5 khách tải thẳng segment của video riêng tư bị chặn (expected '403', got '200')
+-- TC-25 Xóa video
+   [10:12:24.667] B xóa video của A → HTTP 403
+  PASS  TC-25 B xóa video của A bị từ chối (403/404)
+  PASS  TC-25 video vẫn còn sau lệnh của B
+   [10:12:24.974] A xóa → HTTP 200
+  PASS  TC-25 A xóa video của mình → 2xx
+  PASS  TC-25 GET /videos/:id sau xóa → 404
+  PASS  TC-25 không còn trong Studio của A
+   [10:12:25.435] DB sau xóa: 0 dòng videos
+   [10:12:25.834] sau xóa: master.m3u8 → 200 ; segment → 200 ; tệp gốc raw-videos (HEAD có chữ ký) → 200
+  FAIL  TC-25 media HLS bị gỡ sau khi xóa (expected '404', got '200')
+  FAIL  TC-25 tệp gốc bị gỡ sau khi xóa (expected '404', got '200')
+-- TC-03 Đăng xuất: phiên trình duyệt và refresh token phía server
+  PASS  TC-03 logout → 204
+  PASS  TC-03 refresh bằng token đã đăng xuất → 401
+   [10:12:26.359] access token cũ sau logout gọi /user/profile → 200 (JWT không trạng thái, hết hạn sau JWT_TOKEN_EXPIRY=1h)
+  PASS  TC-03 access token cũ còn hiệu lực đến khi hết hạn (ghi nhận, không phải lỗi chặn)
+
+== Result: 43 passed, 4 failed ==
+exit=1

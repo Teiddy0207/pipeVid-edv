@@ -1,0 +1,44 @@
+[2026-11-23 14:18:04] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-23 14:18:04] B1 queue rep=1 n=1
+[2026-11-23 14:18:57] B1 confirm series (40 × 5, 2 s clip)
+[2026-11-23 14:19:22] bench-s up on :18082 (ghcr.io/teiddy0207/pipevid-backend-sync:0.0.16)
+[2026-11-23 14:19:22] B1 sync rep=1 n=1
+[2026-11-23 14:20:14] bench-s removed
+[2026-11-23 14:20:14] export per-job timeline (B1)
+[2026-11-23 14:20:15] B2 setup: 1 transcoded video cloned to 50 rows, 700 logged-in viewers
+[2026-11-23 14:20:17]   seed video c521fcdc-c7ed-4f24-80ca-ad6102459a66 → complete
+[2026-11-23 14:20:45]   viewers=700 videos=50
+[2026-11-23 14:20:45] B2 redis rep=1 rate=100
+awk: cmd. line:1: BEGIN{printf "%.6f", e>0?a/e:0}
+awk: cmd. line:1:                         ^ syntax error
+jq: invalid JSON text passed to --argjson
+Use jq --help for help with command-line options,
+or see the jq manpage, or online docs  at https://jqlang.github.io/jq
+[2026-11-23 14:23:29]   B2 redis_r1_100_d1: sent 3001 ref=3001 recorded=3001 shown_after=3001 db=3001 lag=114s p95=6.153324
+[2026-11-23 14:23:29] B2 redis duplicate set rep=1
+awk: cmd. line:1: BEGIN{printf "%.6f", e>0?a/e:0}
+awk: cmd. line:1:                         ^ syntax error
+jq: invalid JSON text passed to --argjson
+Use jq --help for help with command-line options,
+or see the jq manpage, or online docs  at https://jqlang.github.io/jq
+[2026-11-23 14:25:31]   B2 redis_r1_500_d5: sent 5000 ref=1000 recorded=1000 shown_after=1000 db=1000 lag=91s p95=11.522061449999999
+[2026-11-23 14:25:31] bench-q removed
+[2026-11-23 14:25:33] bench-d up on :18083 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-23 14:25:33] B2 direct_db rep=1 rate=100
+awk: cmd. line:1: BEGIN{printf "%.6f", e>0?a/e:0}
+awk: cmd. line:1:                         ^ syntax error
+jq: invalid JSON text passed to --argjson
+Use jq --help for help with command-line options,
+or see the jq manpage, or online docs  at https://jqlang.github.io/jq
+[2026-11-23 14:26:22]   B2 direct_db_r1_100_d1: sent 3001 ref=3001 recorded=3001 shown_after=3001 db=3001 lag=0s p95=6.157831
+[2026-11-23 14:27:27] B2 direct_db duplicate set rep=1
+awk: cmd. line:1: BEGIN{printf "%.6f", e>0?a/e:0}
+awk: cmd. line:1:                         ^ syntax error
+jq: invalid JSON text passed to --argjson
+Use jq --help for help with command-line options,
+or see the jq manpage, or online docs  at https://jqlang.github.io/jq
+[2026-11-23 14:27:59]   B2 direct_db_r1_500_d5: sent 5000 ref=1000 recorded=1000 shown_after=1000 db=1000 lag=1s p95=12.19245645
+[2026-11-23 14:29:05] bench-d removed
+[2026-11-23 14:29:06] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-23 14:29:06] cleanup bench accounts and videos
+[2026-11-23 14:29:17] DONE

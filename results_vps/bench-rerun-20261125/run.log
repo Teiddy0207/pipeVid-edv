@@ -1,0 +1,203 @@
+[2026-11-25 10:46:19] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 10:46:19] B1 queue rep=1 n=5
+[2026-11-25 10:50:08] bench-s did not start
+Error response from daemon: No such container: bench-s
+[2026-11-25 10:52:02] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 10:52:03] bench-s up on :18082 (ghcr.io/teiddy0207/pipevid-backend-sync:0.0.16)
+[2026-11-25 10:52:03] B1 sync rep=2 n=20
+[2026-11-25 11:02:21] bench-s removed
+[2026-11-25 11:02:21] export per-job timeline (B1)
+[2026-11-25 11:02:22] B2 setup: 1 transcoded video cloned to 50 rows, 700 logged-in viewers
+[2026-11-25 11:03:17]   seed video 1ce8c683-c6b1-4d19-85e0-1f2f8ee9b276 → failed
+[2026-11-25 11:03:46]   viewers=700 videos=50
+[2026-11-25 11:03:47] bench-q removed
+[2026-11-25 11:03:48] bench-d up on :18083 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:03:48] B2 direct_db rep=3 rate=500 dup=5
+[2026-11-25 11:03:52]   tickets failed
+[2026-11-25 11:04:57] bench-d removed
+[2026-11-25 11:04:58] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:04:58] cleanup bench accounts and videos
+backup: /opt/pipevid/backup/db-before-bench-cleanup-20261125-110458.sql.gz (100K)
+before: users=704 bench=703 videos=76
+  DELETE video 61a78eea-d8f1-4c25-b706-5b39d1768fbb (bench_1795578379524880323@bench.test) → 200
+  DELETE video e2caba46-244f-49f5-a03a-5a63dd093bb0 (bench_1795578379524880323@bench.test) → 200
+  DELETE video 08873694-b454-4d04-94fc-8ad719bb84c9 (bench_1795578379524880323@bench.test) → 200
+  DELETE video afd23429-4c2d-4e21-aa36-bb6a884ad653 (bench_1795578379524880323@bench.test) → 200
+  DELETE video 64e02286-73f9-4c2c-96f2-8f178bb812d5 (bench_1795578379524880323@bench.test) → 200
+  DELETE video 1ce8c683-c6b1-4d19-85e0-1f2f8ee9b276 (b2owner@bench.test) → 200
+  DELETE video aa170f1e-e59a-4fc9-b27c-ca5564f09707 (b2owner@bench.test) → 200
+  DELETE video 16c50139-4708-421f-8168-5491e354398b (b2owner@bench.test) → 200
+  DELETE video f35fc259-3fc0-4fab-bbf2-f7873452bee2 (b2owner@bench.test) → 200
+  DELETE video 1beffed0-464a-4852-afd8-8c89c07fc1d9 (b2owner@bench.test) → 200
+  DELETE video aef9e3d5-46ad-408b-a34f-ab77a8ba25b8 (b2owner@bench.test) → 200
+  DELETE video 86e9c0bc-86dc-48aa-9e78-209db2876fe8 (b2owner@bench.test) → 200
+  DELETE video 115f8252-a111-44fc-9e13-092919b19382 (b2owner@bench.test) → 200
+  DELETE video 54c70538-1dc6-48d9-a257-9cdd775b3ba4 (b2owner@bench.test) → 200
+  DELETE video 6d96a3c1-f41c-49b1-bc9c-5d26fd2e1a40 (b2owner@bench.test) → 200
+  DELETE video 33c915de-195d-408a-bbc2-c26f5fb98e2a (b2owner@bench.test) → 200
+  DELETE video c1298cc6-c7e1-4ea7-b2bd-62695ef235fd (b2owner@bench.test) → 200
+  DELETE video 3f29dd4e-5a13-4f2b-809d-a3599e8d487c (b2owner@bench.test) → 200
+  DELETE video 1b890c36-5b7f-4742-a17b-1c5651779bc6 (b2owner@bench.test) → 200
+  DELETE video 5db20d5c-de9e-4cb7-b2c2-a46a1c517c99 (b2owner@bench.test) → 200
+  DELETE video c26d7229-71aa-4d21-b829-3cfd2e9578e8 (b2owner@bench.test) → 200
+  DELETE video e09bfaf5-ed3a-4045-9e6d-bb9f4eab598f (b2owner@bench.test) → 200
+  DELETE video 3232e897-d421-48e4-8c63-0326575f1b2f (b2owner@bench.test) → 200
+  DELETE video 81ac3fa6-c536-4358-b726-952f97372d34 (b2owner@bench.test) → 200
+  DELETE video c0384471-1aab-4865-8088-10710db43f76 (b2owner@bench.test) → 200
+  DELETE video f7b12675-25ac-4cd5-ae0f-7dca38462024 (b2owner@bench.test) → 200
+  DELETE video 3c1d07d2-4d45-493c-aed7-5ae2bb374fc0 (b2owner@bench.test) → 200
+  DELETE video fa47d8fc-2400-4b84-bcf1-615d179fd3ac (b2owner@bench.test) → 200
+  DELETE video 8de86cc5-a0d5-42f0-b03d-3e5c9e3276da (b2owner@bench.test) → 200
+  DELETE video 1e626ea5-6373-4fbc-91be-9fd193bf8ca7 (b2owner@bench.test) → 200
+  DELETE video c9f7f756-bad0-4dd4-b22d-0b12c0df0162 (b2owner@bench.test) → 200
+  DELETE video 7efd30a2-f994-4e68-9d1f-1810e080ffe3 (b2owner@bench.test) → 200
+  DELETE video 4cbb5f02-0e58-4af6-8745-8edc797a8a6d (b2owner@bench.test) → 200
+  DELETE video 47eee8f9-aff1-489b-b74d-b3da5246ea01 (b2owner@bench.test) → 200
+  DELETE video ccf1b5f9-9ae8-4aec-9993-06b97d243a89 (b2owner@bench.test) → 200
+  DELETE video ffca6d5c-256f-40a9-9906-c07bfa0f6dd3 (b2owner@bench.test) → 200
+  DELETE video 62aff2d3-a49b-42d3-9d7e-d6b41427a9d2 (b2owner@bench.test) → 200
+  DELETE video 15130028-fb19-4b5c-a374-4d0012f9909c (b2owner@bench.test) → 200
+  DELETE video 87ca1cdd-36af-4a7a-9a33-b90337af1fd0 (b2owner@bench.test) → 200
+  DELETE video 28b6f0e1-46ba-4d15-a98c-42a62d917dd2 (b2owner@bench.test) → 200
+  DELETE video 8cd2e6b8-a42b-4719-9dbc-9bf3dd34d2f3 (b2owner@bench.test) → 200
+  DELETE video c0f28db3-7211-470f-85e3-0af755e12be3 (b2owner@bench.test) → 200
+  DELETE video 01f4b252-4e92-455a-bfb9-5aca0793b0d5 (b2owner@bench.test) → 200
+  DELETE video 340128c6-3b40-4285-9cb4-5ed04bf9c4d9 (b2owner@bench.test) → 200
+  DELETE video 2d871273-fafe-4135-bf5a-5d2249f7b013 (b2owner@bench.test) → 200
+  DELETE video af1c1bf5-aa75-4de0-85c0-68883489e91d (b2owner@bench.test) → 200
+  DELETE video 40fc362e-44e5-4806-b954-357ec8cf468a (b2owner@bench.test) → 200
+  DELETE video 00557000-2730-4d81-90e8-d0277439c638 (b2owner@bench.test) → 200
+  DELETE video 6d4eb195-9ab1-4c87-beb5-baf8a3117477 (b2owner@bench.test) → 200
+  DELETE video 70428358-b8d3-48f0-88e7-ff8c95a67c1b (b2owner@bench.test) → 200
+  DELETE video 4b52298e-c3fe-4cf2-b555-bf36c1ab36ff (b2owner@bench.test) → 200
+  DELETE video aaec5a9d-d2f8-4b67-ae8f-c1934aeaf092 (b2owner@bench.test) → 200
+  DELETE video fd567cae-3772-4244-bc50-6ce438cc79cc (b2owner@bench.test) → 200
+  DELETE video 51d6a583-1e30-48b6-a09e-b8232126b89c (b2owner@bench.test) → 200
+  DELETE video f30c1628-9319-401d-9501-c1b8512bba7d (b2owner@bench.test) → 200
+  DELETE video e1357b5c-7a65-466d-bbf3-4cbc0180d301 (bench_1795578723801182586@bench.test) → 200
+  DELETE video 7d560d65-da68-4375-8634-0b3cc2edca08 (bench_1795578723801182586@bench.test) → 200
+  DELETE video fd1932a1-4999-41f9-86b4-488c68212c39 (bench_1795578723801182586@bench.test) → 200
+  DELETE video 5e9f2f39-c91d-4177-9b21-786307a91acc (bench_1795578723801182586@bench.test) → 200
+  DELETE video ab557ad3-9c9d-4506-8379-54cf196b238d (bench_1795578723801182586@bench.test) → 200
+  DELETE video 7be455e0-b3a8-4d62-a7d9-c1d666b94904 (bench_1795578723801182586@bench.test) → 200
+  DELETE video 423f84c3-570f-4e45-ab67-2d1b8ff94696 (bench_1795578723801182586@bench.test) → 200
+  DELETE video cec7c995-ec92-4e80-9ce1-2d7df59bd72d (bench_1795578723801182586@bench.test) → 200
+  DELETE video 4798d2be-0f7b-431b-b09b-2778e1a309f3 (bench_1795578723801182586@bench.test) → 200
+  DELETE video 07fec0cb-68f5-434f-9b64-0429dc9edb1c (bench_1795578723801182586@bench.test) → 200
+  DELETE video 66daa31f-a442-404b-b7f4-315a0ceb9d47 (bench_1795578723801182586@bench.test) → 200
+  DELETE video 1af3eec7-2c66-47d4-8860-19484c2b564c (bench_1795578723801182586@bench.test) → 200
+  DELETE video dfef0e04-72d7-49f6-bdfd-b73541566eaf (bench_1795578723801182586@bench.test) → 200
+  DELETE video 08a2d1a4-6508-47b6-bd15-2931d6f8def3 (bench_1795578723801182586@bench.test) → 200
+  DELETE video eba392b1-089d-4da7-ac07-c24c30a03fdb (bench_1795578723801182586@bench.test) → 200
+  DELETE video f60ef700-ae1a-4991-bf01-d5b346b64081 (bench_1795578723801182586@bench.test) → 200
+  DELETE video 482091a4-e543-4d6a-b81f-36994da10f28 (bench_1795578723801182586@bench.test) → 200
+  DELETE video f683bd8e-1c96-48e7-8026-41e6945724eb (bench_1795578723801182586@bench.test) → 200
+  DELETE video 62162e8d-27f8-4877-bacc-f90a413894f1 (bench_1795578723801182586@bench.test) → 200
+  DELETE video 5f6d21b9-adcc-4e4b-aa1b-15e1658c9023 (bench_1795578723801182586@bench.test) → 200
+BEGIN
+SELECT 703
+DELETE 52
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 706
+DELETE 703
+COMMIT
+after:  users=1 bench=0 videos=1 processed_webhooks=2
+[2026-11-25 11:05:13] DONE
+[2026-11-25 11:06:02] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:06:02] B2 setup: 1 transcoded video cloned to 50 rows, 700 logged-in viewers
+[2026-11-25 11:06:08]   seed video ab7444ee-f52c-4b98-909d-f2f4ac1ba224 → complete
+[2026-11-25 11:06:38]   viewers=700 videos=50
+[2026-11-25 11:06:38] bench-q removed
+[2026-11-25 11:06:40] bench-d up on :18083 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:06:40] B2 direct_db rep=3 rate=500 dup=5
+[2026-11-25 11:07:12]   B2 direct_db_r3_500_d5_rerun: sent 5000 ref=1000 recorded=1000 shown_after=1000 db=1000 lag=0s p95=19.159263650000014
+[2026-11-25 11:08:17] bench-d removed
+[2026-11-25 11:08:18] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 11:08:18] cleanup bench accounts and videos
+backup: /opt/pipevid/backup/db-before-bench-cleanup-20261125-110818.sql.gz (96K)
+before: users=702 bench=701 videos=51
+  DELETE video ab7444ee-f52c-4b98-909d-f2f4ac1ba224 (b2owner@bench.test) → 200
+  DELETE video 326aa0e7-0207-477a-aa02-8c45b617023a (b2owner@bench.test) → 200
+  DELETE video 061ecca6-2509-4f92-a91b-e9a53b7cceff (b2owner@bench.test) → 200
+  DELETE video 0cf3e03c-8ab1-4114-9fab-9cda47ba1039 (b2owner@bench.test) → 200
+  DELETE video 0d6c1efc-8c77-4a18-805a-e4f8ab6e9be4 (b2owner@bench.test) → 200
+  DELETE video 627e6d9b-ba75-4084-8a43-a377fe5d1de1 (b2owner@bench.test) → 200
+  DELETE video d1ee646a-c1c1-40eb-9ac1-76fd79e10eb1 (b2owner@bench.test) → 200
+  DELETE video 4a70d50b-9bcc-4c9b-ae2d-e64ba0f3b9be (b2owner@bench.test) → 200
+  DELETE video d8834f10-d36d-4aa3-ba40-70bd6c1111bd (b2owner@bench.test) → 200
+  DELETE video e0e79e5f-1090-43bd-874a-dcff5a2ae060 (b2owner@bench.test) → 200
+  DELETE video 2872c9c0-51b2-410a-9182-7bb8f070f6b3 (b2owner@bench.test) → 200
+  DELETE video 8212550d-9cb6-4ff4-b426-21d9ca6da8bc (b2owner@bench.test) → 200
+  DELETE video 29ba98be-02ea-4260-ac14-887d3645e9a0 (b2owner@bench.test) → 200
+  DELETE video 0afe05f3-c198-494c-a049-276e0e308259 (b2owner@bench.test) → 200
+  DELETE video 53c44d76-499c-4012-8a41-366ce530bef4 (b2owner@bench.test) → 200
+  DELETE video 0c77a3f8-075d-4c1b-a7f9-d5b7f0bb4a24 (b2owner@bench.test) → 200
+  DELETE video fdc003a7-e2b5-405a-a958-ab39f3f7b6a3 (b2owner@bench.test) → 200
+  DELETE video 2b2bbc93-8d93-4d3a-889c-612ede151513 (b2owner@bench.test) → 200
+  DELETE video db53d3f3-a542-49f9-96c9-113da5178d26 (b2owner@bench.test) → 200
+  DELETE video e7f55c97-0b1e-4095-bc98-42c68d8ee7e2 (b2owner@bench.test) → 200
+  DELETE video 33ed1bac-246e-4b10-ba84-bc236090b16b (b2owner@bench.test) → 200
+  DELETE video 96512f2a-af78-4a5c-8bb4-9c08ce4fe7bc (b2owner@bench.test) → 200
+  DELETE video 9f0bb776-1247-4dde-aa1b-4181f4f82fda (b2owner@bench.test) → 200
+  DELETE video d4371982-672a-4ece-90f7-ad6a0d857fe5 (b2owner@bench.test) → 200
+  DELETE video abb363a9-ef00-459c-906e-4efa16a9e12c (b2owner@bench.test) → 200
+  DELETE video 066aaea1-6071-4360-91a3-58bccbb0f07d (b2owner@bench.test) → 200
+  DELETE video 46f47432-fe7e-462c-b13e-b0659716c15b (b2owner@bench.test) → 200
+  DELETE video 9d3114a6-2506-4a95-9eb3-014d4f9be1fc (b2owner@bench.test) → 200
+  DELETE video 44b6aec3-b8e3-4d88-9cf7-c166782ab72d (b2owner@bench.test) → 200
+  DELETE video eac8ed38-74aa-4478-a917-0f4a612235cf (b2owner@bench.test) → 200
+  DELETE video 5f2cfd35-32c9-44bd-9e0c-6219317bf5fe (b2owner@bench.test) → 200
+  DELETE video 07528cd0-c87d-4b95-ad7a-1cb480146f4d (b2owner@bench.test) → 200
+  DELETE video c75b704a-4549-408b-9816-5d473ed9d075 (b2owner@bench.test) → 200
+  DELETE video d9fbd662-36d2-4520-8003-a62ef1125872 (b2owner@bench.test) → 200
+  DELETE video 3f71430a-5b18-402d-9f74-25b89d6f2c03 (b2owner@bench.test) → 200
+  DELETE video 0570326d-8064-432a-a58f-6f1ab4344f96 (b2owner@bench.test) → 200
+  DELETE video e9418bf9-4ea7-4ff3-ab1d-6918b9b26dd9 (b2owner@bench.test) → 200
+  DELETE video 92b41257-623e-44d2-a6be-a5ac8808923e (b2owner@bench.test) → 200
+  DELETE video f6ffa215-6de0-48c1-92a1-3a0b7cc3701e (b2owner@bench.test) → 200
+  DELETE video d51a2c6f-a2a4-4799-97d0-7fca6c0acf70 (b2owner@bench.test) → 200
+  DELETE video bc01cf84-55e5-4cba-baed-881d7e766dae (b2owner@bench.test) → 200
+  DELETE video 4d7c06f8-15c4-47d8-93f3-c0a5c719419b (b2owner@bench.test) → 200
+  DELETE video 5ae02107-7242-4351-a44e-42a121bc2b06 (b2owner@bench.test) → 200
+  DELETE video 6714e43b-1052-432c-895c-a38105fb53f2 (b2owner@bench.test) → 200
+  DELETE video 150d75ab-bc18-4c6d-8854-98cfee7d756e (b2owner@bench.test) → 200
+  DELETE video f3736020-3137-4b48-9cfb-a5c647d706c1 (b2owner@bench.test) → 200
+  DELETE video f01282a4-7111-46d8-b8e8-d727b039009a (b2owner@bench.test) → 200
+  DELETE video b985510f-5063-4ed7-a8b7-45b0b19357c7 (b2owner@bench.test) → 200
+  DELETE video bfba6306-bbe0-4db9-a5a6-0d1e63fc0528 (b2owner@bench.test) → 200
+  DELETE video 9a584bed-4e30-4904-b4dd-a6f9e1e61a27 (b2owner@bench.test) → 200
+BEGIN
+SELECT 701
+DELETE 2
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 0
+DELETE 702
+DELETE 701
+COMMIT
+after:  users=1 bench=0 videos=1 processed_webhooks=2
+[2026-11-25 11:08:27] DONE

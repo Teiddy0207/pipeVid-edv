@@ -1,0 +1,14 @@
+▶ publishing rtmp://127.0.0.1:1935/live/<key> (ffmpeg testsrc) …
+  session 7e0bb4c5-6509-4875-8168-7ad594dfe132 live; baseline hearts=0 chats=0
+  sent in 13.6 s: chats 1000 ok / 0 rejected, hearts 10000 ok / 0 rejected
+
+  metric                     expected   stored   error
+  hearts                        10000    10000       0
+  chat_messages                  1000     1000       0
+  chat rows (history API)        1000     1000       0
+  unique_chatters ≥                10       10       0
+
+  converge after last request: 8 ms
+  POST chat  p50 60.1 ms  p95 102.4 ms
+  POST heart p50 21.8 ms  p95 65.2 ms
+{"chats":1000,"hearts":10000,"users":10,"concurrency":20,"accepted":{"chats":1000,"hearts":10000},"stored":{"id":"7e0bb4c5-6509-4875-8168-7ad594dfe132","livestream_id":"2a4eedc0-bade-4b13-9ee9-4b37ee99d83d","title":"My Livestream","thumbnail_url":"","category":"General","started_at":"2026-11-25T09:25:04.500661Z","hearts":10000,"chat_messages":1000,"unique_chatters":10},"stored_chat_rows":1000,"converge_ms":8,"chat_p50":60.1,"chat_p95":102.4,"heart_p50":21.8,"heart_p95":65.2}

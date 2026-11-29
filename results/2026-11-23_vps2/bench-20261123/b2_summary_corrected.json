@@ -1,0 +1,962 @@
+[
+ {
+  "tag": "redis_r1_100_d1",
+  "mode": "redis",
+  "dup": "d1",
+  "rate": 100,
+  "rep": 1,
+  "sent": 3001,
+  "rps": 100,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.19,
+  "p95": 5.37,
+  "p99": 7.33,
+  "k6_recorded": 3001,
+  "ref": 3001,
+  "client_rec": 3001,
+  "db": 3001,
+  "shown": 3001,
+  "lag": 3,
+  "ref_log": 3001,
+  "cpu": {
+   "bench-q": [
+    16,
+    19
+   ],
+   "db": [
+    11,
+    17
+   ],
+   "redis": [
+    5,
+    6
+   ],
+   "view-sync": [
+    0,
+    2
+   ]
+  },
+  "max_vus": 50
+ },
+ {
+  "tag": "redis_r2_100_d1",
+  "mode": "redis",
+  "dup": "d1",
+  "rate": 100,
+  "rep": 2,
+  "sent": 3001,
+  "rps": 100,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.27,
+  "p95": 5.95,
+  "p99": 7.92,
+  "k6_recorded": 3001,
+  "ref": 3001,
+  "client_rec": 3001,
+  "db": 3001,
+  "shown": 3001,
+  "lag": 71,
+  "ref_log": 3001,
+  "cpu": {
+   "bench-q": [
+    18,
+    22
+   ],
+   "db": [
+    12,
+    19
+   ],
+   "redis": [
+    7,
+    15
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 50
+ },
+ {
+  "tag": "redis_r3_100_d1",
+  "mode": "redis",
+  "dup": "d1",
+  "rate": 100,
+  "rep": 3,
+  "sent": 3001,
+  "rps": 100,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.14,
+  "p95": 5.59,
+  "p99": 7.62,
+  "k6_recorded": 3001,
+  "ref": 3001,
+  "client_rec": 3001,
+  "db": 3001,
+  "shown": 3001,
+  "lag": 72,
+  "ref_log": 3001,
+  "cpu": {
+   "bench-q": [
+    17,
+    20
+   ],
+   "db": [
+    11,
+    18
+   ],
+   "redis": [
+    6,
+    13
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 50
+ },
+ {
+  "tag": "redis_r1_500_d1",
+  "mode": "redis",
+  "dup": "d1",
+  "rate": 500,
+  "rep": 1,
+  "sent": 15001,
+  "rps": 500,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.66,
+  "p95": 14.61,
+  "p99": 28.02,
+  "k6_recorded": 15001,
+  "ref": 15001,
+  "client_rec": 15001,
+  "db": 15001,
+  "shown": 15001,
+  "lag": 64,
+  "ref_log": 15001,
+  "cpu": {
+   "bench-q": [
+    55,
+    61
+   ],
+   "db": [
+    39,
+    51
+   ],
+   "redis": [
+    20,
+    22
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 125
+ },
+ {
+  "tag": "redis_r2_500_d1",
+  "mode": "redis",
+  "dup": "d1",
+  "rate": 500,
+  "rep": 2,
+  "sent": 15001,
+  "rps": 500,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.73,
+  "p95": 14.22,
+  "p99": 23.4,
+  "k6_recorded": 15001,
+  "ref": 15001,
+  "client_rec": 15001,
+  "db": 15001,
+  "shown": 15001,
+  "lag": 63,
+  "ref_log": 15001,
+  "cpu": {
+   "bench-q": [
+    54,
+    62
+   ],
+   "db": [
+    38,
+    44
+   ],
+   "redis": [
+    21,
+    32
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 125
+ },
+ {
+  "tag": "redis_r3_500_d1",
+  "mode": "redis",
+  "dup": "d1",
+  "rate": 500,
+  "rep": 3,
+  "sent": 15000,
+  "rps": 499.9,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.65,
+  "p95": 14.18,
+  "p99": 23.33,
+  "k6_recorded": 15000,
+  "ref": 15000,
+  "client_rec": 15000,
+  "db": 15000,
+  "shown": 15000,
+  "lag": 61,
+  "ref_log": 15000,
+  "cpu": {
+   "bench-q": [
+    54,
+    64
+   ],
+   "db": [
+    38,
+    48
+   ],
+   "redis": [
+    20,
+    22
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 125
+ },
+ {
+  "tag": "redis_r1_1000_d1",
+  "mode": "redis",
+  "dup": "d1",
+  "rate": 1000,
+  "rep": 1,
+  "sent": 24961,
+  "rps": 808.6,
+  "dropped": 5040,
+  "non200": 0,
+  "p50": 1589.49,
+  "p95": 2890.91,
+  "p99": 3012.97,
+  "k6_recorded": 24961,
+  "ref": 24961,
+  "client_rec": 24961,
+  "db": 24961,
+  "shown": 24961,
+  "lag": 50,
+  "ref_log": 24961,
+  "cpu": {
+   "bench-q": [
+    66,
+    81
+   ],
+   "db": [
+    65,
+    79
+   ],
+   "redis": [
+    20,
+    25
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 2100
+ },
+ {
+  "tag": "redis_r2_1000_d1",
+  "mode": "redis",
+  "dup": "d1",
+  "rate": 1000,
+  "rep": 2,
+  "sent": 26258,
+  "rps": 850.4,
+  "dropped": 3743,
+  "non200": 0,
+  "p50": 1115.47,
+  "p95": 2483.71,
+  "p99": 2701.75,
+  "k6_recorded": 26258,
+  "ref": 26258,
+  "client_rec": 26258,
+  "db": 26258,
+  "shown": 26258,
+  "lag": 51,
+  "ref_log": 26258,
+  "cpu": {
+   "bench-q": [
+    67,
+    89
+   ],
+   "db": [
+    65,
+    80
+   ],
+   "redis": [
+    22,
+    32
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 1952
+ },
+ {
+  "tag": "redis_r3_1000_d1",
+  "mode": "redis",
+  "dup": "d1",
+  "rate": 1000,
+  "rep": 3,
+  "sent": 26448,
+  "rps": 855.1,
+  "dropped": 3553,
+  "non200": 0,
+  "p50": 1301.29,
+  "p95": 2166.64,
+  "p99": 2265.92,
+  "k6_recorded": 26448,
+  "ref": 26448,
+  "client_rec": 26448,
+  "db": 26448,
+  "shown": 26448,
+  "lag": 52,
+  "ref_log": 26448,
+  "cpu": {
+   "bench-q": [
+    67,
+    82
+   ],
+   "db": [
+    63,
+    77
+   ],
+   "redis": [
+    23,
+    42
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 1855
+ },
+ {
+  "tag": "redis_r1_500_d5",
+  "mode": "redis",
+  "dup": "d5",
+  "rate": 500,
+  "rep": 1,
+  "sent": 5000,
+  "rps": 499.8,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 2.54,
+  "p95": 7.95,
+  "p99": 15.69,
+  "k6_recorded": 1000,
+  "ref": 1000,
+  "client_rec": 1000,
+  "db": 1000,
+  "shown": 1000,
+  "lag": -1,
+  "ref_log": 2000,
+  "cpu": {
+   "bench-q": [
+    40,
+    51
+   ],
+   "db": [
+    31,
+    41
+   ],
+   "redis": [
+    18,
+    35
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 125
+ },
+ {
+  "tag": "redis_r2_500_d5",
+  "mode": "redis",
+  "dup": "d5",
+  "rate": 500,
+  "rep": 2,
+  "sent": 5000,
+  "rps": 499.9,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 2.72,
+  "p95": 8.52,
+  "p99": 13.53,
+  "k6_recorded": 1000,
+  "ref": 1000,
+  "client_rec": 1000,
+  "db": 1000,
+  "shown": 1000,
+  "lag": 85,
+  "ref_log": 1000,
+  "cpu": {
+   "bench-q": [
+    40,
+    53
+   ],
+   "db": [
+    35,
+    47
+   ],
+   "redis": [
+    17,
+    18
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 125
+ },
+ {
+  "tag": "redis_r3_500_d5",
+  "mode": "redis",
+  "dup": "d5",
+  "rate": 500,
+  "rep": 3,
+  "sent": 5000,
+  "rps": 499.8,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 2.9,
+  "p95": 9.71,
+  "p99": 16.77,
+  "k6_recorded": 1000,
+  "ref": 1000,
+  "client_rec": 1000,
+  "db": 1000,
+  "shown": 1000,
+  "lag": 91,
+  "ref_log": 1000,
+  "cpu": {
+   "bench-q": [
+    42,
+    56
+   ],
+   "db": [
+    34,
+    40
+   ],
+   "redis": [
+    17,
+    18
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 125
+ },
+ {
+  "tag": "direct_db_r1_100_d1",
+  "mode": "direct_db",
+  "dup": "d1",
+  "rate": 100,
+  "rep": 1,
+  "sent": 3001,
+  "rps": 100,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.87,
+  "p95": 6.69,
+  "p99": 8.83,
+  "k6_recorded": 3001,
+  "ref": 3001,
+  "client_rec": 3001,
+  "db": 3001,
+  "shown": 3001,
+  "lag": -1,
+  "ref_log": 6002,
+  "cpu": {
+   "bench-d": [
+    17,
+    21
+   ],
+   "db": [
+    15,
+    22
+   ],
+   "redis": [
+    6,
+    25
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 50
+ },
+ {
+  "tag": "direct_db_r2_100_d1",
+  "mode": "direct_db",
+  "dup": "d1",
+  "rate": 100,
+  "rep": 2,
+  "sent": 3001,
+  "rps": 100,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.83,
+  "p95": 6.44,
+  "p99": 8.61,
+  "k6_recorded": 3001,
+  "ref": 3001,
+  "client_rec": 3001,
+  "db": 3001,
+  "shown": 3001,
+  "lag": 1,
+  "ref_log": 3001,
+  "cpu": {
+   "bench-d": [
+    17,
+    21
+   ],
+   "db": [
+    16,
+    29
+   ],
+   "redis": [
+    7,
+    21
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 50
+ },
+ {
+  "tag": "direct_db_r3_100_d1",
+  "mode": "direct_db",
+  "dup": "d1",
+  "rate": 100,
+  "rep": 3,
+  "sent": 3001,
+  "rps": 100,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.82,
+  "p95": 6.41,
+  "p99": 8.26,
+  "k6_recorded": 3001,
+  "ref": 3001,
+  "client_rec": 3001,
+  "db": 3001,
+  "shown": 3001,
+  "lag": 0,
+  "ref_log": 3001,
+  "cpu": {
+   "bench-d": [
+    17,
+    21
+   ],
+   "db": [
+    16,
+    27
+   ],
+   "redis": [
+    7,
+    24
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 50
+ },
+ {
+  "tag": "direct_db_r1_500_d1",
+  "mode": "direct_db",
+  "dup": "d1",
+  "rate": 500,
+  "rep": 1,
+  "sent": 14987,
+  "rps": 499.5,
+  "dropped": 14,
+  "non200": 0,
+  "p50": 5.22,
+  "p95": 212.38,
+  "p99": 268.26,
+  "k6_recorded": 14987,
+  "ref": 14987,
+  "client_rec": 14987,
+  "db": 14987,
+  "shown": 14987,
+  "lag": 1,
+  "ref_log": 14987,
+  "cpu": {
+   "bench-d": [
+    55,
+    64
+   ],
+   "db": [
+    58,
+    78
+   ],
+   "redis": [
+    16,
+    17
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 137
+ },
+ {
+  "tag": "direct_db_r2_500_d1",
+  "mode": "direct_db",
+  "dup": "d1",
+  "rate": 500,
+  "rep": 2,
+  "sent": 14985,
+  "rps": 499.4,
+  "dropped": 16,
+  "non200": 0,
+  "p50": 6.19,
+  "p95": 168.31,
+  "p99": 266.56,
+  "k6_recorded": 14985,
+  "ref": 14985,
+  "client_rec": 14985,
+  "db": 14985,
+  "shown": 14985,
+  "lag": 1,
+  "ref_log": 14985,
+  "cpu": {
+   "bench-d": [
+    56,
+    63
+   ],
+   "db": [
+    58,
+    74
+   ],
+   "redis": [
+    18,
+    48
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 136
+ },
+ {
+  "tag": "direct_db_r3_500_d1",
+  "mode": "direct_db",
+  "dup": "d1",
+  "rate": 500,
+  "rep": 3,
+  "sent": 14970,
+  "rps": 498.9,
+  "dropped": 31,
+  "non200": 0,
+  "p50": 5.29,
+  "p95": 113.89,
+  "p99": 308.12,
+  "k6_recorded": 14970,
+  "ref": 14970,
+  "client_rec": 14970,
+  "db": 14970,
+  "shown": 14970,
+  "lag": 1,
+  "ref_log": 14970,
+  "cpu": {
+   "bench-d": [
+    54,
+    60
+   ],
+   "db": [
+    56,
+    67
+   ],
+   "redis": [
+    15,
+    17
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 149
+ },
+ {
+  "tag": "direct_db_r1_1000_d1",
+  "mode": "direct_db",
+  "dup": "d1",
+  "rate": 1000,
+  "rep": 1,
+  "sent": 18794,
+  "rps": 575.5,
+  "dropped": 11207,
+  "non200": 0,
+  "p50": 3266.42,
+  "p95": 3799.53,
+  "p99": 3905.63,
+  "k6_recorded": 18794,
+  "ref": 18794,
+  "client_rec": 18794,
+  "db": 18794,
+  "shown": 18794,
+  "lag": 1,
+  "ref_log": 18794,
+  "cpu": {
+   "bench-d": [
+    60,
+    73
+   ],
+   "db": [
+    81,
+    100
+   ],
+   "redis": [
+    15,
+    19
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 2100
+ },
+ {
+  "tag": "direct_db_r2_1000_d1",
+  "mode": "direct_db",
+  "dup": "d1",
+  "rate": 1000,
+  "rep": 2,
+  "sent": 18817,
+  "rps": 581.8,
+  "dropped": 11183,
+  "non200": 0,
+  "p50": 3277.59,
+  "p95": 3850.76,
+  "p99": 3898.23,
+  "k6_recorded": 18817,
+  "ref": 18817,
+  "client_rec": 18817,
+  "db": 18817,
+  "shown": 18817,
+  "lag": 1,
+  "ref_log": 18817,
+  "cpu": {
+   "bench-d": [
+    59,
+    72
+   ],
+   "db": [
+    80,
+    105
+   ],
+   "redis": [
+    15,
+    21
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 2100
+ },
+ {
+  "tag": "direct_db_r3_1000_d1",
+  "mode": "direct_db",
+  "dup": "d1",
+  "rate": 1000,
+  "rep": 3,
+  "sent": 19179,
+  "rps": 590.9,
+  "dropped": 10822,
+  "non200": 0,
+  "p50": 3278.46,
+  "p95": 3641.83,
+  "p99": 3838.1,
+  "k6_recorded": 19179,
+  "ref": 19179,
+  "client_rec": 19179,
+  "db": 19179,
+  "shown": 19179,
+  "lag": 1,
+  "ref_log": 19179,
+  "cpu": {
+   "bench-d": [
+    59,
+    74
+   ],
+   "db": [
+    78,
+    101
+   ],
+   "redis": [
+    16,
+    21
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 2100
+ },
+ {
+  "tag": "direct_db_r1_500_d5",
+  "mode": "direct_db",
+  "dup": "d5",
+  "rate": 500,
+  "rep": 1,
+  "sent": 5000,
+  "rps": 499.6,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.55,
+  "p95": 10.97,
+  "p99": 18.2,
+  "k6_recorded": 1000,
+  "ref": 1000,
+  "client_rec": 1000,
+  "db": 1000,
+  "shown": 1000,
+  "lag": -1,
+  "ref_log": 2000,
+  "cpu": {
+   "bench-d": [
+    41,
+    53
+   ],
+   "db": [
+    36,
+    47
+   ],
+   "redis": [
+    23,
+    59
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 125
+ },
+ {
+  "tag": "direct_db_r2_500_d5",
+  "mode": "direct_db",
+  "dup": "d5",
+  "rate": 500,
+  "rep": 2,
+  "sent": 5000,
+  "rps": 499.9,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 3.4,
+  "p95": 11.71,
+  "p99": 20.71,
+  "k6_recorded": 1000,
+  "ref": 1000,
+  "client_rec": 1000,
+  "db": 1000,
+  "shown": 1000,
+  "lag": 1,
+  "ref_log": 1000,
+  "cpu": {
+   "bench-d": [
+    42,
+    54
+   ],
+   "db": [
+    39,
+    42
+   ],
+   "redis": [
+    24,
+    57
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 125
+ },
+ {
+  "tag": "direct_db_r3_500_d5",
+  "mode": "direct_db",
+  "dup": "d5",
+  "rate": 500,
+  "rep": 3,
+  "sent": 5000,
+  "rps": 499.6,
+  "dropped": 0,
+  "non200": 0,
+  "p50": 2.21,
+  "p95": 7.58,
+  "p99": 13.17,
+  "k6_recorded": 2,
+  "ref": 1000,
+  "client_rec": 2,
+  "db": 2,
+  "shown": 2,
+  "lag": -1,
+  "ref_log": 1000,
+  "cpu": {
+   "bench-d": [
+    38,
+    46
+   ],
+   "db": [
+    32,
+    42
+   ],
+   "redis": [
+    11,
+    13
+   ],
+   "view-sync": [
+    0,
+    0
+   ]
+  },
+  "max_vus": 125
+ }
+]

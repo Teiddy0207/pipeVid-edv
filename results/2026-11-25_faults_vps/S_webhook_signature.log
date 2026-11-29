@@ -1,0 +1,8 @@
+== Webhook signature on the deployed backend image (ghcr.io/teiddy0207/pipevid-backend:0.0.16) — 2026-11-25T16:41:32+07:00 ==
+valid signature (control; body points to no video, so anything but 401 means the signature passed): 404
+wrong secret: 401
+tampered body (signed PROCESSING, sent COMPLETED): 401
+missing signature headers: 401
+timestamp 10 min old (replay): 401
+timestamp 10 min ahead: 401
+garbage timestamp: 401

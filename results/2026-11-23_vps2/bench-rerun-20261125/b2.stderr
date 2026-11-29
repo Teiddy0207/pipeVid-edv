@@ -1,0 +1,2 @@
+error: 5000 of 5000 tickets could not be issued
+wrote 5000 entries (1000 pairs × 5) to /tmp/pipevid-bench/b2_entries.json

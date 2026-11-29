@@ -1,0 +1,10 @@
+db
+minio
+nats
+redis
+app
+frontend
+transcode-worker
+view-sync
+live-agg
+srs

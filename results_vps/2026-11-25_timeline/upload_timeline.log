@@ -1,0 +1,37 @@
+== Upload timeline, clip test_1080p_120s.mp4, 3 run(s), account timeline_17955962788185@bench.test — 2026-11-25T15:44:38+07:00 ==
+
+-- run 1: video c027b957-0344-4a0c-8206-e0d48bfc90f3, job ded3a754-2eff-4f8a-bd32-3c7bfb088783, confirm HTTP 200, final status complete
+   1. client gửi confirm-upload               08:44:39.402  (+     0 ms)
+   2. API trả lời confirm-upload            08:44:39.432  (+    30 ms)
+   3. job publish lên NATS (job_published_at)  08:44:39.425  (+    23 ms)
+   4. worker nhận job (log)                   08:44:39.425  (+    23 ms)
+   5. FFmpeg bắt đầu (log)                 08:44:39.621  (+   219 ms)
+   6. FFmpeg xong, gửi COMPLETED (log)        08:46:27.454  (+108052 ms)
+   7. backend áp dụng webhook (completed_at) 08:46:27.449  (+108047 ms)
+   8. client thấy status=complete (poll 1 s)  08:46:27.730  (+108328 ms)
+
+-- run 2: video 3ad96647-f6a9-4710-9796-5c0fc274014a, job 0f46231a-065e-4d03-b7ac-2ef3f47267ea, confirm HTTP 200, final status complete
+   1. client gửi confirm-upload               08:46:28.991  (+     0 ms)
+   2. API trả lời confirm-upload            08:46:29.010  (+    19 ms)
+   3. job publish lên NATS (job_published_at)  08:46:29.005  (+    14 ms)
+   4. worker nhận job (log)                   08:46:29.005  (+    14 ms)
+   5. FFmpeg bắt đầu (log)                 08:46:29.201  (+   210 ms)
+   6. FFmpeg xong, gửi COMPLETED (log)        08:48:17.197  (+108206 ms)
+   7. backend áp dụng webhook (completed_at) 08:48:17.193  (+108202 ms)
+   8. client thấy status=complete (poll 1 s)  08:48:17.315  (+108324 ms)
+
+-- run 3: video cd0943d7-59f2-4d40-8742-7b701cb2d325, job 7d4251f1-5f13-4bde-afb5-33b641c4f35b, confirm HTTP 200, final status complete
+   1. client gửi confirm-upload               08:48:18.478  (+     0 ms)
+   2. API trả lời confirm-upload            08:48:18.500  (+    22 ms)
+   3. job publish lên NATS (job_published_at)  08:48:18.495  (+    17 ms)
+   4. worker nhận job (log)                   08:48:18.495  (+    17 ms)
+   5. FFmpeg bắt đầu (log)                 08:48:18.702  (+   224 ms)
+   6. FFmpeg xong, gửi COMPLETED (log)        08:50:06.582  (+108104 ms)
+   7. backend áp dụng webhook (completed_at) 08:50:06.579  (+108101 ms)
+   8. client thấy status=complete (poll 1 s)  08:50:06.808  (+108330 ms)
+
+(đồng hồ: mọi mốc lấy trên cùng một máy — client curl, PostgreSQL và log worker đều chạy trên VPS)
+run,video_id,job_id,confirm_ms,publish_ms,queue_wait_ms,ffmpeg_ms,webhook_ms,total_ms
+1,c027b957-0344-4a0c-8206-e0d48bfc90f3,ded3a754-2eff-4f8a-bd32-3c7bfb088783,30,23,196,107833,-5,108047
+2,3ad96647-f6a9-4710-9796-5c0fc274014a,0f46231a-065e-4d03-b7ac-2ef3f47267ea,19,14,196,107996,-4,108202
+3,cd0943d7-59f2-4d40-8742-7b701cb2d325,7d4251f1-5f13-4bde-afb5-33b641c4f35b,22,17,207,107880,-3,108101

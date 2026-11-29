@@ -1,0 +1,35 @@
+[2026-11-25 16:42:21] bench-q up (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 16:42:21] prod worker stopped
+[2026-11-25 16:42:29] B4 rep=1 workers=1 n=1
+[2026-11-25 16:43:24] B4 rep=1 workers=1 n=5
+[2026-11-25 16:46:11] B4 rep=1 workers=1 n=20
+[2026-11-25 16:56:12] B4 rep=1 workers=2 n=1
+[2026-11-25 16:57:06] B4 rep=1 workers=2 n=5
+[2026-11-25 16:59:21] B4 rep=1 workers=2 n=20
+[2026-11-25 17:06:59] B4 rep=1 workers=3 n=1
+[2026-11-25 17:07:53] B4 rep=1 workers=3 n=5
+[2026-11-25 17:10:04] B4 rep=1 workers=3 n=20
+[2026-11-25 17:10:10]   run failed
+[2026-11-25 17:10:39] B4 rep=2 workers=1 n=1
+[2026-11-25 17:11:34] B4 rep=2 workers=1 n=5
+[2026-11-25 17:14:20] B4 rep=2 workers=1 n=20
+[2026-11-25 17:24:25] B4 rep=2 workers=2 n=1
+[2026-11-25 17:25:18] B4 rep=2 workers=2 n=5
+[2026-11-25 17:27:35] B4 rep=2 workers=2 n=20
+[2026-11-25 17:35:15] B4 rep=2 workers=3 n=1
+[2026-11-25 17:36:08] B4 rep=2 workers=3 n=5
+[2026-11-25 17:38:18] B4 rep=2 workers=3 n=20
+[2026-11-25 17:45:55] B4 rep=3 workers=1 n=1
+[2026-11-25 17:46:48] B4 rep=3 workers=1 n=5
+[2026-11-25 17:46:54]   run failed
+[2026-11-25 17:47:14] B4 rep=3 workers=1 n=20
+[2026-11-25 17:47:21]   run failed
+[2026-11-25 17:47:50] B4 rep=3 workers=2 n=1
+[2026-11-25 17:48:44] B4 rep=3 workers=2 n=5
+[2026-11-25 17:51:00] B4 rep=3 workers=2 n=20
+[2026-11-25 17:51:07]   run failed
+[2026-11-25 17:51:36] B4 rep=3 workers=3 n=1
+[2026-11-25 17:52:30] B4 rep=3 workers=3 n=5
+[2026-11-25 17:54:40] B4 rep=3 workers=3 n=20
+[2026-11-25 18:02:15] done
+[2026-11-25 18:02:16] cleanup: prod worker started again

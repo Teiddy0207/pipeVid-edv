@@ -1,0 +1,8 @@
+[2026-11-25 10:46:19] bench-q up on :18081 (ghcr.io/teiddy0207/pipevid-backend:0.0.16)
+[2026-11-25 10:46:19] B1 queue rep=1 n=5
+Unable to find image 'ghcr.io/teiddy0207/pipevid-backend-sync:0.0.16' locally
+docker: Error response from daemon: error from registry: unauthorized
+unauthorized
+
+Run 'docker run --help' for more information
+[2026-11-25 10:50:08] bench-s did not start
