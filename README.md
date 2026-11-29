@@ -35,6 +35,8 @@ Repo này chứa **dữ liệu thô, log, ảnh chụp và công cụ đo** cho 
 | 3.19 | Livestream tối thiểu (nguồn ffmpeg) | `results/2026-11-25_live_ffmpeg/` |
 | PL.2 | Truy vết FR/NFR → ca kiểm thử → bằng chứng | `results/TRUY_VET_FR_NFR_TC.md` |
 | mới 29/11 | FR-12 xem tiếp, NFR-05 API quản trị (16/16) | `results/2026-11-29_fr12_nfr05/` |
+| mới 29/11 | **B2 đo lại với bộ tạo tải trên máy riêng** (Redis 974–999 req/s ở mức 1.000/s) | `results/2026-11-29_b2_remote/` (+ `GIAI_THICH_B2_MAY_RIENG_29_11_2026.md`) |
+| mới 29/11 | FR-13 bài đăng (14/14) | `results/2026-11-29_fr13/` |
 
 Ảnh chụp log trên VPS (Termius, có giờ chạy và tên máy): `results/2026-11-29_anh_log/`.
 Log gốc trên VPS (nohup, JSONL) đúng như sinh ra: `results_vps/`. Các lần chạy hỏng được giữ lại

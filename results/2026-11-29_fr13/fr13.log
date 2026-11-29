@@ -1,0 +1,20 @@
+== FR-13 Bài đăng against https://pipevid.quanh.top — run mx19lvns — 2026-11-29T03:13:50.728Z ==
+  PASS  đăng ký A, B → 201 — mong đợi 201,201, thực tế 201,201
+-- Kiểm tra đầu vào và quyền (API)
+  PASS  P1 khách POST /posts → 401 — mong đợi 401, thực tế 401
+  PASS  P2 A đăng nội dung rỗng → 400 — mong đợi 400, thực tế 400
+  PASS  P3 A đăng 2.001 ký tự → 400 — mong đợi 400, thực tế 400
+-- A đăng bài có ảnh từ giao diện (trang kênh của mình, tab Tường)
+  PASS  U1 bài xuất hiện trên tường A (giao diện) và trong GET /channels/:id/posts — mong đợi true, thực tế true
+  PASS  U2 bài có ảnh (image_url) và ảnh tải được — mong đợi 200, thực tế 200
+  PASS  U3 khách xem được bài (GET không token) — mong đợi true, thực tế true
+-- B thích / bỏ thích bài của A (giao diện)
+  PASS  L1 sau khi B thích: like_count = 1, is_liked (với B) = true — mong đợi 1 true, thực tế 1 true
+  PASS  L2 B bỏ thích: like_count = 0 — mong đợi 0, thực tế 0
+  PASS  L3 B không thấy nút xoá trên bài của A — mong đợi 0, thực tế 0
+  PASS  D1 B xoá bài của A qua API → 403 — mong đợi 403, thực tế 403
+  PASS  D2 khách xoá → 401 — mong đợi 401, thực tế 401
+-- A xoá bài của mình (giao diện)
+  PASS  D3 sau khi A xoá: bài không còn trong danh sách — mong đợi false, thực tế false
+  PASS  D4 thích bài đã xoá → 404 — mong đợi 404, thực tế 404
+== Kết quả: 14 PASS / 0 FAIL — 2026-11-29T03:14:05.627Z ==

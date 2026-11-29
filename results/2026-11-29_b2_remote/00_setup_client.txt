@@ -1,0 +1,11 @@
+# client (load generator) — 2026-11-29T09:52:15+07:00 — public IP <IP-may-tao-tai>
+Linux anhnq-HP-EliteBook-840-G7-Notebook-PC 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+CPU(s):                                  8
+Model name:                              Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz
+CPU(s) scaling MHz:                      17%
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi        10Gi       1.5Gi       1.9Gi       5.7Gi       4.8Gi
+k6: k6 v0.56.0 (commit/50afb99947, go1.23.4, linux/amd64)
+RTT to 42.96.2.33:
+10 packets transmitted, 10 received, 0% packet loss, time 9012ms
+rtt min/avg/max/mdev = 25.811/28.110/31.273/1.727 ms

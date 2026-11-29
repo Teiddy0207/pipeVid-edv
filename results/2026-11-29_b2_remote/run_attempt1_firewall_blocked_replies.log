@@ -1,0 +1,8 @@
+[2026-11-29 09:29:52] server setup (allowed IP <IP-may-tao-tai>)
+bench-q up :18081
+seed 6044e394-478a-480e-8f59-a6b03961270e → complete
+viewers=700 videos=50
+[2026-11-29 09:30:31] viewers=700 videos=50
+[2026-11-29 09:30:32] B2 redis rep=1 rate=100
+[2026-11-29 09:32:49]   tickets failed
+[2026-11-29 09:32:49] B2 redis rep=1 rate=500

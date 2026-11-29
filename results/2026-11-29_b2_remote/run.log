@@ -1,0 +1,61 @@
+[2026-11-29 09:33:44] reuse seeded data; refresh firewall + tokens
+tokens refreshed: 700
+[2026-11-29 09:34:12] viewers=700 videos=50
+[2026-11-29 09:34:13] B2 redis rep=1 rate=100
+[2026-11-29 09:35:32]   redis_r1_100: sent 2970 achieved 98.9 ref=2970 recorded=2970 db=2970 err=0 lag=28s p95=35.963351599999974 dropped=31
+[2026-11-29 09:35:32] B2 redis rep=1 rate=500
+[2026-11-29 09:37:33]   redis_r1_500: sent 15000 achieved 499.5 ref=15000 recorded=15000 db=15000 err=0 lag=61s p95=73.96844819999995 dropped=0
+[2026-11-29 09:37:33] B2 redis rep=1 rate=1000
+[2026-11-29 09:39:34]   redis_r1_1000: sent 29262 achieved 974.4 ref=29262 recorded=29262 db=29262 err=0 lag=53s p95=300.35966084999995 dropped=739
+[2026-11-29 09:39:34] B2 redis rep=2 rate=100
+[2026-11-29 09:41:33]   redis_r2_100: sent 2971 achieved 98.9 ref=2971 recorded=2971 db=2971 err=0 lag=68s p95=76.338843 dropped=30
+[2026-11-29 09:41:33] B2 redis rep=2 rate=500
+[2026-11-29 09:43:35]   redis_r2_500: sent 15001 achieved 499.6 ref=15001 recorded=15001 db=15001 err=0 lag=65s p95=33.121242 dropped=0
+[2026-11-29 09:43:35] B2 redis rep=2 rate=1000
+[2026-11-29 09:45:33]   redis_r2_1000: sent 30001 achieved 998.9 ref=30001 recorded=30001 db=30001 err=0 lag=52s p95=94.613683 dropped=0
+[2026-11-29 09:45:33] B2 redis rep=3 rate=100
+[2026-11-29 09:47:34]   redis_r3_100: sent 3001 achieved 99.9 ref=3001 recorded=3001 db=3001 err=0 lag=70s p95=39.580495 dropped=0
+[2026-11-29 09:47:34] B2 redis rep=3 rate=500
+[2026-11-29 09:49:32]   redis_r3_500: sent 15001 achieved 499.5 ref=15001 recorded=15001 db=15001 err=0 lag=60s p95=40.390362 dropped=0
+[2026-11-29 09:49:32] B2 redis rep=3 rate=1000
+[2026-11-29 09:51:35]   redis_r3_1000: sent 29966 achieved 997.6 ref=29966 recorded=29966 db=29966 err=0 lag=56s p95=169.0132955 dropped=35
+[2026-11-29 09:51:35] switch to direct_db
+bench-d up :18083
+tokens refreshed: 0
+[2026-11-29 09:51:43] B2 direct_db rep=1 rate=100
+[2026-11-29 09:52:13] (attempt 2 stopped here: token refresh hit the stopped Redis backend → 0 tokens; restarting direct_db only)
+[2026-11-29 09:52:24] reuse seeded data; refresh firewall + tokens
+bench-d up :18083
+tokens refreshed: 700
+[2026-11-29 09:52:55] viewers=700 videos=50
+[2026-11-29 09:52:56] switch to direct_db
+bench-d up :18083
+tokens refreshed: 700
+[2026-11-29 09:53:27] B2 direct_db rep=1 rate=100
+[2026-11-29 09:54:20]   direct_db_r1_100: sent 3001 achieved 99.9 ref=3001 recorded=3001 db=3001 err=0 lag=2s p95=32.784617 dropped=0
+[2026-11-29 09:55:25] B2 direct_db rep=1 rate=500
+[2026-11-29 09:56:26]   direct_db_r1_500: sent 15001 achieved 499.5 ref=15001 recorded=15001 db=15001 err=0 lag=3s p95=36.068496 dropped=0
+[2026-11-29 09:57:31] B2 direct_db rep=1 rate=1000
+[2026-11-29 09:58:42]   direct_db_r1_1000: sent 27551 achieved 861.2 ref=27551 recorded=27551 db=27551 err=0 lag=3s p95=2312.741082 dropped=2449
+[2026-11-29 09:59:47] B2 direct_db rep=2 rate=100
+[2026-11-29 10:00:40]   direct_db_r2_100: sent 3000 achieved 99.9 ref=3000 recorded=3000 db=3000 err=0 lag=2s p95=31.81749815 dropped=0
+[2026-11-29 10:01:45] B2 direct_db rep=2 rate=500
+[2026-11-29 10:02:46]   direct_db_r2_500: sent 14965 achieved 498.4 ref=14965 recorded=14965 db=14965 err=0 lag=2s p95=40.75593199999999 dropped=36
+[2026-11-29 10:03:51] B2 direct_db rep=2 rate=1000
+[2026-11-29 10:05:01]   direct_db_r2_1000: sent 28184 achieved 898.4 ref=28184 recorded=28184 db=28184 err=0 lag=3s p95=1552.2261068 dropped=1817
+[2026-11-29 10:06:06] B2 direct_db rep=3 rate=100
+[2026-11-29 10:07:00]   direct_db_r3_100: sent 3001 achieved 99.9 ref=3001 recorded=3001 db=3001 err=0 lag=2s p95=57.976715 dropped=0
+[2026-11-29 10:08:05] B2 direct_db rep=3 rate=500
+[2026-11-29 10:09:06]   direct_db_r3_500: sent 15001 achieved 499.6 ref=15001 recorded=15001 db=15001 err=0 lag=3s p95=37.686388 dropped=0
+[2026-11-29 10:10:11] B2 direct_db rep=3 rate=1000
+[2026-11-29 10:11:21]   direct_db_r3_1000: sent 28221 achieved 899.4 ref=28221 recorded=28221 db=28221 err=0 lag=3s p95=1546.976018 dropped=1780
+[2026-11-29 10:12:27] copy server-side samples
+[2026-11-29 10:12:30] teardown (firewall rules, bench backends, bench data)
+DELETE 0
+DELETE 2916
+DELETE 748
+COMMIT
+after:  users=3 bench=0 videos=8 processed_webhooks=16
+Chain DOCKER-USER (1 references)
+target     prot opt source               destination         
+[2026-11-29 10:13:42] DONE

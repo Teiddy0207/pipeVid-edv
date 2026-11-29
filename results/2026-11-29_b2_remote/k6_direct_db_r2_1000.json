@@ -1,0 +1,21 @@
+{
+  "rate_target": 1000,
+  "duration": "30s",
+  "entries": 31550,
+  "requests": 28184,
+  "achieved_rps": 898.4,
+  "dropped_iterations": 1817,
+  "recorded": 28184,
+  "not_recorded": 0,
+  "non_200": 0,
+  "entries_exhausted": 0,
+  "latency_ms": {
+    "avg": 879.7108511694958,
+    "p50": 906.7341865000001,
+    "p90": 1494.1962563,
+    "p95": 1552.2261068,
+    "p99": 1601.6920276199999,
+    "max": 1642.193965
+  },
+  "max_vus": 1480
+}

@@ -1,0 +1,17 @@
+# B2 remote run — 2026-11-29T09:29:54+07:00 on azvps-toxmkxw28
+CPU(s):                               3
+Model name:                           Intel(R) Xeon(R) Platinum 8171M CPU @ 2.60GHz
+BIOS Model name:                      RHEL 7.6.0 PC (i440FX + PIIX, 1996)  CPU @ 2.0GHz
+               total        used        free      shared  buff/cache   available
+Mem:           5.8Gi       1.2Gi       150Mi        23Mi       4.8Gi       4.6Gi
+app image: ghcr.io/teiddy0207/pipevid-backend:0.0.16 ghcr.io/teiddy0207/pipevid-backend@sha256:a39160de95cfef068cfbbe1ed96261e6e51178dae8f033475faccb692cd784d2
+VIEW_SYNC_INTERVAL=2m
+load generator: separate machine <IP-may-tao-tai> (k6 over the Internet), backend port published, DOCKER-USER allows only <IP-may-tao-tai>
+idle vmstat:
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 0  0 304024 135176 154416 4883784   27   27    52   222 1936   11  5  1 94  0  0  0
+ 0  0 304024 134924 154416 4883808    0    0     0     0  907 1589  1  1 99  0  0  0
+ 0  0 304024 133968 154416 4883836    0    0     0   212 1888 3304  3  1 95  0  0  0
+ 0  0 304024 133968 154416 4883836    0    0     0     0 1011 1753  1  1 99  0  0  0
+ 0  0 304024 133968 154416 4883836    0    0     0    12  789 1449  0  0 100  0  0  0
