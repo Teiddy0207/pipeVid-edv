@@ -1,7 +1,7 @@
 8552328e56c2e7d33875cae0ca07bbcf9ef7a38f329913a87349f1bfb2a3c504  ./.gitignore
 57d4d2afd0797ac46766a163d539117f0ae167f5cf921a543af536a0eecf48a9  ./HUONG_DAN_DUNG.md
 a6d07983a498439c2f5a64daff9b1cef9e7e75ee0ce784368713a5ddf62c0b03  ./moi_truong/NGUON_MA.md
-933119169e5277f76a95a77a6be99abde53426012e9339a034b24c8524db6feb  ./moi_truong/VPS.txt
+f4df56f8549c88087df0cb8516be3b1ed54811990af9d4bdcb51af5683483d75  ./moi_truong/VPS.txt
 7b354e148089902fe08eb45045efc0790207454d75a2ffc7c5db4badf169e4af  ./README.md
 32e0cc67ed0547d334bd5fe37a8a9d180acee2ada2fed4a6a24fbf8f8612867d  ./REDACTIONS.txt
 384b104c81d29aaa660b5cb0fa40900e649c0f9d98b83e1185279038cb82f688  ./results/2026-11-23_vps2/00_machine.md
@@ -228,6 +228,11 @@ ae4e88bc8d4efd87d21ec1aac18185699a65ab616b6f42e7023be5087ddf5e83  ./results/2026
 46ae3be916024988418aff0445fb109e8ac738fef286dad835599f73cc24c777  ./results/2026-11-29_anh_log/04_abr_after_run2.png
 ac6c589e7bd6db9f3e6075956f25c89dfb17500a152d506bc4d73270bc71832c  ./results/2026-11-29_anh_log/04_abr_after_run3.png
 ab3ea342028cbb170ba8e3177a2755df38601c1a51392c884feae2b620d846eb  ./results/2026-11-29_anh_log/05_abr_after_fullbw.png
+a32bf5516373f1d413f0e04a228b0f43a1d3c67e15c91d812a0c40143a39c4c8  ./results/2026-11-29_anh_log/10_F1_webhook_trung.png
+73be60672b187c4101ef616fcfcf8e27234bf90646f81aa6fa090f8fcfbb0517  ./results/2026-11-29_anh_log/11_F2_worker_chet_truoc_ack.png
+566d7cdb362d5898529868743b84e96c314a6fd5496e5030282c2aaae1fd4ea6  ./results/2026-11-29_anh_log/12_F3_nats_truoc_sau.png
+b45aa76e12102253745f4cee3eed355f562b7ea824a3cef0ca97793f7f09e046  ./results/2026-11-29_anh_log/13_F6_viewsync_truoc_sau.png
+5888360570e780107d81edfe7a3a2a61a9e4a1bce0e8e12adb0fe5a6939b0a5c  ./results/2026-11-29_anh_log/14_UI_khach_truoc_sau.png
 e6dadb04da2be5e5e2c4f43855f3bcd40de3da760beaa489115365d31f36b78b  ./results/2026-11-29_fr12_nfr05/fr12_nfr05.log
 f760a416db16a05573c7846220b51cc8cfbfa84c68eb99b39e755427f762717c  ./results/2026-11-29_fr12_nfr05/fr12_resume_A.png
 6e99d007c112f7e4c267b0b98227620edb1c13e231f6ca178d3bd5cc37bf2e22  ./results/2026-11-29_fr12_nfr05/fr12_start_B.png
@@ -293,6 +298,8 @@ f17c80712bd330fcc3ea5af1cf79a602e8d53f121c4a5067e58f8b6caf84eee9  ./results_vps/
 f705db16dd8bc6fd9dc75604325e5cf31feaf7a8a9d851ba71343be239d489ae  ./results_vps/2026-11-23/F5F6_viewsync_crash_before_fix.log
 8221ac66be71558c921fb44cfb66f7997699aea754d917763882d6d9eddc836e  ./results_vps/2026-11-23/.run_after_fix.done
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./results_vps/2026-11-23/run_after_fix.nohup
+539cd710a47654f804dcc74173e4595665e3b3e5e63f3fa3eb77f140ddff6459  ./results_vps/2026-11-23/ui_after/ui_guest_check.log
+bef132e0a01938eee0ca69a20989f49d22be7292e8d0df15e461c6571c80635a  ./results_vps/2026-11-23/ui_before/ui_guest_check.log
 fec1136275f73aab928a4a84f87ae92ab45e0f7a41c6790c1ffe66ff043b85bb  ./results_vps/2026-11-25_timeline/timeline.csv
 c5404708d80fbb6d8b940b255e201b1bdaa7b78c094fe2872a9330a9d000620f  ./results_vps/2026-11-25_timeline/upload_timeline.log
 9ed20ee18f620258ea321a4b9863f7b2408879f4b67c6024cc0eb99de32ec4c0  ./results_vps/2026-11-25_timeline/video_ids.txt

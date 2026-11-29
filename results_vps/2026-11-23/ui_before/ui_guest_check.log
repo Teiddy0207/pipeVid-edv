@@ -1,0 +1,31 @@
+== UI guest check against https://pipevid.quanh.top — 2026-11-23T06:38:42.292Z ==
+-- Khách mở trang cần đăng nhập
+   /profile: ngay khi hiện: hồ sơ giả=1 ô chọn tệp=0 rtmp=0; sau 4 s ở /profile
+  FAIL  /profile → chuyển về /login (/profile)
+  FAIL  /profile không hiện hồ sơ giả "Streamer Pro"
+  PASS  /profile không hiện form tải lên / khóa phát cho khách
+   /upload: ngay khi hiện: hồ sơ giả=0 ô chọn tệp=2 rtmp=0; sau 4 s ở /upload
+  FAIL  /upload → chuyển về /login (/upload)
+  PASS  /upload không hiện hồ sơ giả "Streamer Pro"
+  FAIL  /upload không hiện form tải lên / khóa phát cho khách
+   /dashboard: ngay khi hiện: hồ sơ giả=0 ô chọn tệp=0 rtmp=0; sau 4 s ở /dashboard
+  FAIL  /dashboard → chuyển về /login (/dashboard)
+  PASS  /dashboard không hiện hồ sơ giả "Streamer Pro"
+  PASS  /dashboard không hiện form tải lên / khóa phát cho khách
+   /videos: ngay khi hiện: hồ sơ giả=0 ô chọn tệp=0 rtmp=0; sau 4 s ở /videos
+  FAIL  /videos → chuyển về /login (/videos)
+  PASS  /videos không hiện hồ sơ giả "Streamer Pro"
+  PASS  /videos không hiện form tải lên / khóa phát cho khách
+   /live: ngay khi hiện: hồ sơ giả=0 ô chọn tệp=1 rtmp=1; sau 4 s ở /live
+  FAIL  /live → chuyển về /login (/live)
+  PASS  /live không hiện hồ sơ giả "Streamer Pro"
+  FAIL  /live không hiện form tải lên / khóa phát cho khách
+-- Tràn ngang (scrollWidth so với độ rộng khung nhìn)
+  PASS  watch 390px không tràn ngang (scrollWidth=390 clientWidth=390)
+  FAIL  watch 756px không tràn ngang (scrollWidth=771 clientWidth=756)
+  PASS  watch 1365px không tràn ngang (scrollWidth=1365 clientWidth=1365)
+  PASS  home 390px không tràn ngang (scrollWidth=390 clientWidth=390)
+  PASS  home 756px không tràn ngang (scrollWidth=756 clientWidth=756)
+  PASS  home 1365px không tràn ngang (scrollWidth=1365 clientWidth=1365)
+
+== Result: 12 passed, 9 failed ==
