@@ -1,0 +1,4 @@
+2026-12-06T12:20:40+07:00
+BENCHMARK_MODE=false
+VIEW_SYNC_INTERVAL=2m
+Configured overrides above; default ViewCounter.Mode=redis

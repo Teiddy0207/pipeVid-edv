@@ -1,0 +1,7 @@
+{"at":"2026-12-06T05:10:05.068Z","event":"waiting","type":"waiting","tMs":1312.5999999977648,"wallMs":1796533800934,"currentTime":0,"readyState":0}
+{"at":"2026-12-06T05:10:05.069Z","event":"seeking","type":"seeking","tMs":5001.599999997765,"wallMs":1796533804623,"currentTime":0.1,"readyState":1}
+{"at":"2026-12-06T05:10:05.069Z","event":"seeked","type":"seeked","tMs":5012.29999999702,"wallMs":1796533804633,"currentTime":0.103829,"readyState":4}
+{"at":"2026-12-06T05:10:05.069Z","event":"loadeddata","type":"loadeddata","tMs":5012.39999999851,"wallMs":1796533804633,"currentTime":0.10396,"readyState":4}
+{"at":"2026-12-06T05:10:05.070Z","event":"playing","type":"playing","tMs":5013.599999997765,"wallMs":1796533804635,"currentTime":0.105064,"readyState":4}
+{"at":"2026-12-06T05:13:46.698Z","event":"waiting","type":"waiting","tMs":225791.79999999702,"wallMs":1796534025413,"currentTime":220.836472,"readyState":2}
+{"at":"2026-12-06T05:13:46.698Z","event":"playing","type":"playing","tMs":225879.5,"wallMs":1796534025501,"currentTime":220.884597,"readyState":4}

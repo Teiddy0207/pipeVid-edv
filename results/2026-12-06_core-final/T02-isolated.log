@@ -1,0 +1,77 @@
+2026-12-06T12:04:48+07:00
+Isolated local fixture. No connection to production services.
+Images: PostgreSQL 18.4-alpine; MinIO RELEASE.2025-01-20T14-49-07Z.
+CREATE TABLE
+INSERT 0 5
+BEFORE
+ fixture | duration |       thumbnail_url        | row_version
+---------+----------+----------------------------+-------------
+ 1       | <NULL>   |                            | 755
+ 2       | 9:59     | <NULL>                     | 755
+ 3       | 7:31     | /images/keep-both.jpg      | 755
+ 4       |          | /images/keep-thumbnail.jpg | 755
+ 5       |          |                            | 755
+(5 rows)
+
+DRY RUN
+00000000-0000-4000-8000-000000000001 duration="0:12" thumbnail=true
+00000000-0000-4000-8000-000000000002 duration="" thumbnail=true
+00000000-0000-4000-8000-000000000004 duration="0:12" thumbnail=false
+00000000-0000-4000-8000-000000000005 duration="0:12" thumbnail=true
+apply=false videos=4 failures=0
+AFTER DRY RUN
+ fixture | duration |       thumbnail_url        | row_version
+---------+----------+----------------------------+-------------
+ 1       | <NULL>   |                            | 755
+ 2       | 9:59     | <NULL>                     | 755
+ 3       | 7:31     | /images/keep-both.jpg      | 755
+ 4       |          | /images/keep-thumbnail.jpg | 755
+ 5       |          |                            | 755
+(5 rows)
+
+APPLY in isolated environment
+00000000-0000-4000-8000-000000000001 duration="0:12" thumbnail=true
+00000000-0000-4000-8000-000000000002 duration="" thumbnail=true
+00000000-0000-4000-8000-000000000004 duration="0:12" thumbnail=false
+00000000-0000-4000-8000-000000000005 duration="0:12" thumbnail=true
+2026/12/06 12:05:01 00000000-0000-4000-8000-000000000005: The specified key does not exist.
+apply=true videos=4 failures=1
+2026/12/06 12:05:01 1 videos could not be processed
+exit=1
+AFTER APPLY
+ fixture | duration |                             thumbnail_url                              | row_version
+---------+----------+------------------------------------------------------------------------+-------------
+ 1       | 0:12     | /hls-streams/videos/00000000-0000-4000-8000-000000000001/thumbnail.jpg | 756
+ 2       | 9:59     | /hls-streams/videos/00000000-0000-4000-8000-000000000002/thumbnail.jpg | 757
+ 3       | 7:31     | /images/keep-both.jpg                                                  | 755
+ 4       | 0:12     | /images/keep-thumbnail.jpg                                             | 758
+ 5       |          |                                                                        | 755
+(5 rows)
+
+{"status":"success","size":16623,"etag":"17121c47dcd882b02a2f8b423d29fb96","lastModified":"2026-12-06T05:05:01Z","contentType":"image/jpeg"}
+stream|codec_name=mjpeg|width=640|height=360
+{"status":"success","size":16623,"etag":"17121c47dcd882b02a2f8b423d29fb96","lastModified":"2026-12-06T05:05:01Z","contentType":"image/jpeg"}
+stream|codec_name=mjpeg|width=640|height=360
+Fixture 3 and 4 retain the existing custom image paths; fixture 5 has playlists and no source segment.
+RERUN for four successful/complete fixtures
+apply=true videos=0 failures=0
+apply=true videos=0 failures=0
+apply=true videos=0 failures=0
+apply=true videos=0 failures=0
+Rows identical after rerun (including xmin).
+ fixture | duration |                             thumbnail_url                              | row_version
+---------+----------+------------------------------------------------------------------------+-------------
+ 1       | 0:12     | /hls-streams/videos/00000000-0000-4000-8000-000000000001/thumbnail.jpg | 756
+ 2       | 9:59     | /hls-streams/videos/00000000-0000-4000-8000-000000000002/thumbnail.jpg | 757
+ 3       | 7:31     | /images/keep-both.jpg                                                  | 755
+ 4       | 0:12     | /images/keep-thumbnail.jpg                                             | 758
+ 5       |          |                                                                        | 755
+(5 rows)
+
+RETRY missing-segment fixture alone
+00000000-0000-4000-8000-000000000005 duration="0:12" thumbnail=true
+2026/12/06 12:05:06 00000000-0000-4000-8000-000000000005: The specified key does not exist.
+apply=true videos=1 failures=1
+2026/12/06 12:05:06 1 videos could not be processed
+exit=1
+Missing-segment fixture continues to fail and row remains unchanged.

@@ -1,0 +1,5 @@
+{"at":"2026-12-06T05:08:54.881Z","event":"initial stream state","http":200,"live":false,"hlsPresent":false}
+{"at":"2026-12-06T05:09:58.269Z","event":"initial stream state","http":200,"live":false,"hlsPresent":false}
+{"at":"2026-12-06T05:09:58.819Z","event":"stream live","http":200,"live":true,"hlsPresent":true}
+{"at":"2026-12-06T05:20:37.505Z","event":"state after OBS stop","http":200,"live":true,"hlsPresent":true}
+{"time": "2026-12-06T12:20:56.544+07:00", "event": "offline follow-up after normal OBS stop", "http": 200, "live": false, "hlsPresent": true, "endedAt": "2026-12-06T05:20:37.709794Z"}

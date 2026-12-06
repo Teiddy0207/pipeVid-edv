@@ -1,0 +1,11 @@
+{"time":"2026-12-06T05:22:49.130Z","event":"Chrome CDP socket opened","socket":1}
+{"time":"2026-12-06T05:22:49.205Z","event":"Chrome CDP frame","socket":1,"total":5,"serverTs":1796534569124}
+{"time":"2026-12-06T05:23:02.836Z","event":"Chrome CDP frame","socket":1,"total":6,"serverTs":1796534582610}
+{"time":"2026-12-06T05:23:03.116Z","event":"Chrome CDP socket closed","socket":1}
+{"time":"2026-12-06T05:23:09.987Z","event":"Chrome CDP socket opened","socket":2}
+{"time":"2026-12-06T05:23:10.024Z","event":"Chrome CDP frame","socket":2,"total":6,"serverTs":1796534589939}
+{"time":"2026-12-06T05:23:10.065Z","event":"Chrome CDP socket opened","socket":3}
+{"time":"2026-12-06T05:23:10.186Z","event":"Chrome CDP frame","socket":3,"total":6,"serverTs":1796534590052}
+{"time":"2026-12-06T05:23:10.287Z","event":"Chrome CDP socket closed","socket":2}
+{"time":"2026-12-06T05:23:15.789Z","event":"Chrome CDP frame","socket":3,"total":7,"serverTs":1796534595558}
+{"time":"2026-12-06T05:23:15.979Z","event":"complete browser observer trace","frames":[{"count":5,"serverTs":1796534569124,"receiptMs":1796534569181},{"count":6,"serverTs":1796534582610,"receiptMs":1796534582834},{"count":6,"serverTs":1796534589939,"receiptMs":1796534589997},{"count":6,"serverTs":1796534590052,"receiptMs":1796534590177},{"count":7,"serverTs":1796534595558,"receiptMs":1796534595787}],"changes":[{"count":0,"text":"0 lượt xem · đăng Gần đây","domMs":1796534568134,"paintOpportunityMs":1796534568655},{"count":5,"text":"5 lượt xem · đăng 20 phút trước","domMs":1796534569142,"paintOpportunityMs":1796534569296},{"count":6,"text":"6 lượt xem · đăng 21 phút trước","domMs":1796534582837,"paintOpportunityMs":1796534583034},{"count":0,"text":"0 lượt xem · đăng Gần đây","domMs":1796534583033,"paintOpportunityMs":1796534583149},{"count":6,"text":"6 lượt xem · đăng 21 phút trước","domMs":1796534590063,"paintOpportunityMs":1796534590220},{"count":7,"text":"7 lượt xem · đăng 21 phút trước","domMs":1796534595791,"paintOpportunityMs":1796534595931}],"text":"7","sockets":[{"type":"open","epochMs":1796534569162},{"type":"close","epochMs":1796534583100,"code":1005,"wasClean":true},{"type":"open","epochMs":1796534589987},{"type":"open","epochMs":1796534590146},{"type":"close","epochMs":1796534590287,"code":1005,"wasClean":true}],"visibility":[]}

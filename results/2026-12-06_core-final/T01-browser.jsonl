@@ -1,0 +1,4 @@
+{"time":"2026-12-06T05:02:34.552Z","event":"Studio thumbnail","clip":"clip-a","width":640,"height":360,"generatedThumbnail":true,"duration":"0:12","visible":true}
+{"time":"2026-12-06T05:02:38.762Z","event":"Chrome HLS playback","clip":"clip-a","seconds":2.02337,"paused":false,"ended":false,"readyState":4,"width":640,"height":360,"error":null,"media":{"master_200":1,"variant_200":1,"segment_200":3}}
+{"time":"2026-12-06T05:02:39.246Z","event":"Studio thumbnail","clip":"clip-b","width":640,"height":360,"generatedThumbnail":true,"duration":"0:12","visible":true}
+{"time":"2026-12-06T05:02:43.342Z","event":"Chrome HLS playback","clip":"clip-b","seconds":2.012955,"paused":false,"ended":false,"readyState":4,"width":854,"height":480,"error":null,"media":{"master_200":1,"variant_200":1,"segment_200":3}}

@@ -1,0 +1,35 @@
+{"time": "2026-12-06T12:05:50.993+07:00", "event": "POST /studio/upload-url", "clip": "delete-fixture", "http": 201, "duration_sent": false, "thumbnail_sent": false, "visibility": "unlisted"}
+{"time": "2026-12-06T12:05:51.554+07:00", "event": "PUT presigned URL", "clip": "delete-fixture", "http": 200, "bytes": 1983167}
+{"time": "2026-12-06T12:05:51.671+07:00", "event": "POST /studio/confirm-upload", "clip": "delete-fixture", "http": 200, "status": "processing", "duration": "", "thumbnail_present": false}
+{"time": "2026-12-06T12:05:51.779+07:00", "event": "GET /videos/:id", "clip": "delete-fixture", "http": 200, "status": "processing", "elapsed_ms": 949, "duration": "", "thumbnail_present": false, "hls_present": false}
+{"time": "2026-12-06T12:05:56.032+07:00", "event": "GET /videos/:id", "clip": "delete-fixture", "http": 200, "status": "complete", "elapsed_ms": 5202, "duration": "0:12", "thumbnail_present": true, "hls_present": true}
+{"time": "2026-12-06T12:05:56.173+07:00", "event": "signed GET", "resource": "master", "when": "before", "http": 200, "seconds_until_expiry": 24844, "bytes": 123, "age": null, "mime": "application/x-mpegurl"}
+{"time": "2026-12-06T12:05:56.284+07:00", "event": "signed GET", "resource": "variant v480p.m3u8", "when": "before", "http": 200, "seconds_until_expiry": 24844, "bytes": 246, "age": null, "mime": "application/x-mpegurl"}
+{"time": "2026-12-06T12:05:56.783+07:00", "event": "signed GET", "resource": "segment v480p_file000.ts", "when": "before", "http": 200, "seconds_until_expiry": 24844, "bytes": 582612, "age": null, "mime": "video/mp2t"}
+{"time": "2026-12-06T12:05:57.860+07:00", "event": "signed GET", "resource": "segment v480p_file001.ts", "when": "before", "http": 200, "seconds_until_expiry": 24843, "bytes": 579604, "age": null, "mime": "video/mp2t"}
+{"time": "2026-12-06T12:05:58.133+07:00", "event": "signed GET", "resource": "segment v480p_file002.ts", "when": "before", "http": 200, "seconds_until_expiry": 24842, "bytes": 540312, "age": null, "mime": "video/mp2t"}
+{"time": "2026-12-06T12:05:58.269+07:00", "event": "signed GET", "resource": "thumbnail", "when": "before", "http": 200, "seconds_until_expiry": 24842, "bytes": 16529, "age": null, "mime": "image/jpeg"}
+{"time": "2026-12-06T12:05:59.801+07:00", "event": "PostgreSQL SELECT count(*) by test video", "when": "before", "count": 1}
+{"time": "2026-12-06T12:06:00.650+07:00", "event": "MinIO signed HEAD via loopback", "resource": "raw", "when": "before", "http": 200}
+{"time": "2026-12-06T12:06:00.651+07:00", "event": "MinIO signed HEAD via loopback", "resource": "master", "when": "before", "http": 200}
+{"time": "2026-12-06T12:06:00.651+07:00", "event": "MinIO signed HEAD via loopback", "resource": "variant v480p.m3u8", "when": "before", "http": 200}
+{"time": "2026-12-06T12:06:00.652+07:00", "event": "MinIO signed HEAD via loopback", "resource": "segment v480p_file000.ts", "when": "before", "http": 200}
+{"time": "2026-12-06T12:06:00.652+07:00", "event": "MinIO signed HEAD via loopback", "resource": "segment v480p_file001.ts", "when": "before", "http": 200}
+{"time": "2026-12-06T12:06:00.652+07:00", "event": "MinIO signed HEAD via loopback", "resource": "segment v480p_file002.ts", "when": "before", "http": 200}
+{"time": "2026-12-06T12:06:00.653+07:00", "event": "MinIO signed HEAD via loopback", "resource": "thumbnail", "when": "before", "http": 200}
+{"time": "2026-12-06T12:06:04.988+07:00", "event": "owner DELETE /studio/videos/:id", "http": 200}
+{"time": "2026-12-06T12:06:05.102+07:00", "event": "GET /videos/:id as owner", "when": "after", "http": 404}
+{"time": "2026-12-06T12:06:05.221+07:00", "event": "signed GET", "resource": "master", "when": "after", "http": 404, "seconds_until_expiry": 24835, "bytes": 439, "age": null, "mime": "application/xml"}
+{"time": "2026-12-06T12:06:05.327+07:00", "event": "signed GET", "resource": "variant v480p.m3u8", "when": "after", "http": 404, "seconds_until_expiry": 24835, "bytes": 437, "age": null, "mime": "application/xml"}
+{"time": "2026-12-06T12:06:05.427+07:00", "event": "signed GET", "resource": "segment v480p_file000.ts", "when": "after", "http": 404, "seconds_until_expiry": 24835, "bytes": 449, "age": null, "mime": "application/xml"}
+{"time": "2026-12-06T12:06:05.535+07:00", "event": "signed GET", "resource": "segment v480p_file001.ts", "when": "after", "http": 404, "seconds_until_expiry": 24835, "bytes": 449, "age": null, "mime": "application/xml"}
+{"time": "2026-12-06T12:06:05.642+07:00", "event": "signed GET", "resource": "segment v480p_file002.ts", "when": "after", "http": 404, "seconds_until_expiry": 24835, "bytes": 449, "age": null, "mime": "application/xml"}
+{"time": "2026-12-06T12:06:05.758+07:00", "event": "signed GET", "resource": "thumbnail", "when": "after", "http": 404, "seconds_until_expiry": 24835, "bytes": 443, "age": null, "mime": "application/xml"}
+{"time": "2026-12-06T12:06:06.473+07:00", "event": "PostgreSQL SELECT count(*) by test video", "when": "after", "count": 0}
+{"time": "2026-12-06T12:06:07.240+07:00", "event": "MinIO signed HEAD via loopback", "resource": "raw", "when": "after", "http": 404}
+{"time": "2026-12-06T12:06:07.240+07:00", "event": "MinIO signed HEAD via loopback", "resource": "master", "when": "after", "http": 404}
+{"time": "2026-12-06T12:06:07.241+07:00", "event": "MinIO signed HEAD via loopback", "resource": "variant v480p.m3u8", "when": "after", "http": 404}
+{"time": "2026-12-06T12:06:07.241+07:00", "event": "MinIO signed HEAD via loopback", "resource": "segment v480p_file000.ts", "when": "after", "http": 404}
+{"time": "2026-12-06T12:06:07.241+07:00", "event": "MinIO signed HEAD via loopback", "resource": "segment v480p_file001.ts", "when": "after", "http": 404}
+{"time": "2026-12-06T12:06:07.242+07:00", "event": "MinIO signed HEAD via loopback", "resource": "segment v480p_file002.ts", "when": "after", "http": 404}
+{"time": "2026-12-06T12:06:07.242+07:00", "event": "MinIO signed HEAD via loopback", "resource": "thumbnail", "when": "after", "http": 404}

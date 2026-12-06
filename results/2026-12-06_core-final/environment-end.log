@@ -1,0 +1,5 @@
+2026-12-06T12:23:55+07:00
+/pipevid-app-1 ghcr.io/teiddy0207/pipevid-backend:0.0.17 sha256:b434d2161886497feb7a7cee5cc2f0194e48b5b86209f60c081086f66ab2b7d4
+/pipevid-frontend-1 ghcr.io/teiddy0207/pipevid-frontend:0.0.20 sha256:f3dc39350e8395f526609e0a583cc898b4331a948af3d3be335608d8a6a0dca7
+/pipevid-transcode-worker-1 ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.3 sha256:ab088e9e38d982454fbbc253ade1ddb7b5626d601c1342379094c8256c7cf5f2
+{"service":"pipevid-backend","version":"0.0.17","commit":"a2a21d385891","built_at":"2026-12-06T00:26:15Z"}

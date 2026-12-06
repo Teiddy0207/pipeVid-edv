@@ -1,0 +1,10 @@
+2026-12-06T12:03:28+07:00
+Scope: aggregate only. Empty and NULL are counted as missing.
+BEGIN
+SET
+ videos_total | missing_duration | missing_thumbnail | missing_either | missing_both | backfill_candidates
+--------------+------------------+-------------------+----------------+--------------+---------------------
+           24 |                4 |                20 |             20 |            4 |                  18
+(1 row)
+
+COMMIT

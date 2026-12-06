@@ -1,0 +1,20 @@
+{"time": "2026-12-06T12:01:42.189+07:00", "event": "register fixture account", "account": "owner", "http": 201}
+{"time": "2026-12-06T12:01:42.394+07:00", "event": "login fixture account", "account": "owner", "http": 200}
+{"time": "2026-12-06T12:01:44.159+07:00", "event": "ffprobe input", "clip": "clip-a", "bytes": 1114054, "programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "width": 640, "height": 360}, {"codec_name": "aac"}], "format": {"duration": "12.000000"}}
+{"time": "2026-12-06T12:01:44.272+07:00", "event": "POST /studio/upload-url", "clip": "clip-a", "http": 201, "duration_sent": false, "thumbnail_sent": false, "visibility": "unlisted"}
+{"time": "2026-12-06T12:01:47.400+07:00", "event": "PUT presigned URL", "clip": "clip-a", "http": 200, "bytes": 1114054}
+{"time": "2026-12-06T12:01:47.553+07:00", "event": "POST /studio/confirm-upload", "clip": "clip-a", "http": 200, "status": "processing", "duration": "", "thumbnail_present": false}
+{"time": "2026-12-06T12:01:47.708+07:00", "event": "GET /videos/:id", "clip": "clip-a", "http": 200, "status": "processing", "elapsed_ms": 3548, "duration": "", "thumbnail_present": false, "hls_present": false}
+{"time": "2026-12-06T12:01:50.313+07:00", "event": "GET /videos/:id", "clip": "clip-a", "http": 200, "status": "complete", "elapsed_ms": 6153, "duration": "0:12", "thumbnail_present": true, "hls_present": true}
+{"time": "2026-12-06T12:01:50.314+07:00", "event": "duration compared with ffprobe", "clip": "clip-a", "api_seconds": 12, "ffprobe_seconds": 12.0, "delta_seconds": 0.0, "ceil_matches": true}
+{"time": "2026-12-06T12:01:50.634+07:00", "event": "GET thumbnail", "clip": "clip-a", "http": 200, "media_host": "media.quanh.top", "content_type": "image/jpeg", "bytes": 16647, "programs": [], "stream_groups": [], "streams": [{"codec_name": "mjpeg", "width": 640, "height": 360}]}
+{"time": "2026-12-06T12:01:50.735+07:00", "event": "GET master", "clip": "clip-a", "http": 200, "is_m3u8": true}
+{"time": "2026-12-06T12:01:52.827+07:00", "event": "ffprobe input", "clip": "clip-b", "bytes": 1983167, "programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "width": 960, "height": 540}, {"codec_name": "aac"}], "format": {"duration": "12.000000"}}
+{"time": "2026-12-06T12:01:52.968+07:00", "event": "POST /studio/upload-url", "clip": "clip-b", "http": 201, "duration_sent": false, "thumbnail_sent": false, "visibility": "public"}
+{"time": "2026-12-06T12:01:54.067+07:00", "event": "PUT presigned URL", "clip": "clip-b", "http": 200, "bytes": 1983167}
+{"time": "2026-12-06T12:01:54.174+07:00", "event": "POST /studio/confirm-upload", "clip": "clip-b", "http": 200, "status": "processing", "duration": "", "thumbnail_present": false}
+{"time": "2026-12-06T12:01:54.291+07:00", "event": "GET /videos/:id", "clip": "clip-b", "http": 200, "status": "processing", "elapsed_ms": 1463, "duration": "", "thumbnail_present": false, "hls_present": false}
+{"time": "2026-12-06T12:01:58.517+07:00", "event": "GET /videos/:id", "clip": "clip-b", "http": 200, "status": "complete", "elapsed_ms": 5689, "duration": "0:12", "thumbnail_present": true, "hls_present": true}
+{"time": "2026-12-06T12:01:58.518+07:00", "event": "duration compared with ffprobe", "clip": "clip-b", "api_seconds": 12, "ffprobe_seconds": 12.0, "delta_seconds": 0.0, "ceil_matches": true}
+{"time": "2026-12-06T12:01:58.773+07:00", "event": "GET thumbnail", "clip": "clip-b", "http": 200, "media_host": "media.quanh.top", "content_type": "image/jpeg", "bytes": 16529, "programs": [], "stream_groups": [], "streams": [{"codec_name": "mjpeg", "width": 640, "height": 360}]}
+{"time": "2026-12-06T12:01:58.911+07:00", "event": "GET master", "clip": "clip-b", "http": 200, "is_m3u8": true}

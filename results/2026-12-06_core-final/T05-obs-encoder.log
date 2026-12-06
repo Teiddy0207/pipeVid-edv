@@ -1,0 +1,7 @@
+	bitrate:      850
+	fps_num:      30
+	fps_den:      1
+	keyint:       250
+info: [rtmp stream: 'simple_stream'] Connection to rtmp://pipevid.quanh.top:1935/live (42.96.2.33) successful
+info: [rtmp stream: 'simple_stream'] User stopped the stream
+info: Output 'simple_stream': Total frames output: 18267

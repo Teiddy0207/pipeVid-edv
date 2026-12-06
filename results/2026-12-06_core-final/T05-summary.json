@@ -1,0 +1,53 @@
+{
+  "firstPlayingFrameEpochMs": 1796533804661,
+  "elapsedSeconds": 602.0498,
+  "playingWallSeconds": 601.9620999999971,
+  "mediaAdvanceSeconds": 601.9445189999999,
+  "interruptions": [
+    {
+      "afterSeconds": 220.77059999999702,
+      "durationMs": 87.70000000298023
+    }
+  ],
+  "longestContinuousSeconds": 381.1915,
+  "stallCount": 1,
+  "stallMs": 87.70000000298023,
+  "pauseCount": 0,
+  "chromeSampleCount": 121,
+  "widestSampleGapSeconds": 5.11860000000149,
+  "sizes": [
+    [
+      640,
+      360
+    ]
+  ],
+  "sampleReadyStates": [
+    4
+  ],
+  "chromeStateAtEnd": {
+    "readyState": 4,
+    "paused": false,
+    "ended": false,
+    "videoError": null
+  },
+  "mediaHTTP": {
+    "playlist_404": 1,
+    "playlist_200": 145,
+    "segment_200": 145
+  },
+  "mediaErrorsBeforeChromeFirstFrame": 1,
+  "mediaErrorsDuringOrAfterChromePlayback": 0,
+  "seekingAfterChromeFirstFrame": 0,
+  "obsStateBeforeNormalStop": {
+    "outputDuration": 608266,
+    "outputActive": true,
+    "outputReconnecting": false,
+    "outputSkippedFrames": 0,
+    "outputTotalFrames": 18248
+  },
+  "liveStatusAfterNormalStop": false,
+  "normalStopAt": "2026-12-06T05:20:07.240Z",
+  "observationAtLeast600s": true,
+  "playbackAtLeast600s": true,
+  "continuousPlaybackAtLeast600s": false
+}

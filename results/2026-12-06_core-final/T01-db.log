@@ -1,0 +1,14 @@
+clip-a | DB job_published_at / transcode_started_at / transcode_completed_at / status
+BEGIN
+2026-12-06 05:01:47.520002+00|2026-12-06 05:01:47.522346+00|2026-12-06 05:01:49.11709+00|complete
+COMMIT
+clip-b | DB job_published_at / transcode_started_at / transcode_completed_at / status
+BEGIN
+2026-12-06 05:01:54.142268+00|2026-12-06 05:01:54.145022+00|2026-12-06 05:01:57.131085+00|complete
+COMMIT
+clip-a | webhook status / outcome / processed_at
+PROCESSING|applied|2026-12-06 05:01:47.522346+00
+COMPLETED|applied|2026-12-06 05:01:49.11709+00
+clip-b | webhook status / outcome / processed_at
+PROCESSING|applied|2026-12-06 05:01:54.145022+00
+COMPLETED|applied|2026-12-06 05:01:57.131085+00

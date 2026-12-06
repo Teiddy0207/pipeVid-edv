@@ -1,0 +1,8 @@
+{"time": "2026-12-06T12:08:50.744+07:00", "event": "set title for fixture stream", "http": 200}
+{"at":"2026-12-06T05:08:54.664Z","event":"OBS connected locally","obsVersion":"32.2.0","obsWebSocketVersion":"5.7.4"}
+{"at":"2026-12-06T05:09:58.116Z","event":"OBS connected locally","obsVersion":"32.2.0","obsWebSocketVersion":"5.7.4"}
+{"at":"2026-12-06T05:09:58.778Z","event":"OBS output active","outputDurationMs":0}
+{"at":"2026-12-06T05:10:48.021Z","event":"OBS output mid-run","outputActive":true,"outputBytes":5906702,"outputCongestion":0,"outputDuration":49233,"outputReconnecting":false,"outputSkippedFrames":0,"outputTimecode":"00:00:49.233","outputTotalFrames":1477}
+{"at":"2026-12-06T05:10:48.220Z","event":"screenshot from OBS source","name":"Synthetic Clock","width":640}
+{"at":"2026-12-06T05:20:07.057Z","event":"OBS before normal stop","outputActive":true,"outputBytes":72767257,"outputCongestion":0,"outputDuration":608266,"outputReconnecting":false,"outputSkippedFrames":0,"outputTimecode":"00:10:08.266","outputTotalFrames":18248}
+{"at":"2026-12-06T05:20:07.240Z","event":"StopStream accepted"}
