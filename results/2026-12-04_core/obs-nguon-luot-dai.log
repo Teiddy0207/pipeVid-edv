@@ -1,0 +1,16 @@
+2026-12-04T06:54:03 source=OBS 32.2.0 640x360 25fps clock=UTC epoch
+2026-12-04T06:54:05 live=true after OBS start
+2026-12-04T06:55:05 minute=1 live=True
+2026-12-04T06:56:06 minute=2 live=True
+2026-12-04T06:57:06 minute=3 live=True
+2026-12-04T06:58:06 minute=4 live=True
+2026-12-04T06:59:06 minute=5 live=True
+2026-12-04T07:00:06 minute=6 live=True
+2026-12-04T07:01:06 minute=7 live=True
+2026-12-04T07:02:06 minute=8 live=True
+2026-12-04T07:03:06 minute=9 live=True
+2026-12-04T07:04:07 minute=10 live=True
+2026-12-04T07:04:22 15s disconnect live=True
+2026-12-04T07:04:24 after restarting OBS live=True
+2026-12-04T07:04:49 end endpoint HTTP 200
+2026-12-04T07:04:52 after ending live=False

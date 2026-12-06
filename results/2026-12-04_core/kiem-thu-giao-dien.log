@@ -1,0 +1,9 @@
+Ngày 04/12/2026, Chrome trên PipeVid, frontend 0.0.19
+TC-03 PASS: Đăng xuất tại hồ sơ chuyển đến /login.
+TC-04 PASS: Đổi tên hiển thị của tài khoản fixture. Mở lại hồ sơ vẫn thấy tên mới.
+TC-05 PASS: Lưu Gaming, Music. Tải lại và mở mục Sở thích, hai lựa chọn vẫn được tô sáng.
+TC-24 PASS: Chủ fixture đổi tiêu đề trong Studio. Sau tải lại tiêu đề mới vẫn hiển thị.
+TC-25 PASS: DELETE 200 cho clip Studio [ID clip thử đã ẩn]. Bộ lọc theo đúng tiêu đề trả Không tìm thấy video nào.
+UI-01 PASS: viewport 390/756/1365; clientWidth 375/741/1350; scrollWidth 375/741/1350.
+UI-02 PASS: Tải lên và Thư viện Studio chuyển khách đến màn đăng nhập.
+VOD PASS: Clip demo công khai 4,032 giây chạy đến cuối, trình phát không báo lỗi.

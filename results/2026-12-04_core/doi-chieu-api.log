@@ -1,0 +1,4 @@
+TC-04 profile HTTP 200 fixture name persisted True
+TC-05 preferences HTTP 200 Gaming True Music True
+TC-03 logout API HTTP 204
+TC-03 refresh after logout HTTP 401

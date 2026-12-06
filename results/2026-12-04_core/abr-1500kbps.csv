@@ -1,0 +1,4 @@
+run,bwBeforeKbps,bwThrottledKbps,firstFrameMs,throttleAtMs,restoreAtMs,downRequestMs,downFinishMs,upRequestMs,throttleStallMs,totalStallMs,secondsPlayed
+1,5000,1500,4869,19028,53031,8660,11946,1774,0,2298,75.121632
+2,5000,1500,3692,13686,47686,8688,11894,1946,0,1690,70.902914
+3,5000,1500,3881,21501,55502,9573,12931,,0,1747,78.458492

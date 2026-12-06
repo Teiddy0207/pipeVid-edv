@@ -1,0 +1,14 @@
+PASS guest GET /user/profile: 401
+PASS guest GET /studio/videos: 401
+PASS guest GET /studio/live/key: 401
+PASS register fixture account: 201
+PASS fixture login: 200
+PASS clip 1 upload-url: 201
+PASS clip 1 object PUT: 200
+PASS clip 1 confirm-upload: 200
+clip 1 status=complete; first_observed_s=5.44; has_hls=True; duration_present=False; thumbnail_present=False
+PASS clip 2 upload-url: 201
+PASS clip 2 object PUT: 200
+PASS clip 2 confirm-upload: 200
+clip 2 status=complete; first_observed_s=5.79; has_hls=True; duration_present=False; thumbnail_present=False
+PASS fixture GET profile: 200

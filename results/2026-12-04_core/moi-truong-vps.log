@@ -1,0 +1,5 @@
+Ngày 04/12/2026, múi giờ +07:00. VPS có 3 vCPU, 5.925 MiB RAM.
+Linux 6.8.0-31-generic, nginx 1.24.0, Docker Engine 29.10.0, Docker Compose 5.8.0.
+pipevid-backend:0.0.16, pipevid-frontend:0.0.19, pipevid-transcode-worker:0.0.2, pipevid-view-sync:0.0.3, pipevid-live-agg:0.0.1.
+SRS 5, PostgreSQL 18.4 Alpine, Redis 7 Alpine, NATS 2.14 Alpine, MinIO RELEASE.2025-01-20T14-49-07Z.
+HTTP khách: ứng dụng chính /healthz 200, /api/health 404, /api/version 404.

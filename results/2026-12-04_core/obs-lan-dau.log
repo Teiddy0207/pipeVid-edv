@@ -1,0 +1,23 @@
+2026-12-04T06:07:15 source=OBS 32.2.0 640x360 25fps clock=UTC epoch
+2026-12-04T06:07:19 live=true after OBS start
+2026-12-04T06:08:19 minute=1 live=True
+2026-12-04T06:09:19 minute=2 live=True
+2026-12-04T06:10:19 minute=3 live=True
+2026-12-04T06:11:20 minute=4 live=True
+2026-12-04T06:12:20 minute=5 live=True
+2026-12-04T06:13:20 minute=6 live=True
+2026-12-04T06:14:20 minute=7 live=True
+2026-12-04T06:15:20 minute=8 live=True
+2026-12-04T06:16:20 minute=9 live=True
+2026-12-04T06:17:20 minute=10 live=True
+2026-12-04T06:17:35 15s disconnect live=True
+2026-12-04T06:17:38 after restarting OBS live=True
+2026-12-04T06:18:03 end endpoint HTTP 200
+2026-12-04T06:18:06 after ending live=False
+manifest True segments 3
+sample 1 rc=0 before=1796339379.235 after=1796339380.007
+sample 2 rc=0 before=1796339385.007 after=1796339385.729
+sample 3 rc=0 before=1796339390.729 after=1796339396.192
+Ba khung có đồng hồ 1796314170, 1796314178 và 1796314186. Hiệu chỉnh +25200 s theo múi giờ máy nguồn. Lấy mốc sau khi FFmpeg giải mã, độ trễ xấp xỉ 10,0 s, 7,7 s và 10,2 s.
+Biên nhận tại Chrome ở lượt quan sát: readyState=0, currentTime=0 và videoWidth=0. Chưa kết luận độ trễ trên trình duyệt.
+OBS kết nối thành công RTMP hai lần. Giá trị server_url trả từ API lúc thử đầu trỏ về tên miền khác, phải nhập địa chỉ RTMP triển khai của VPS cho lần đo này.

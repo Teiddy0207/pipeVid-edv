@@ -1,0 +1,34 @@
+[
+  {
+    "beforeMs": 1796342088333,
+    "afterMs": 1796342089266,
+    "raw_source_seconds": 1796316873,
+    "timezone_adjustment_seconds": 25200,
+    "source_epoch_seconds": 1796342073,
+    "observed_delay_s": 16.266
+  },
+  {
+    "beforeMs": 1796342377515,
+    "afterMs": 1796342378105,
+    "raw_source_seconds": 1796317161,
+    "timezone_adjustment_seconds": 25200,
+    "source_epoch_seconds": 1796342361,
+    "observed_delay_s": 17.105
+  },
+  {
+    "beforeMs": 1796342386107,
+    "afterMs": 1796342386580,
+    "raw_source_seconds": 1796317169,
+    "timezone_adjustment_seconds": 25200,
+    "source_epoch_seconds": 1796342369,
+    "observed_delay_s": 17.58
+  },
+  {
+    "beforeMs": 1796342394582,
+    "afterMs": 1796342394930,
+    "raw_source_seconds": 1796317178,
+    "timezone_adjustment_seconds": 25200,
+    "source_epoch_seconds": 1796342378,
+    "observed_delay_s": 16.93
+  }
+]

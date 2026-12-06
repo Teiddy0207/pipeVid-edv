@@ -8,7 +8,23 @@ Repo này chứa **dữ liệu thô, log, ảnh chụp và công cụ đo** cho 
 - Toàn vẹn: `sha256sum -c MANIFEST.sha256`. Token / URL ký / stream key đã che (`REDACTIONS.txt`)
 - Video mẫu (fixture): mục **Release** của repo, sha256 trong `tools/FIXTURES.md`
 
-## Mã nguồn đã triển khai
+## Đối chiếu bản Word nộp
+
+| Vị trí trong bản Word | Minh chứng |
+|---|---|
+| Mục 2.2 | [Sơ đồ tổng quát 25 use case](results/2026-11-29_anh_log/hinh_trong_do_an/Hinh_2.2_so_do_use_case_25.png) |
+| Mục 3.8.1–3.8.3, Bảng 3.21–3.22 | [Kiểm thử core ngày 04/12/2026](results/2026-12-04_core/) |
+| Mục 3.8.1 và Phụ lục | [Phiên bản, commit và digest trên VPS ngày 06/12/2026](results/2026-12-06_core-deploy/) |
+
+## Image core xác nhận trên VPS ngày 06/12/2026
+
+| Thành phần | Tag image | Commit |
+|---|---|---|
+| Backend | 0.0.17 | `a2a21d385891` |
+| Frontend | 0.0.20 | `8be1c87250fb` |
+| Worker chuyển mã | 0.0.3 | `1f91a3aff84e` |
+
+## Phiên bản dùng cho các phép đo trước khi cập nhật VPS
 
 | Thành phần | Tag | Commit |
 |---|---|---|
@@ -18,7 +34,7 @@ Repo này chứa **dữ liệu thô, log, ảnh chụp và công cụ đo** cho 
 | view-sync | v0.0.3 | `116769a` |
 | live-agg | v0.0.1 | `48714d9` |
 
-## Bảng trong đồ án → bằng chứng
+## Bảng trong bản tháng 11 → bằng chứng
 
 | Bảng (ver 3) | Nội dung | Thư mục / file |
 |---|---|---|
@@ -34,7 +50,7 @@ Repo này chứa **dữ liệu thô, log, ảnh chụp và công cụ đo** cho 
 | 3.18 | ABR Tự động — trước sửa (25/11) và **sau sửa (29/11)** | `results/2026-11-25_abr/`, `results/2026-11-29_abr_after/` (+ `GIAI_THICH_ABR_29_11_2026.md`) |
 | 3.19 | Livestream tối thiểu (nguồn ffmpeg) | `results/2026-11-25_live_ffmpeg/` |
 | PL.2 | Truy vết FR/NFR → ca kiểm thử → bằng chứng | `results/TRUY_VET_FR_NFR_TC.md` |
-| mới 29/11 | FR-12 xem tiếp, NFR-05 API quản trị (16/16) | `results/2026-11-29_fr12_nfr05/` |
+| mới 29/11 | FR-12 xem tiếp (8/8) | `results/2026-11-29_fr12_nfr05/` |
 | mới 29/11 | **B2 đo lại với bộ tạo tải trên máy riêng** (Redis 974–999 req/s ở mức 1.000/s) | `results/2026-11-29_b2_remote/` (+ `GIAI_THICH_B2_MAY_RIENG_29_11_2026.md`) |
 | mới 29/11 | FR-13 bài đăng (14/14) | `results/2026-11-29_fr13/` |
 

@@ -1,0 +1,4 @@
+Ngày 04/12/2026, múi giờ +07:00. Phạm vi hai clip tổng hợp của tài khoản thử.
+TC-25 | 06:41:49, log nginx | DELETE clip [ID clip thử đã ẩn] HTTP 200.
+TC-25 | Studio | Bộ lọc tiêu đề clip thử trả Không tìm thấy video nào.
+TC-25 | PostgreSQL và MinIO | Không còn bản ghi video, tệp gốc hoặc master playlist.
