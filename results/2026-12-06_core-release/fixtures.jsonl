@@ -1,0 +1,11 @@
+{"time": "2026-12-06T13:17:04.198+07:00", "event": "registered and logged in distinct fixture viewer", "viewer": 1, "loginHttp": 200}
+{"time": "2026-12-06T13:17:05.426+07:00", "event": "registered and logged in distinct fixture viewer", "viewer": 2, "loginHttp": 200}
+{"time": "2026-12-06T13:17:05.871+07:00", "event": "registered and logged in distinct fixture viewer", "viewer": 3, "loginHttp": 200}
+{"time": "2026-12-06T13:17:09.197+07:00", "event": "registered and logged in distinct fixture viewer", "viewer": 4, "loginHttp": 200}
+{"time": "2026-12-06T13:17:09.789+07:00", "event": "registered and logged in distinct fixture viewer", "viewer": 5, "loginHttp": 200}
+{"time": "2026-12-06T13:17:16.723+07:00", "event": "fixture upload slot", "http": 201, "size": 1832578}
+{"time": "2026-12-06T13:17:17.476+07:00", "event": "fixture upload", "http": 200}
+{"time": "2026-12-06T13:17:17.605+07:00", "event": "fixture confirm", "http": 200}
+{"time": "2026-12-06T13:17:22.021+07:00", "event": "fixture public HLS ready", "http": 200, "status": "complete", "views": 0}
+{"time": "2026-12-06T13:19:49.259+07:00", "event": "set own public test clip back to unlisted", "http": 200, "visibility": "unlisted", "views": 3}
+{"time": "2026-12-06T13:20:22.032+07:00", "event": "verify fixture after cleanup with GET", "http": 200, "visibility": "unlisted", "views": 5}

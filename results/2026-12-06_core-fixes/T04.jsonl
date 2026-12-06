@@ -1,0 +1,6 @@
+{"time":"2026-12-06T05:50:19.100Z","event":"authenticated API GET and reset","getHttp":200,"resetHttp":200,"configuredServer":"rtmp://127.0.0.1:11935/live","getServer":"rtmp://127.0.0.1:11935/live","resetServer":"rtmp://127.0.0.1:11935/live","keyChanged":true}
+{"time":"2026-12-06T05:50:21.112Z","event":"Studio shows runtime API address","uiServer":"rtmp://127.0.0.1:11935/live","keyMasked":true}
+{"time":"2026-12-06T05:50:23.485Z","event":"OBS connected using the exact API URL and rotated key","obsVersion":"32.2.0","server":"rtmp://127.0.0.1:11935/live","outputActive":true}
+{"time":"2026-12-06T05:50:30.819Z","event":"live API and Chrome HLS playback","liveHttp":200,"live":true,"width":640,"height":360,"currentTime":1.140539,"readyState":4,"paused":false,"error":null,"media":{"playlist_404":1,"playlist_200":2,"segment_200":3}}
+{"time":"2026-12-06T05:50:30.825Z","event":"OBS normal stop accepted"}
+{"time":"2026-12-06T05:51:01.766Z","event":"live API reports offline","live":false}

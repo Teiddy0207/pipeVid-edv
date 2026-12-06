@@ -1,0 +1,41 @@
+✔ share success: show copied only after clipboard succeeds (845.205282ms)
+✔ share rejected: show copied only after clipboard succeeds (137.911205ms)
+✔ share unavailable: show copied only after clipboard succeeds (83.938086ms)
+✔ chat offline: no request and no draft erased (291.335719ms)
+✔ chat anonymous: no request and no draft erased (115.982011ms)
+✔ chat empty: no request and no draft erased (151.015369ms)
+✔ chat: pending request blocks duplicate submit; failure preserves a newer draft (156.691951ms)
+✔ chat: failed request restores old draft when input is still empty (169.334541ms)
+✔ handleHeart: no heart request for a room known to be offline (179.752386ms)
+✔ handleSendHeart: no heart request for a room known to be offline (249.587727ms)
+✔ markNotificationAsRead: successful request resolves only after server response (401.016492ms)
+✔ markNotificationAsRead: request failure reaches the UI error handler (56.686392ms)
+✔ markAllNotificationsAsRead: successful request resolves only after server response (146.861157ms)
+✔ markAllNotificationsAsRead: request failure reaches the UI error handler (228.096794ms)
+✔ components/layout/header.tsx: marking one succeeds and updates once (317.74885ms)
+✔ components/layout/header.tsx: marking all updates after success (69.324755ms)
+✔ components/layout/header.tsx: marking one fails without changing read state or navigating (87.96742ms)
+✔ components/layout/header.tsx: marking all preserves state on failure (45.2894ms)
+✔ features/notifications/components/notifications-view.tsx: marking one succeeds and updates once (39.992255ms)
+✔ features/notifications/components/notifications-view.tsx: marking all updates after success (31.915998ms)
+✔ features/notifications/components/notifications-view.tsx: marking one fails without changing read state or navigating (148.443761ms)
+✔ features/notifications/components/notifications-view.tsx: marking all preserves state on failure (39.209613ms)
+✔ library history: failed load is not rendered as an empty success; retry clears error (167.812183ms)
+✔ library saved: failed load is not rendered as an empty success; retry clears error (174.791569ms)
+✔ library following: failed load is not rendered as an empty success; retry clears error (42.531741ms)
+✔ post like success uses server count; double clicks send once (894.498152ms)
+✔ post like failure rolls back and unlocks; double clicks send once (99.189421ms)
+✔ anonymous post like does not change state or send request (132.059889ms)
+✔ wall load none: resolve username before fetching content and distinguish errors (188.298746ms)
+✔ wall load posts: resolve username before fetching content and distinguish errors (108.975618ms)
+✔ wall load channel: resolve username before fetching content and distinguish errors (104.590752ms)
+✔ the latest total survives a remount and stale snapshots (587.505811ms)
+✔ navigation reads and writes only the matching video total (88.682766ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5841.876912

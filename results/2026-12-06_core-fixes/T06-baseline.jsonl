@@ -1,0 +1,3 @@
+{"time":"2026-12-06T05:52:11.980Z","event":"baseline early WebSocket snapshot discarded while metadata is delayed","knownTotal":6,"visibleCount":"0","metadataPending":true}
+{"time":"2026-12-06T05:52:24.811Z","event":"baseline autoplay changes the observed video","shortEndedAt":1796536344689,"destination":"/watch/00000000-0000-4000-8000-000000000063"}
+{"time":"2026-12-06T05:52:24.998Z","event":"original socket closed","documentPath":"/watch/00000000-0000-4000-8000-000000000063"}

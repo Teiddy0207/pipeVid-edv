@@ -1,0 +1,90 @@
+?   	github.com/evrone/go-clean-template/cmd/app	[no test files]
+ok  	github.com/evrone/go-clean-template/cmd/backfill-video-metadata	0.019s
+?   	github.com/evrone/go-clean-template/config	[no test files]
+?   	github.com/evrone/go-clean-template/docs	[no test files]
+?   	github.com/evrone/go-clean-template/docs/proto/v1	[no test files]
+?   	github.com/evrone/go-clean-template/internal/app	[no test files]
+?   	github.com/evrone/go-clean-template/internal/controller/amqp_rpc	[no test files]
+?   	github.com/evrone/go-clean-template/internal/controller/amqp_rpc/v1	[no test files]
+?   	github.com/evrone/go-clean-template/internal/controller/amqp_rpc/v1/request	[no test files]
+?   	github.com/evrone/go-clean-template/internal/controller/amqp_rpc/v1/response	[no test files]
+?   	github.com/evrone/go-clean-template/internal/controller/grpc	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/controller/grpc/middleware	0.014s
+?   	github.com/evrone/go-clean-template/internal/controller/grpc/v1	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/controller/grpc/v1/response	0.016s
+?   	github.com/evrone/go-clean-template/internal/controller/nats_rpc	[no test files]
+?   	github.com/evrone/go-clean-template/internal/controller/nats_rpc/v1	[no test files]
+?   	github.com/evrone/go-clean-template/internal/controller/nats_rpc/v1/request	[no test files]
+?   	github.com/evrone/go-clean-template/internal/controller/nats_rpc/v1/response	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/controller/natsjobs	0.014s
+ok  	github.com/evrone/go-clean-template/internal/controller/restapi	0.039s
+ok  	github.com/evrone/go-clean-template/internal/controller/restapi/middleware	0.034s
+ok  	github.com/evrone/go-clean-template/internal/controller/restapi/v1	11.098s
+?   	github.com/evrone/go-clean-template/internal/controller/restapi/v1/request	[no test files]
+?   	github.com/evrone/go-clean-template/internal/controller/restapi/v1/response	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/entity	0.023s
+ok  	github.com/evrone/go-clean-template/internal/events	0.051s
+ok  	github.com/evrone/go-clean-template/internal/mapper	0.039s
+?   	github.com/evrone/go-clean-template/internal/repo	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/adminstats	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/chatmessage	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/comment	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/commentlike	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/follow	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/history	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/historyevent	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/repo/persistent/like	0.011s
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/liveevent	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/repo/persistent/livepresence	0.121s
+ok  	github.com/evrone/go-clean-template/internal/repo/persistent/livesession	0.026s
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/livestream	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/notification	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/pgtest	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/post	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/postlike	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/recommendation	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/refreshtoken	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/savedvideo	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/subtitle	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/user	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/userpreference	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/repo/persistent/video	0.017s
+ok  	github.com/evrone/go-clean-template/internal/repo/persistent/view	0.037s
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/vocabulary	[no test files]
+?   	github.com/evrone/go-clean-template/internal/repo/persistent/worker	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/usecase	0.309s
+ok  	github.com/evrone/go-clean-template/internal/usecase/admin	0.014s
+ok  	github.com/evrone/go-clean-template/internal/usecase/comment	0.016s
+?   	github.com/evrone/go-clean-template/internal/usecase/follow	[no test files]
+?   	github.com/evrone/go-clean-template/internal/usecase/history	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/usecase/like	0.012s
+ok  	github.com/evrone/go-clean-template/internal/usecase/livestream	0.166s
+?   	github.com/evrone/go-clean-template/internal/usecase/notification	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/usecase/post	0.009s
+ok  	github.com/evrone/go-clean-template/internal/usecase/recommendation	0.021s
+?   	github.com/evrone/go-clean-template/internal/usecase/savedvideo	[no test files]
+?   	github.com/evrone/go-clean-template/internal/usecase/subtitle	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/usecase/transcodejob	0.014s
+?   	github.com/evrone/go-clean-template/internal/usecase/user	[no test files]
+?   	github.com/evrone/go-clean-template/internal/usecase/userpreference	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/usecase/video	0.116s
+?   	github.com/evrone/go-clean-template/internal/usecase/vocabulary	[no test files]
+ok  	github.com/evrone/go-clean-template/internal/usecase/watchprogress	0.055s
+?   	github.com/evrone/go-clean-template/pkg/grpcserver	[no test files]
+ok  	github.com/evrone/go-clean-template/pkg/hlslink	0.022s
+?   	github.com/evrone/go-clean-template/pkg/httpserver	[no test files]
+ok  	github.com/evrone/go-clean-template/pkg/jwt	0.022s
+ok  	github.com/evrone/go-clean-template/pkg/logger	0.038s
+ok  	github.com/evrone/go-clean-template/pkg/minio	0.009s
+ok  	github.com/evrone/go-clean-template/pkg/nats	0.008s
+?   	github.com/evrone/go-clean-template/pkg/nats/nats_rpc	[no test files]
+?   	github.com/evrone/go-clean-template/pkg/nats/nats_rpc/client	[no test files]
+?   	github.com/evrone/go-clean-template/pkg/nats/nats_rpc/server	[no test files]
+?   	github.com/evrone/go-clean-template/pkg/postgres	[no test files]
+?   	github.com/evrone/go-clean-template/pkg/rabbitmq/rmq_rpc	[no test files]
+?   	github.com/evrone/go-clean-template/pkg/rabbitmq/rmq_rpc/client	[no test files]
+?   	github.com/evrone/go-clean-template/pkg/rabbitmq/rmq_rpc/server	[no test files]
+?   	github.com/evrone/go-clean-template/pkg/redis	[no test files]
+ok  	github.com/evrone/go-clean-template/pkg/srs	0.020s
+?   	github.com/evrone/go-clean-template/pkg/tracing	[no test files]
+ok  	github.com/evrone/go-clean-template/pkg/webhooksig	0.011s

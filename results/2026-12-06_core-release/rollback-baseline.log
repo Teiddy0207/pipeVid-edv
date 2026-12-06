@@ -1,0 +1,12 @@
+{"name": "pipevid", "ui_defined": true, "auto_pull": true, "destroy_before_deploy": false, "run_build": false, "pre_deploy_configured": false, "post_deploy_configured": false, "registry_account_configured": true, "compose_extra_args_present": false, "has_runtime_RTMP_URL": false}
+Rollback config saved (root only): /root/pipevid-release-backups/2026-12-06_ff5f8fab3724_8ee5ab769867
+11443b441d518cf8046c9aaf6a72f486ffda19526eaa6643dcab2c4e876ee877 pipevid-frontend-1 ghcr.io/teiddy0207/pipevid-frontend:0.0.20
+7c1bcbc04d08ecca3798ccacd7278600391ab7ab6d29e65eee8d2aeb150a83bd pipevid-transcode-worker-1 ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.3
+bded621a29f433fecbf1997b3191a954cb4afc40ef2f312d583f9dc7bafdecba pipevid-app-1 ghcr.io/teiddy0207/pipevid-backend:0.0.17
+e4ad4f0121358506bd308ebf9099d260d94ab44bcc19e723a3c059febcd39797 pipevid-view-sync-1 ghcr.io/teiddy0207/pipevid-view-sync:0.0.3
+4ce5aaadadb641590d5a343947aa867493fd9aadee4ed26931785e1d1d44f989 pipevid-srs-1 ossrs/srs:5
+67cfeb660d5c5c1e583a30132a60e482071e5f6fa4f0ae0c68d22497f9d350f7 pipevid-live-agg-1 ghcr.io/teiddy0207/pipevid-live-agg:0.0.1
+ca9b2f83bd5d5828496f3d691c908fde25547c0e7d707f903df16cf1aa424b19 pipevid-db-1 postgres:18.4-alpine
+10065a00a93c89ee18f2dee7b16bebbb0adebd9d858f8141c3d34a73cda98a65 pipevid-redis-1 redis:7-alpine
+a2e05e88f9914cac2322c8ab0cde9491904e0e4bbd7a7483bfa05f8214760f42 pipevid-nats-1 nats:2.14-alpine
+f1e2bafa26076c5c9bc1cd08770f7a3e1d41e8313b68058f8363edbe2a1b21f7 pipevid-minio-1 ghcr.io/teiddy0207/minio:RELEASE.2025-01-20T14-49-07Z

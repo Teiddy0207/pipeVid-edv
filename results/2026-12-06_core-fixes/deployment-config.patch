@@ -1,0 +1,56 @@
+--- a/docker-compose-prod.yml
++++ b/docker-compose-prod.yml
+@@ -92,6 +92,7 @@
+       # kiểm bằng secure_link với cùng secret và chặn /hls-streams/ trực tiếp
+       HLS_LINK_SECRET: ${HLS_LINK_SECRET:-}
+       SRS_API_URL: http://srs:1985
++      RTMP_SERVER_URL: ${RTMP_SERVER_URL:?set the public RTMP ingest URL}
+       SRS_HTTP_URL: http://srs:8080
+       LIVE_HLS_ENABLED: ${LIVE_HLS_ENABLED:-false}
+       LIVE_HLS_PUBLIC_URL: ${PUBLIC_URL:?}/srs
+--- a/docs/server/docker-compose.yml
++++ b/docs/server/docker-compose.yml
+@@ -92,6 +92,7 @@
+       MINIO_PUBLIC_URL: ${MEDIA_URL:?}
+       MINIO_PRESIGN_UPLOADS: "true"
+       SRS_API_URL: http://srs:1985
++      RTMP_SERVER_URL: ${RTMP_SERVER_URL:?set the public RTMP ingest URL}
+       SRS_HTTP_URL: http://srs:8080
+       LIVE_HLS_ENABLED: ${LIVE_HLS_ENABLED:-false}
+       LIVE_HLS_PUBLIC_URL: ${PUBLIC_URL:?}/srs
+--- a/docs/server/docker-compose.komodo.yml
++++ b/docs/server/docker-compose.komodo.yml
+@@ -88,6 +88,7 @@
+       MINIO_PUBLIC_URL: ${MEDIA_URL:?}
+       MINIO_PRESIGN_UPLOADS: "true"
+       SRS_API_URL: http://srs:1985
++      RTMP_SERVER_URL: ${RTMP_SERVER_URL:?set the public RTMP ingest URL}
+       SRS_HTTP_URL: http://srs:8080
+       LIVE_HLS_ENABLED: ${LIVE_HLS_ENABLED:-false}
+       LIVE_HLS_PUBLIC_URL: ${PUBLIC_URL:?}/srs
+--- a/docs/server/gen-env.sh
++++ b/docs/server/gen-env.sh
+@@ -4,14 +4,23 @@
+ #
+ #   ./gen-env.sh https://pipevid.quanh.top https://media.quanh.top \
+ #                BACKEND_TAG TRANSCODE_TAG VIEWSYNC_TAG FRONTEND_TAG
++# Set RTMP_SERVER_URL in the environment for a separate ingest host or port.
+ set -euo pipefail
+ [[ -e .env ]] && { echo ".env already exists; delete it first if you really want new secrets" >&2; exit 1; }
+ [[ $# -eq 6 ]] || { echo "usage: $0 PUBLIC_URL MEDIA_URL BACKEND_TAG TRANSCODE_TAG VIEWSYNC_TAG FRONTEND_TAG" >&2; exit 2; }
+ r() { openssl rand -hex 24; }
++public_host=${1#*://}
++public_host=${public_host%%/*}
++if [[ $public_host == \[* ]]; then
++  public_host="${public_host%%]*}]"
++else
++  public_host=${public_host%%:*}
++fi
+ umask 077
+ cat >.env <<ENV
+ PUBLIC_URL=$1
+ MEDIA_URL=$2
++RTMP_SERVER_URL=${RTMP_SERVER_URL:-rtmp://${public_host}:1935/live}
+ BACKEND_VERSION=$3
+ TRANSCODE_VERSION=$4
+ VIEWSYNC_VERSION=$5

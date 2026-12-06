@@ -1,0 +1,9 @@
+{"time":"2026-12-06T05:54:27.203Z","event":"initial totals for navigation regression","api":5,"dom":"5"}
+{"time":"2026-12-06T05:54:28.242Z","event":"stale reconnect snapshot injected only in Chrome regression","connection":2,"realTotal":5,"injectedTotal":0}
+{"time":"2026-12-06T05:54:28.300Z","event":"Chrome reconnect keeps the latest total","connectionsBefore":1,"connectionsAfter":2,"reconnectMs":1095,"retained":"5","samples":["5","5","5","5","5","5","5","5","5","5","5","5","5"]}
+{"time":"2026-12-06T05:54:28.683Z","event":"recommendations before switching","titles":["QA other counter clip","QA short navigation clip"]}
+{"time":"2026-12-06T05:54:28.880Z","event":"navigated to second video","path":"/watch/00000000-0000-4000-8000-000000000063"}
+{"time":"2026-12-06T05:54:29.816Z","event":"video switch reads its own counter","previous":5,"current":3,"transition":["3"]}
+{"time":"2026-12-06T05:54:30.343Z","event":"return to the same video preserves total before either network response","total":"5","metadataPending":true,"snapshotHeld":true}
+{"time":"2026-12-06T05:54:30.905Z","event":"later stale metadata is ignored on the returned page","uiTotal":5,"serverTotal":5,"jsPageErrors":0}
+{"time":"2026-12-06T05:54:30.933Z","event":"Node and Chrome epoch comparison on the shared container host","samples":[{"before":1796536470906,"epoch":1796536470907,"perf":1796536470907.7998,"after":1796536470908},{"before":1796536470908,"epoch":1796536470909,"perf":1796536470909.9,"after":1796536470910},{"before":1796536470910,"epoch":1796536470911,"perf":1796536470912.0999,"after":1796536470913},{"before":1796536470913,"epoch":1796536470920,"perf":1796536470920.5999,"after":1796536470921},{"before":1796536470921,"epoch":1796536470925,"perf":1796536470925.2998,"after":1796536470930},{"before":1796536470930,"epoch":1796536470932,"perf":1796536470932.0999,"after":1796536470933}]}

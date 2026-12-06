@@ -1,0 +1,26 @@
+{
+  "valid": 5,
+  "rejected": 0,
+  "passed": 5,
+  "uiMissing": 0,
+  "ws": {
+    "min": 7,
+    "median": 117,
+    "max": 193
+  },
+  "domAfterPublish": {
+    "min": 20,
+    "median": 125,
+    "max": 203
+  },
+  "domUpper": {
+    "min": 30,
+    "median": 130,
+    "max": 211
+  },
+  "paintUpper": {
+    "min": 61,
+    "median": 222,
+    "max": 379
+  }
+}

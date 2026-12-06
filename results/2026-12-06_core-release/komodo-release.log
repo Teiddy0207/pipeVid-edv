@@ -1,0 +1,4 @@
+{"name": "pipevid", "ui_defined": true, "auto_pull": true, "destroy_before_deploy": false, "run_build": false, "pre_deploy_configured": false, "post_deploy_configured": false, "registry_account_configured": true, "compose_extra_args_present": false, "has_runtime_RTMP_URL": false}
+Saved exact RTMP/template and release tag changes via Komodo release
+Started Komodo deployment 6b14fdab9de0738dcd8cd0cc services=app,frontend
+{"status": "Complete", "success": true, "stages": [{"stage": "Service/s", "success": true}, {"stage": "Interpolate Secrets", "success": true}, {"stage": "Write Environment File", "success": true}, {"stage": "Compose Config", "success": true}, {"stage": "Compose Pull", "success": true}, {"stage": "Compose Up", "success": true}]}

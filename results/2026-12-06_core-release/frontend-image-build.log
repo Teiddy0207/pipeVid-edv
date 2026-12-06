@@ -1,0 +1,121 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.25kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 0.4s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/node:22-alpine
+#4 ...
+
+#5 [auth] library/node:pull token for registry-1.docker.io
+#5 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/node:22-alpine
+#4 DONE 1.8s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 176B done
+#6 DONE 0.0s
+
+#7 [deps 1/4] FROM docker.io/library/node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694
+#7 resolve docker.io/library/node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694 0.1s done
+#7 DONE 0.1s
+
+#8 [internal] load build context
+#8 transferring context: 61.03kB 0.1s done
+#8 DONE 0.1s
+
+#9 [deps 2/4] WORKDIR /app
+#9 CACHED
+
+#10 [deps 3/4] COPY package.json package-lock.json ./
+#10 CACHED
+
+#11 [deps 4/4] RUN --mount=type=cache,id=pipevid-frontend-npm,target=/root/.npm     npm ci --prefer-offline --no-audit --no-fund
+#11 CACHED
+
+#12 [builder 3/5] COPY --from=deps /app/node_modules ./node_modules
+#12 CACHED
+
+#13 [builder 4/5] COPY . .
+#13 DONE 0.2s
+
+#14 [builder 5/5] RUN --mount=type=cache,id=pipevid-frontend-next,target=/app/.next/cache     npm run build
+#14 2.848
+#14 2.848 > my-project@0.1.0 build
+#14 2.848 > next build
+#14 2.848
+#14 4.564 ▲ Next.js 16.3.0 (Turbopack)
+#14 4.590 ✓ Running next.config.mjs took 25ms
+#14 4.739
+#14 5.079   Creating an optimized production build ...
+#14 11.32 ✓ Compiled successfully in 5.2s
+#14 11.33   Skipping validation of types
+#14 11.44   Finished TypeScript config validation in 106ms ...
+#14 11.46   Collecting page data using 7 workers ...
+#14 14.07   Generating static pages using 7 workers (0/14) ...
+#14 15.21   Generating static pages using 7 workers (3/14)
+#14 15.22   Generating static pages using 7 workers (6/14)
+#14 15.64   Generating static pages using 7 workers (10/14)
+#14 15.64 ✓ Generating static pages using 7 workers (14/14) in 1571ms
+#14 15.65   Finalizing page optimization ...
+#14 16.13
+#14 16.13 Route (app)
+#14 16.13 ┌ ○ /
+#14 16.13 ├ ○ /_not-found
+#14 16.13 ├ ○ /channels
+#14 16.13 ├ ƒ /channels/[id]
+#14 16.13 ├ ○ /dashboard
+#14 16.13 ├ ○ /live
+#14 16.13 ├ ƒ /live/[id]
+#14 16.13 ├ ○ /login
+#14 16.13 ├ ○ /notifications
+#14 16.13 ├ ○ /onboarding/categories
+#14 16.13 ├ ○ /pipevidadmin
+#14 16.13 ├ ○ /profile
+#14 16.13 ├ ○ /reels
+#14 16.13 ├ ○ /upload
+#14 16.13 ├ ○ /videos
+#14 16.13 └ ƒ /watch/[id]
+#14 16.13
+#14 16.13
+#14 16.13 ○  (Static)   prerendered as static content
+#14 16.13 ƒ  (Dynamic)  server-rendered on demand
+#14 16.13
+#14 16.20 npm notice
+#14 16.20 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#14 16.20 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#14 16.20 npm notice To update run: npm install -g npm@12.2.3
+#14 16.20 npm notice
+#14 DONE 16.6s
+
+#9 [deps 2/4] WORKDIR /app
+#9 CACHED
+
+#15 [runner 3/5] COPY --from=builder --chown=node:node /app/.next/standalone ./
+#15 DONE 0.6s
+
+#16 [runner 4/5] COPY --from=builder --chown=node:node /app/.next/static ./.next/static
+#16 DONE 0.2s
+
+#17 [runner 5/5] COPY --from=builder --chown=node:node /app/public ./public
+#17 DONE 0.1s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 5.7s done
+#18 exporting manifest sha256:22eadf791ecc591bde6a5ef07f0f05ac2403e7f3f65d8eb1474b67ab985debc7 0.0s done
+#18 exporting config sha256:cb59a1b6d8ad04abdeaeac4ddc2bd4afcc6314bba6486152924ed383991b4e84 0.0s done
+#18 exporting attestation manifest sha256:6bf36a2c68f8488040e9b804b13e11010c8fd35f6991b3b40c4f8633a982cd78 0.0s done
+#18 exporting manifest list sha256:9ceb61227de22d762a31b21b47ab396faf0f7340041518bd2860552563f4682a 0.0s done
+#18 naming to docker.io/library/pipevid-frontend:release-8ee5ab769867 done
+#18 unpacking to docker.io/library/pipevid-frontend:release-8ee5ab769867
+#18 unpacking to docker.io/library/pipevid-frontend:release-8ee5ab769867 1.7s done
+#18 DONE 7.7s

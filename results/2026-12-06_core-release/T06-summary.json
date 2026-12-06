@@ -1,0 +1,45 @@
+{
+  "baseline": 0,
+  "finalAPIHttp": 200,
+  "finalAPIViews": 5,
+  "finalDOM": "5",
+  "valid": 5,
+  "rejected": 0,
+  "missingDOM": 0,
+  "withinTwoSeconds": 5,
+  "vpsMinusClientMs": {
+    "low": -19,
+    "high": 14,
+    "offset": -2.5
+  },
+  "ws": {
+    "n": 5,
+    "min": 24.5,
+    "median": 78.5,
+    "max": 244.5
+  },
+  "chromeWs": {
+    "n": 5,
+    "min": 32.5,
+    "median": 79.5,
+    "max": 245.5
+  },
+  "dom": {
+    "n": 5,
+    "min": 48.5,
+    "median": 83.5,
+    "max": 249.5
+  },
+  "domUpper": {
+    "n": 5,
+    "min": 72,
+    "median": 110,
+    "max": 280
+  },
+  "paintUpper": {
+    "n": 5,
+    "min": 120,
+    "median": 362,
+    "max": 705
+  }
+}

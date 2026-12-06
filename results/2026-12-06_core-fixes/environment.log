@@ -1,0 +1,16 @@
+2026-12-06T12:55:04+07:00
+Chrome 158.0.8127.88
+OBS Studio - 32.2.0
+v24.22.1
+go version go1.26.8 linux/amd64
+Frontend Next build ID vRO1Y2GJ4G87khByNA2qi
+{"service":"pipevid-backend","version":"local-fix","commit":"","built_at":""}
+Source bases and exact patch hashes
+backend base a2a21d385891304ae5e06cea1ae0328a98d4187a
+frontend base 8be1c87250fb295163098555b2cc611b72652dac
+evidence base 7e2045d08acf210ac190b598c14af3fb2be0bc6e
+3dfcf8a72c5e6bdbc0c78e2d08ca2c258640daf891a30e81f49135c5bca33271  backend.patch
+36299e23c627bb84e34661360ecef20d8bb642d241b4b4429e5431b6b315b4b4  frontend.patch
+0a4af8ac206fae567fb129229d86b9d6f0c3efb1fba1c3ca949f32c340ecdf1a  deployment-config.patch
+Final fixture API {"status":"complete","visibility":"public","views":5}
+Final fixture Redis pending total 5

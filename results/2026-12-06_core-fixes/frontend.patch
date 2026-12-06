@@ -1,0 +1,287 @@
+diff --git a/.env.example b/.env.example
+index 811a8a8..e0b1d06 100644
+--- a/.env.example
++++ b/.env.example
+@@ -2,4 +2,3 @@
+ NEXT_PUBLIC_API_URL=http://localhost:8080/v1
+ NEXT_PUBLIC_SRS_URL=http://localhost:8082
+ NEXT_PUBLIC_MINIO_URL=http://localhost:9000
+-NEXT_PUBLIC_RTMP_SERVER_URL=rtmp://localhost:1935/live
+diff --git a/Dockerfile b/Dockerfile
+index 2829cbe..351cf85 100644
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -15,11 +15,9 @@ COPY . .
+ ARG NEXT_PUBLIC_API_URL
+ ARG NEXT_PUBLIC_MINIO_URL
+ ARG NEXT_PUBLIC_SRS_URL
+-ARG NEXT_PUBLIC_RTMP_SERVER_URL
+ ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL \
+     NEXT_PUBLIC_MINIO_URL=$NEXT_PUBLIC_MINIO_URL \
+     NEXT_PUBLIC_SRS_URL=$NEXT_PUBLIC_SRS_URL \
+-    NEXT_PUBLIC_RTMP_SERVER_URL=$NEXT_PUBLIC_RTMP_SERVER_URL \
+     NEXT_TELEMETRY_DISABLED=1
+ RUN --mount=type=cache,id=pipevid-frontend-next,target=/app/.next/cache \
+     npm run build
+diff --git a/build.prod.sh b/build.prod.sh
+index 1c5f162..c0ed449 100755
+--- a/build.prod.sh
++++ b/build.prod.sh
+@@ -10,8 +10,7 @@ IMAGE=ghcr.io/teiddy0207/pipevid-frontend:$VERSION
+ docker build -f Dockerfile -t $IMAGE \
+   --build-arg NEXT_PUBLIC_API_URL=https://pipevid.quanh.top/v1 \
+   --build-arg NEXT_PUBLIC_MINIO_URL=https://media.quanh.top \
+-  --build-arg NEXT_PUBLIC_SRS_URL=https://pipevid.quanh.top/srs \
+-  --build-arg NEXT_PUBLIC_RTMP_SERVER_URL=rtmp://pipevid.quanh.top:1935/live . --progress=plain
++  --build-arg NEXT_PUBLIC_SRS_URL=https://pipevid.quanh.top/srs . --progress=plain
+ 
+ docker push $IMAGE
+ 
+diff --git a/src/features/livestream/components/live-settings.tsx b/src/features/livestream/components/live-settings.tsx
+index f3a51fd..899a521 100644
+--- a/src/features/livestream/components/live-settings.tsx
++++ b/src/features/livestream/components/live-settings.tsx
+@@ -24,7 +24,6 @@ import { SectionTitle } from '@/src/components/common/section-title'
+ import { livestreamApi, StreamKeyResponse, LiveSession, ChatMessageResponse as LiveChatMsg } from '@/src/lib/api/livestream'
+ import { uploadImageToMinIO } from '@/src/lib/api/upload'
+ import { getCroppedImg } from '@/src/lib/utils/crop-image'
+-import { config } from '@/src/lib/config'
+ import { useToast } from '@/src/components/common/toast-provider'
+ 
+ const THUMB_OUTPUT_WIDTH = 1280
+@@ -56,7 +55,7 @@ const CATEGORY_LABELS: Record<string, string> = {
+ export function LiveSettings() {
+   const router = useRouter()
+   const toast = useToast()
+-  const [serverUrl, setServerUrl] = useState(config.rtmpServerUrl)
++  const [serverUrl, setServerUrl] = useState('')
+   const [streamKey, setStreamKey] = useState('')
+   const [streamId, setStreamId] = useState('')
+   const [showKey, setShowKey] = useState(false)
+@@ -97,9 +96,7 @@ export function LiveSettings() {
+     // The channel ID (not the user ID) is what the public room, chat and
+     // session history are keyed by.
+     if (res.livestream_id) setStreamId(res.livestream_id)
+-    // The build-time NEXT_PUBLIC_RTMP_SERVER_URL is the address of this
+-    // deployment's SRS; the backend's server_url is a fixed placeholder.
+-    setServerUrl(config.rtmpServerUrl || res.server_url)
++    setServerUrl(res.server_url)
+     setStreamKey(res.stream_key)
+     setIsLive(!!res.is_live)
+     setStartedAt(res.started_at)
+@@ -319,10 +316,11 @@ export function LiveSettings() {
+                 <span className="text-xs text-muted-foreground">Cổng: 1935 (Mặc định)</span>
+               </label>
+               <div className="copy-field-box">
+-                <code>{serverUrl}</code>
++                <code>{serverUrl || (streamKeyLoading ? 'Đang tải...' : '—')}</code>
+                 <button
+                   className={`copy-btn ${copied === 'url' ? 'copied' : ''}`}
+                   onClick={() => copyToClipboard(serverUrl, 'url')}
++                  disabled={!serverUrl}
+                 >
+                   {copied === 'url' ? <Check size={14} /> : <Copy size={14} />}
+                   <span>{copied === 'url' ? 'Đã sao chép!' : 'Sao chép'}</span>
+@@ -517,7 +515,7 @@ export function LiveSettings() {
+             <button
+               className="outline-small justify-center w-full"
+               onClick={() => copyToClipboard(`${serverUrl}/${streamKey}`, 'all')}
+-              disabled={!streamKey}
++              disabled={!serverUrl || !streamKey}
+             >
+               <Share2 size={14} />
+               <span>{copied === 'all' ? 'Đã sao chép' : 'Sao chép địa chỉ và khóa'}</span>
+diff --git a/src/features/video/components/watch-view.tsx b/src/features/video/components/watch-view.tsx
+index 77f89d4..618f388 100644
+--- a/src/features/video/components/watch-view.tsx
++++ b/src/features/video/components/watch-view.tsx
+@@ -24,6 +24,7 @@ import { useToast } from '@/src/components/common/toast-provider'
+ import { formatViews, formatRelativeTime } from '@/src/lib/utils/format'
+ 
+ import { InteractiveSubtitles } from '@/src/components/video/interactive-subtitles'
++import { rememberViewCount, useViewCount } from '../view-count'
+ 
+ interface WatchViewProps {
+   id?: string
+@@ -35,6 +36,7 @@ export function WatchView({ id }: WatchViewProps) {
+   const [progressWritable, setProgressWritable] = useState(false)
+   const [resumePosition, setResumePosition] = useState<number | null>(null)
+   const [videoData, setVideoData] = useState<any>(null)
++  const viewCount = useViewCount(id)
+   const [currentUser, setCurrentUser] = useState<any>(null)
+   const [recommendations, setRecommendations] = useState<any[]>([])
+   const [liked, setLiked] = useState(false)
+@@ -74,7 +76,8 @@ export function WatchView({ id }: WatchViewProps) {
+       videoApi
+         .getVideoByID(id)
+         .then((res) => {
+-          if (res && !disposed) {
++          if (res?.id === id && !disposed) {
++            rememberViewCount(id, res.views)
+             setVideoData(res)
+             setLiked(!!res.is_liked)
+             setLikeCount(res.likes_count || 0)
+@@ -90,7 +93,7 @@ export function WatchView({ id }: WatchViewProps) {
+     videoApi
+       .getPublicVideos(1, 8)
+       .then((res) => {
+-        if (res && res.data) {
++        if (!disposed && res?.data) {
+           setRecommendations(res.data.filter((v: any) => v.id !== id))
+         }
+       })
+@@ -106,10 +109,6 @@ export function WatchView({ id }: WatchViewProps) {
+ 
+     let cancelled = false
+     let timer: ReturnType<typeof setTimeout> | undefined
+-    // Totals only grow; never let a late frame move the counter back.
+-    const showViews = (views: number) =>
+-      setVideoData((prev: any) => (prev && views >= (prev.views ?? 0) ? { ...prev, views } : prev))
+-
+     videoApi
+       .startViewSession(id)
+       .then((session) => {
+@@ -118,7 +117,7 @@ export function WatchView({ id }: WatchViewProps) {
+           videoApi
+             .recordView(id, session.ticket)
+             .then((res) => {
+-              if (!cancelled && typeof res.total_views === 'number') showViews(res.total_views)
++              if (!cancelled) rememberViewCount(id, res.total_views)
+             })
+             .catch((err) => {
+               // 425 Too Early: our timer ran a little ahead of the server's.
+@@ -133,7 +132,9 @@ export function WatchView({ id }: WatchViewProps) {
+       })
+       .catch((err) => console.error('Failed to start view session:', err))
+ 
+-    const unsubscribe = subscribeViewCount(id, (update) => showViews(update.total_views))
++    const unsubscribe = subscribeViewCount(id, (update) => {
++      if (!cancelled && update.video_id === id) rememberViewCount(id, update.total_views)
++    })
+ 
+     return () => {
+       cancelled = true
+@@ -142,11 +143,10 @@ export function WatchView({ id }: WatchViewProps) {
+     }
+   }, [id])
+ 
+-  const item = videoData || {
++  const item = videoData && videoData.id === id ? videoData : {
+     id,
+     title: `Video #${id?.slice(0, 8) || ''}`,
+     category: 'Giáo dục',
+-    views: 0,
+     live: false,
+   }
+ 
+@@ -328,7 +328,7 @@ export function WatchView({ id }: WatchViewProps) {
+               <h1 className="cinema-title">{item.title}</h1>
+               <p className="cinema-stats">
+                 <Eye size={14} className="inline mr-1 text-gray-400" />
+-                {formatViews(item.views)} lượt xem · đăng {formatRelativeTime(item.created_at)}
++                {viewCount === undefined ? '—' : formatViews(viewCount)} lượt xem · đăng {formatRelativeTime(item.created_at)}
+               </p>
+             </div>
+ 
+diff --git a/src/lib/config.ts b/src/lib/config.ts
+index 1ab41df..9600f6a 100644
+--- a/src/lib/config.ts
++++ b/src/lib/config.ts
+@@ -13,9 +13,6 @@ export const config = {
+ 
+   // Object Storage VOD URL (MinIO S3 - Port 9000)
+   minioUrl: process.env.NEXT_PUBLIC_MINIO_URL || 'http://localhost:9000',
+-
+-  // RTMP Encoder Ingestion Server URL (Port 1935)
+-  rtmpServerUrl: process.env.NEXT_PUBLIC_RTMP_SERVER_URL || 'rtmp://localhost:1935/live',
+ }
+ 
+ export const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ? process.env.NEXT_PUBLIC_API_URL.replace(/\/v1$/, '') : 'http://localhost:8080'
+diff --git a/scripts/view-count.test.cjs b/scripts/view-count.test.cjs
+new file mode 100644
+index 0000000..5f68207
+--- /dev/null
++++ b/scripts/view-count.test.cjs
+@@ -0,0 +1,49 @@
++const assert = require('node:assert/strict')
++const fs = require('node:fs')
++const path = require('node:path')
++const { test } = require('node:test')
++const vm = require('node:vm')
++const ts = require('typescript')
++
++function loadStore() {
++  const source = fs.readFileSync(path.join(__dirname, '../src/features/video/view-count.ts'), 'utf8')
++  const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS } })
++  const exports = {}
++  const react = { useSyncExternalStore: (subscribe, getSnapshot, getServerSnapshot) =>
++    ({ subscribe, getSnapshot, getServerSnapshot }) }
++  vm.runInNewContext(outputText, { exports, require: () => react })
++  return exports
++}
++
++test('the latest total survives a remount and stale snapshots', () => {
++  const { rememberViewCount, useViewCount } = loadStore()
++  const first = useViewCount('a')
++  let changes = 0
++  const unsubscribe = first.subscribe(() => { changes++ })
++
++  assert.equal(first.getSnapshot(), undefined)
++  rememberViewCount('a', 8)
++  assert.equal(first.getSnapshot(), 8)
++  unsubscribe()
++
++  const remounted = useViewCount('a')
++  rememberViewCount('a', 3) // Late video metadata.
++  rememberViewCount('a', 0) // Stale snapshot from a reopened socket.
++  assert.equal(remounted.getSnapshot(), 8)
++  assert.equal(remounted.getServerSnapshot(), undefined)
++  rememberViewCount('a', 9)
++  assert.equal(remounted.getSnapshot(), 9)
++  assert.equal(changes, 1)
++})
++
++test('navigation reads and writes only the matching video total', () => {
++  const { rememberViewCount, useViewCount } = loadStore()
++  rememberViewCount('a', 8)
++  const next = useViewCount('b')
++  assert.equal(next.getSnapshot(), undefined)
++  rememberViewCount('a', 9)
++  assert.equal(next.getSnapshot(), undefined)
++  rememberViewCount('b', 0)
++  assert.equal(next.getSnapshot(), 0)
++  assert.equal(useViewCount('a').getSnapshot(), 9)
++})
+diff --git a/src/features/video/view-count.ts b/src/features/video/view-count.ts
+new file mode 100644
+index 0000000..acd159a
+--- /dev/null
++++ b/src/features/video/view-count.ts
+@@ -0,0 +1,27 @@
++import { useSyncExternalStore } from 'react'
++
++// Keep the last total per video for the lifetime of the browser page, including
++// WatchView remounts. The server renders without reading the browser cache.
++const totals = new Map<string, number>()
++const listeners = new Set<() => void>()
++
++function subscribe(listener: () => void) {
++  listeners.add(listener)
++  return () => { listeners.delete(listener) }
++}
++
++export function useViewCount(videoId: string | undefined) {
++  return useSyncExternalStore(
++    subscribe,
++    () => videoId === undefined ? undefined : totals.get(videoId),
++    () => undefined,
++  )
++}
++
++export function rememberViewCount(videoId: string, total: number) {
++  if (!Number.isFinite(total) || total < 0) return
++  const previous = totals.get(videoId)
++  if (previous !== undefined && previous >= total) return
++  totals.set(videoId, total)
++  listeners.forEach((notify) => notify())
++}

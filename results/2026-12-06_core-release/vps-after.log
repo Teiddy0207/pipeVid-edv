@@ -1,0 +1,17 @@
+2026-12-06T13:16:22+07:00
+/pipevid-app-1 ghcr.io/teiddy0207/pipevid-backend:0.0.18 sha256:4c18263e5aec78b03231a54971f05515a73e04ba292b68ba1539e4081e652afb ff5f8fab3724b27f2fb647ebdcf3170b81bacd84
+/pipevid-frontend-1 ghcr.io/teiddy0207/pipevid-frontend:0.0.21 sha256:22eadf791ecc591bde6a5ef07f0f05ac2403e7f3f65d8eb1474b67ab985debc7 8ee5ab7698673010c4f59e97f7594aebba6a58f6
+/pipevid-transcode-worker-1 ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.3 sha256:ab088e9e38d982454fbbc253ade1ddb7b5626d601c1342379094c8256c7cf5f2
+/pipevid-srs-1 ossrs/srs:5 sha256:5ed957dbebc48da42e928cebbc9446bced1c5afc58f816e122ce36d370af0113
+{"service":"pipevid-backend","version":"0.0.18","commit":"ff5f8fab3724","built_at":"2026-12-06T06:08:51Z"}
+/healthz HTTP 200
+7376a15ad582bca49301e9d29f14fcd18d94f4d15e96b3c65d546004c7ca3898 pipevid-frontend-1 ghcr.io/teiddy0207/pipevid-frontend:0.0.21
+529079d4bb09db10b89f7497ff1fe3bc67ae414e826c3fac25245d6a32fb073a pipevid-app-1 ghcr.io/teiddy0207/pipevid-backend:0.0.18
+7c1bcbc04d08ecca3798ccacd7278600391ab7ab6d29e65eee8d2aeb150a83bd pipevid-transcode-worker-1 ghcr.io/teiddy0207/pipevid-transcode-worker:0.0.3
+e4ad4f0121358506bd308ebf9099d260d94ab44bcc19e723a3c059febcd39797 pipevid-view-sync-1 ghcr.io/teiddy0207/pipevid-view-sync:0.0.3
+4ce5aaadadb641590d5a343947aa867493fd9aadee4ed26931785e1d1d44f989 pipevid-srs-1 ossrs/srs:5
+67cfeb660d5c5c1e583a30132a60e482071e5f6fa4f0ae0c68d22497f9d350f7 pipevid-live-agg-1 ghcr.io/teiddy0207/pipevid-live-agg:0.0.1
+ca9b2f83bd5d5828496f3d691c908fde25547c0e7d707f903df16cf1aa424b19 pipevid-db-1 postgres:18.4-alpine
+10065a00a93c89ee18f2dee7b16bebbb0adebd9d858f8141c3d34a73cda98a65 pipevid-redis-1 redis:7-alpine
+a2e05e88f9914cac2322c8ab0cde9491904e0e4bbd7a7483bfa05f8214760f42 pipevid-nats-1 nats:2.14-alpine
+f1e2bafa26076c5c9bc1cd08770f7a3e1d41e8313b68058f8363edbe2a1b21f7 pipevid-minio-1 ghcr.io/teiddy0207/minio:RELEASE.2025-01-20T14-49-07Z

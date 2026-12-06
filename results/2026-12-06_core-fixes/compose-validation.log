@@ -1,0 +1,7 @@
+gen-env default rtmp://pipevid.quanh.top:1935/live
+gen-env override rtmp://encoder.example.test:11935/live
+gen-env ipv6 rtmp://[2001:db8::19]:1935/live
+docker-compose-prod.yml rtmp://pipevid.quanh.top:1935/live
+docs/server/docker-compose.yml rtmp://pipevid.quanh.top:1935/live
+docs/server/docker-compose.komodo.yml rtmp://pipevid.quanh.top:1935/live
+backend/docker-compose.yml rtmp://localhost:1935/live

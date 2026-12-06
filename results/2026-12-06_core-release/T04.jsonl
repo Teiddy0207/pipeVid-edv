@@ -1,0 +1,6 @@
+{"time":"2026-12-06T06:17:24.804Z","event":"authenticated API GET and reset","getHttp":200,"resetHttp":200,"configuredServer":"rtmp://pipevid.quanh.top:1935/live","getServer":"rtmp://pipevid.quanh.top:1935/live","resetServer":"rtmp://pipevid.quanh.top:1935/live","keyChanged":true}
+{"time":"2026-12-06T06:17:27.352Z","event":"Studio shows runtime API address","uiServer":"rtmp://pipevid.quanh.top:1935/live","keyMasked":true}
+{"time":"2026-12-06T06:17:31.896Z","event":"OBS connected using the exact API URL and rotated key","obsVersion":"32.2.0","server":"rtmp://pipevid.quanh.top:1935/live","outputActive":true}
+{"time":"2026-12-06T06:17:38.745Z","event":"live API and Chrome HLS playback","liveHttp":200,"live":true,"width":640,"height":360,"currentTime":1.195583,"readyState":4,"paused":false,"error":null,"media":{"playlist_200":2,"segment_200":2}}
+{"time":"2026-12-06T06:17:38.751Z","event":"OBS normal stop accepted"}
+{"time":"2026-12-06T06:18:09.934Z","event":"live API reports offline","live":false}

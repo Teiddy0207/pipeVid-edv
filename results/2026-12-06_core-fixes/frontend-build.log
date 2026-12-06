@@ -1,0 +1,40 @@
+
+> my-project@0.1.0 build
+> next build
+
+▲ Next.js 16.3.0 (Turbopack)
+✓ Running next.config.mjs took 411ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 75s
+  Skipping validation of types
+  Finished TypeScript config validation in 87ms ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/14) ...
+  Generating static pages using 7 workers (3/14)
+  Generating static pages using 7 workers (6/14)
+  Generating static pages using 7 workers (10/14)
+✓ Generating static pages using 7 workers (14/14) in 6.6s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /channels
+├ ƒ /channels/[id]
+├ ○ /dashboard
+├ ○ /live
+├ ƒ /live/[id]
+├ ○ /login
+├ ○ /notifications
+├ ○ /onboarding/categories
+├ ○ /pipevidadmin
+├ ○ /profile
+├ ○ /reels
+├ ○ /upload
+├ ○ /videos
+└ ƒ /watch/[id]
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
